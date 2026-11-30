@@ -6181,5 +6181,40 @@
    ]
   },
   "cost": 2.26
+ },
+ {
+  "date": "2026-11-30",
+  "at": "2026-11-30T23:05:52.571Z",
+  "mode": "add",
+  "id": "ai-model-depreciation",
+  "name": "AI Model Depreciation",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The melt is lost at small sizes: at 16, 20 and 24px the drips shrink to one short tab under the chip, and the falling droplet is only drawn at 32/48. That leaves no sign of decay at the sizes people use most.; Too close to `semiconductors`: same square chip, same pin arrangement, same square inner die. In the 16px sheet the two are hard to tell apart except for the small tab at the bottom.; Solid 16/20px: the inner die knockout is a tiny pinhole, and the drips merge into the body as one b",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 3,
+   "solid": 3,
+   "consistency": 3,
+   "distinct": 3,
+   "verdict": "fail",
+   "reads_as": "A microchip with a stub or tab hanging off the bottom. The melting only comes through at 32 and 48px. At 16–24px it reads as a slightly odd version of the semiconductors chip, not as decay or depreciation.",
+   "problems": [
+    "The melt is lost at small sizes: at 16, 20 and 24px the drips shrink to one short tab under the chip, and the falling droplet is only drawn at 32/48. That leaves no sign of decay at the sizes people use most.",
+    "Too close to `semiconductors`: same square chip, same pin arrangement, same square inner die. In the 16px sheet the two are hard to tell apart except for the small tab at the bottom.",
+    "Solid 16/20px: the inner die knockout is a tiny pinhole, and the drips merge into the body as one blob. The bottom edge looks lumpy instead of dripping.",
+    "Footprint: the chip body plus pins sits in the top two-thirds of the frame, and the drip only adds a narrow tongue below. The mass looks off-centre and smaller than neighbours like `ai-capex-buildout` and `semiconductors`.",
+    "The melt is uneven between sizes: two drips plus a droplet at 48px, one long drip plus a droplet at 32px, and just a bump at 24px and below. The metaphor is not carried the same way across sizes.",
+    "The concept doesn't come across. A melting chip suggests overheating or failure more than gradual loss of value, and nothing in it ties to finance or depreciation."
+   ],
+   "fixes": [
+    "Make the melt the main feature at every size. Cut the chip's lower edge into 2–3 clear drips of different lengths that run down to the bottom of the frame (y≈21–22 on the 24 grid). At 16px keep at least two drips separated by a gap of 1.5px or more.",
+    "Drop pins from the bottom edge, since the melt replaces them, and cut the pin count to 2 per side at 16/20px. That opens up space, makes the shape clearly different from `semiconductors`, and lets the icon fill the frame vertically.",
+    "Alternatively, keep the chip smaller and pair it with the set's existing downward-trend or declining-value metaphor (check `data/metaphors.json`). That makes it read as depreciation, not just damage.",
+    "Solid: at 16/20px, enlarge the die knockout to at least 3×3px or remove it. Keep clear negative space between the drips so they read as separate shapes and not one blob. Match the outline's outer silhouette exactly.",
+    "Draw the droplet at 20 and 24px too, or drop it at every size, so the metaphor stays the same across sizes. Redraw each size from the 24px master and check it against the 16px `semiconductors` icon for distinctness."
+   ]
+  },
+  "cost": 1.44
  }
 ]
