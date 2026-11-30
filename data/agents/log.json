@@ -6110,5 +6110,40 @@
    ]
   },
   "cost": 1.58
+ },
+ {
+  "date": "2026-11-30",
+  "at": "2026-11-30T23:00:41.154Z",
+  "mode": "add",
+  "id": "nonprofit-institutions",
+  "name": "Nonprofit Institutions",
+  "kind": "industry",
+  "picture": "collection-jar",
+  "result": "added",
+  "attempts": 2,
+  "scores": {
+   "recognisable": 4,
+   "small_sizes": 4,
+   "solid": 4,
+   "consistency": 4,
+   "distinct": 4,
+   "verdict": "pass",
+   "reads_as": "A donation or charity jar: a rounded container with a heart on the front and a lid on top. It clearly suggests giving or charity. The lid is less clear and could also be read as a calendar or jar handle.",
+   "problems": [
+    "The lid is drawn as two short bars with a gap between them. This reads more like calendar binder rings or a handle than a coin slot, so the 'collection' idea depends mostly on the heart.",
+    "At 16px outline the heart nearly fills the body, leaving only about 1px between the heart and the jar walls. It is still readable but close to clogging.",
+    "At 16px solid the lid bumps are very small and almost disappear. The icon then reads as a box with a heart.",
+    "Its overall shape (a rounded box with a tab on top) is similar to administrative-services (clipboard). The heart tells them apart, but the outlines are alike at a glance.",
+    "At 16–24px it is a little narrower than neighbours like education. It is acceptable, but on the small side of the set."
+   ],
+   "fixes": [
+    "Optional: draw the lid as one continuous cap with a short horizontal coin-slot cut in it, or add a small coin over the slot. This would make 'collection jar' clearer and less like calendar rings.",
+    "Optional: at 16px, shrink the heart slightly or widen the jar by about 1px so the heart has at least 1.5px of space inside the walls.",
+    "Optional: at 16px solid, make the lid at least 2px tall so it survives at small sizes."
+   ]
+  },
+  "mapped": 0,
+  "why": "Fitch 3.7.2 borrows the education cap nonprofits (museums, charities) are a different credit.",
+  "cost": 2.22
  }
 ]

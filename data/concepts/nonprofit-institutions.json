@@ -1,0 +1,17 @@
+{
+  "id": "nonprofit-institutions",
+  "name": "Nonprofit Institutions",
+  "kind": "industry",
+  "parent": "education",
+  "metaphor": "collection-jar",
+  "keywords": [
+    "nonprofit",
+    "charity",
+    "foundation",
+    "endowment"
+  ],
+  "reduction": "Every size: a charity collection jar: a narrow screw lid with a coin slot (a gap in its top edge), round shoulders out to a full-width body, and a big heart on the front. 16/20: shallow, open notch in the heart and a short slot. 24+: the lid band, slot and shoulders grow and the notch deepens. Solid: lid and jar are separate fills split by a cut; the slot is a square-bottomed notch in the lid that never cuts it through, and the heart is knocked out of the jar.",
+  "status": "active",
+  "replacedBy": null,
+  "since": "0.1.0"
+}

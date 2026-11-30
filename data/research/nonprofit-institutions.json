@@ -1,0 +1,810 @@
+{
+  "concept": "nonprofit-institutions",
+  "query": "hand heart",
+  "fetched": "2026-11-30T22:40:59.383Z",
+  "topTerms": [
+    [
+      "love",
+      36
+    ],
+    [
+      "heart",
+      27
+    ],
+    [
+      "hand heart",
+      21
+    ],
+    [
+      "care",
+      21
+    ],
+    [
+      "hand-heart",
+      21
+    ],
+    [
+      "hand",
+      14
+    ],
+    [
+      "support",
+      8
+    ],
+    [
+      "charity",
+      8
+    ],
+    [
+      "valentine",
+      8
+    ],
+    [
+      "hands",
+      7
+    ],
+    [
+      "gesture",
+      6
+    ],
+    [
+      "heart hand",
+      6
+    ],
+    [
+      "heart-hand",
+      6
+    ],
+    [
+      "heart hands",
+      5
+    ],
+    [
+      "heart-hands",
+      5
+    ],
+    [
+      "kindness",
+      5
+    ],
+    [
+      "hands heart",
+      5
+    ],
+    [
+      "hands-heart",
+      5
+    ],
+    [
+      "eco",
+      5
+    ],
+    [
+      "hug",
+      5
+    ],
+    [
+      "peace",
+      5
+    ],
+    [
+      "help",
+      4
+    ],
+    [
+      "hand with heart",
+      3
+    ],
+    [
+      "hand-with-heart",
+      3
+    ],
+    [
+      "heart in hand",
+      3
+    ],
+    [
+      "heart-in-hand",
+      3
+    ],
+    [
+      "wedding",
+      3
+    ],
+    [
+      "favorite",
+      3
+    ],
+    [
+      "greeting",
+      3
+    ],
+    [
+      "romantic",
+      3
+    ],
+    [
+      "volunteer",
+      2
+    ],
+    [
+      "affection",
+      2
+    ],
+    [
+      "compassion",
+      2
+    ],
+    [
+      "giving",
+      2
+    ],
+    [
+      "protection",
+      2
+    ],
+    [
+      "give-love",
+      2
+    ],
+    [
+      "self-care",
+      2
+    ],
+    [
+      "romance",
+      2
+    ],
+    [
+      "paw",
+      2
+    ],
+    [
+      "like",
+      2
+    ]
+  ],
+  "sources": {
+    "nounProject": {
+      "results": [
+        {
+          "title": "hand heart",
+          "tags": [
+            "care",
+            "hand-heart",
+            "help",
+            "love",
+            "support",
+            "volunteer"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8046520-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand and heart",
+          "tags": [
+            "care",
+            "charity",
+            "hand",
+            "hand-and-heart",
+            "heart",
+            "love"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7474247-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand in heart",
+          "tags": [
+            "charity",
+            "hand",
+            "hand-in-heart",
+            "heart",
+            "heart-and-hand",
+            "love"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6849920-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand on heart",
+          "tags": [
+            "hand",
+            "hand-on-heart",
+            "heart",
+            "promise",
+            "trust"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1893469-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "domestic",
+            "friendship",
+            "hand-heart",
+            "handmade",
+            "love"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1583208-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart Hands",
+          "tags": [
+            "doodle",
+            "hand-gesture",
+            "heart-hands",
+            "heart-sign",
+            "love"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8482921-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand with heart",
+          "tags": [
+            "affection",
+            "care",
+            "compassion",
+            "gesture",
+            "hand-with-heart",
+            "kindness"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8451908-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "care",
+            "charity",
+            "giving",
+            "hand-heart",
+            "protection",
+            "valentine"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8377684-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart hand",
+          "tags": [
+            "care",
+            "give-love",
+            "heart-hand",
+            "love",
+            "self-care"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8376792-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart Hands",
+          "tags": [
+            "give-love",
+            "heart",
+            "heart-hands",
+            "love",
+            "self-care"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8376785-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart Hands",
+          "tags": [
+            "gesture",
+            "hands",
+            "heart",
+            "heart-hands",
+            "love",
+            "romance"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8339195-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Hands heart",
+          "tags": [
+            "hands",
+            "hands-heart",
+            "heart",
+            "love",
+            "paw",
+            "print"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8337969-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Hands heart",
+          "tags": [
+            "care",
+            "hands",
+            "hands-heart",
+            "heart",
+            "love",
+            "paw"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8328361-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart in Hand",
+          "tags": [
+            "care",
+            "donation",
+            "empathy",
+            "heart-in-hand",
+            "kindness",
+            "love"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8312942-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart hand",
+          "tags": [
+            "heart-hand",
+            "love-hand",
+            "love-sign",
+            "romance",
+            "wedding"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8306778-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "care",
+            "charity",
+            "giving",
+            "hand-heart",
+            "protection",
+            "valentine"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8288876-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand with heart",
+          "tags": [
+            "care",
+            "charity",
+            "hand-with-heart",
+            "kindness",
+            "love",
+            "support"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8287469-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart hand",
+          "tags": [
+            "affection",
+            "caring",
+            "emotional",
+            "heart-hand",
+            "love",
+            "romantic-gesture"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8251970-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "care",
+            "hand-heart",
+            "help",
+            "love",
+            "support"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8161516-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "care",
+            "charity",
+            "hand",
+            "hand-heart",
+            "love",
+            "support"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8157957-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart Hands",
+          "tags": [
+            "favorite",
+            "heart",
+            "heart-hands",
+            "like",
+            "love"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8150256-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart Hands",
+          "tags": [
+            "favorite",
+            "heart",
+            "heart-hands",
+            "like",
+            "love"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8150229-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart on hand",
+          "tags": [
+            "greeting",
+            "heart",
+            "heart-on-hand",
+            "love",
+            "romantic",
+            "valentine"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8102855-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart in Hand",
+          "tags": [
+            "greeting",
+            "heart",
+            "heart-in-hand",
+            "love",
+            "romantic",
+            "valentine"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8102834-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart in hands",
+          "tags": [
+            "greeting",
+            "heart",
+            "heart-in-hands",
+            "love",
+            "romantic",
+            "valentine"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8102819-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "care",
+            "compassion",
+            "generosity",
+            "hand-heart",
+            "kindness",
+            "love",
+            "togetherness"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8099175-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart in hands",
+          "tags": [
+            "day",
+            "hand",
+            "heart",
+            "heart-in-hands",
+            "love",
+            "valentine"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8083248-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart in Hand",
+          "tags": [
+            "day",
+            "hand",
+            "heart",
+            "heart-in-hand",
+            "love",
+            "valentine"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8083245-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "care",
+            "charity",
+            "hand-heart",
+            "kindness",
+            "love",
+            "support"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8081109-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "heart and hands",
+          "tags": [
+            "care",
+            "hands",
+            "heart",
+            "heart-and-hands",
+            "heart-and-hands",
+            "support"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8074305-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "care",
+            "gesture",
+            "hand",
+            "hand-heart",
+            "insurance"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8059232-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "couple",
+            "gesture",
+            "hand-heart",
+            "love",
+            "symbol",
+            "valentine"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8052171-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Hands heart",
+          "tags": [
+            "care",
+            "eco",
+            "hands",
+            "hands-heart",
+            "heart",
+            "love"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8050472-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Hands heart",
+          "tags": [
+            "care",
+            "eco",
+            "hands",
+            "hands-heart",
+            "heart",
+            "love"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8050468-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Hands heart",
+          "tags": [
+            "care",
+            "eco",
+            "hands",
+            "hands-heart",
+            "heart",
+            "love"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8050458-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart hand",
+          "tags": [
+            "care",
+            "eco",
+            "hand",
+            "heart",
+            "heart-hand",
+            "love"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8050445-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart hand",
+          "tags": [
+            "care",
+            "eco",
+            "hand",
+            "heart",
+            "heart-hand",
+            "love"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8045543-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Heart hand",
+          "tags": [
+            "heart-hand"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8045525-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand with heart",
+          "tags": [
+            "best",
+            "favorite",
+            "hand-with-heart",
+            "quality",
+            "rating",
+            "special"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8031249-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "aid",
+            "charity",
+            "give",
+            "hand-heart",
+            "help",
+            "support"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7983841-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "care",
+            "hand-heart",
+            "help",
+            "love",
+            "support",
+            "volunteer"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7983685-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "hand-heart",
+            "hands-and-gestures",
+            "heart",
+            "love",
+            "save",
+            "valentines-day"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7879423-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "hand-heart",
+            "hands-and-gestures",
+            "heart",
+            "love",
+            "save",
+            "valentines-day"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7879376-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "gesture",
+            "hand-heart",
+            "love",
+            "sign",
+            "wedding"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7829729-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "gesture",
+            "hand-heart",
+            "love",
+            "sign",
+            "wedding"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7829727-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "hand",
+            "hand-heart",
+            "heart",
+            "hug",
+            "peace"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7765299-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "hand",
+            "hand-heart",
+            "heart",
+            "hug",
+            "peace"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7765298-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "hand",
+            "hand-heart",
+            "heart",
+            "hug",
+            "peace"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7765297-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "hand",
+            "hand-heart",
+            "heart",
+            "hug",
+            "peace"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7765296-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "hand heart",
+          "tags": [
+            "hand",
+            "hand-heart",
+            "heart",
+            "hug",
+            "love",
+            "peace"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7765295-84.png",
+          "licence": "creative-commons-attribution"
+        }
+      ]
+    },
+    "iconfinder": {
+      "skipped": "ICONFINDER_KEY not set"
+    }
+  },
+  "decision": {
+    "metaphor": null,
+    "rationale": null
+  }
+}
