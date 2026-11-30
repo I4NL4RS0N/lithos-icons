@@ -6145,5 +6145,41 @@
   "mapped": 0,
   "why": "Fitch 3.7.2 borrows the education cap nonprofits (museums, charities) are a different credit.",
   "cost": 2.22
+ },
+ {
+  "date": "2026-11-30",
+  "at": "2026-11-30T23:00:44.950Z",
+  "mode": "add",
+  "id": "reverse-mortgages",
+  "name": "Reverse Mortgages",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: Undersized in the frame at every size: at 16px it spans ~10px wide vs ~14px for real-estate; visibly smaller than all neighbours on sheet-16 and sheet-24.; House body is a squat pentagon (wall height ≈ roof height), reading as an envelope/inbox tray rather than the parent's house shape.; Down-arrow inside the house is the generic 'download to inbox' idiom and implies money flowing into the home, the opposite of a reverse mortgage paying out equity.; Coin stack floats as a separate element",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 2,
+   "distinct": 3,
+   "verdict": "fail",
+   "reads_as": "A download/inbox tray (squat pentagon with a down arrow) above a separate coin stack — 'download/deposit' rather than a house paying out equity.",
+   "problems": [
+    "Undersized in the frame at every size: at 16px it spans ~10px wide vs ~14px for real-estate; visibly smaller than all neighbours on sheet-16 and sheet-24.",
+    "House body is a squat pentagon (wall height ≈ roof height), reading as an envelope/inbox tray rather than the parent's house shape.",
+    "Down-arrow inside the house is the generic 'download to inbox' idiom and implies money flowing into the home, the opposite of a reverse mortgage paying out equity.",
+    "Coin stack floats as a separate element below the house; at 16/20px the two coin ellipses merge into a blob.",
+    "Solid at 16/20px: arrow knockout collapses to a tiny chevron and coins become two dark smudges.",
+    "Close to common 'save to home'/inbox-download icons; weak distinctness."
+   ],
+   "fixes": [
+    "Scale up the drawing to the same live area as real-estate/rmbs (~18–20 units wide on the 24 grid; within 2px of edges at 16px).",
+    "Reuse the parent real-estate house silhouette (full-height walls, 45° roof) instead of the squat pentagon.",
+    "Recompose: house left (~60% width), one coin or a 2-coin stack lower-right, with a short curved arrow from the house to the coin to show equity paying out; or keep stacked layout but drop the arrow out through a gap in the house's base.",
+    "At 16 and 20px draw a single coin (circle or one ellipse) instead of a stack, and use a ≥2px arrow stroke with a clear head.",
+    "In solid, keep ≥1.5px gaps around the arrow knockout and between house and coin so the shapes separate at 16px.",
+    "Recheck against real-estate, rmbs, wholesale-trade and residential-care for distinctness."
+   ]
+  },
+  "cost": 2.26
  }
 ]
