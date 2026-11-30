@@ -6287,5 +6287,42 @@
    ]
   },
   "cost": 1.3
+ },
+ {
+  "date": "2026-11-30",
+  "at": "2026-11-30T23:15:17.955Z",
+  "mode": "add",
+  "id": "private-equity-exits",
+  "name": "Private Equity Exits",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The door doesn't read. The frame plus a thin slanted leaf at the left looks like the y-axis of a chart, not an open door. With the building inside, the whole thing reads as a bar chart with an arrow.; The story is wrong. The company sits inside the doorway, under the frame, instead of passing out of it. The arrow runs along the top of the frame like a lintel or a chart trend line, so the idea of an exit is lost.; At 16px and 20px there are about 4-5 closely spaced parallel verticals: the ",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 3,
+   "distinct": 3,
+   "verdict": "fail",
+   "reads_as": "A bar chart or a cluster of vertical bars with a right-pointing arrow on top, like an 'export/growth' chart. The door is not legible, and the small building is not clearly leaving through it.",
+   "problems": [
+    "The door doesn't read. The frame plus a thin slanted leaf at the left looks like the y-axis of a chart, not an open door. With the building inside, the whole thing reads as a bar chart with an arrow.",
+    "The story is wrong. The company sits inside the doorway, under the frame, instead of passing out of it. The arrow runs along the top of the frame like a lintel or a chart trend line, so the idea of an exit is lost.",
+    "At 16px and 20px there are about 4-5 closely spaced parallel verticals: the frame jamb, the door leaf edge, the building wall, the building's inner line and the right jamb. The gaps are 1px or less, so the shape clogs into a striped block. The building's window detail turns to mush at 16px and 20px.",
+    "In the solid version at 16px the door leaf, frame and building merge into one dark mass. The only knockout is a tiny window dash, which disappears at 16px. The door and building can't be told apart.",
+    "There is too much detail for the set: frame, door leaf, building, windows, arrow. Neighbours such as corporate-finance and industrials use one or two simple forms.",
+    "It is too close to corporate-finance (building with verticals) and to the chart-plus-arrow icons (central-bank-rate-path, us-dollar-strength), so it isn't distinct enough.",
+    "The 'near' preview is identical to the main preview and shows no parent or siblings, so the check against the parent icon couldn't be done."
+   ],
+   "fixes": [
+    "Redraw as a clear open door. Use a tall rectangular frame on the left half and a door leaf swung open as a clear trapezoid with a visible gap to the frame. Leave the doorway interior empty so it reads as a doorway.",
+    "Place a small, simple building (one block with a pitched or flat roof, and no windows below 32px) outside the door on the right, overlapping the threshold. Alternatively, put the arrow coming out of the doorway at mid-height, pointing right, so the company is clearly leaving.",
+    "Move the arrow from the top edge to mid-height, coming out through the door opening. It must not run along the lintel, where it reads as a chart line.",
+    "Keep at least 2px clear gaps between all vertical strokes at 16px and 20px. Drop the door leaf or the building's inner details at 16px if needed. Draw the 16px version separately, with at most 3 vertical elements.",
+    "For the solid version, fill the door leaf and the building but keep a clear 1.5-2px knockout gap between frame, leaf and building. Leave the doorway opening unfilled so it stays a distinct negative space.",
+    "Check the result against corporate-finance and the chart-arrow icons. The silhouette should be door-led (a tall frame with an opening), not a row of bars."
+   ]
+  },
+  "cost": 1.91
  }
 ]
