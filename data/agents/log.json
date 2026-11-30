@@ -6036,5 +6036,41 @@
    ]
   },
   "cost": 2.67
+ },
+ {
+  "date": "2026-11-30",
+  "at": "2026-11-30T22:51:20.984Z",
+  "mode": "add",
+  "id": "parking-facilities",
+  "name": "Parking Facilities",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: At 16, 20 and 24px the dial needle is dropped, leaving only a rounded box, a window and a slot. That is the same set of parts as the Rail icon (rounded body, window, short legs), so the two siblings look like near-duplicates in the near preview.; Solid at 16/20/24px is a dark rounded blob with a bar knockout on a short stand, very close to solid Rail. The knockout is a plain horizontal slot that doesn't say 'meter'.; The post is drawn as two parallel lines with a foot, which looks like th",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 3,
+   "distinct": 2,
+   "verdict": "fail",
+   "reads_as": "At 32/48px it reads as a parking meter (dial head on a post). At 16/20/24px the needle is gone, and the rounded head with a window and short legs reads as the front of a train, almost the same as the Rail sibling.",
+   "problems": [
+    "At 16, 20 and 24px the dial needle is dropped, leaving only a rounded box, a window and a slot. That is the same set of parts as the Rail icon (rounded body, window, short legs), so the two siblings look like near-duplicates in the near preview.",
+    "Solid at 16/20/24px is a dark rounded blob with a bar knockout on a short stand, very close to solid Rail. The knockout is a plain horizontal slot that doesn't say 'meter'.",
+    "The post is drawn as two parallel lines with a foot, which looks like the two-rail legs and stand of a train rather than one pole.",
+    "Footprint: at 16-24px the glyph is narrow and short (roughly 60% of the frame width), so it sits small next to the truck, ship and envelope. At 48px it fills the height but stays narrow.",
+    "16px outline is cramped: the head's double outline (case plus window) and the slot run together into a busy little box.",
+    "The dial's diagonal needle reads as a slash. Only the 32/48px versions carry the main cue."
+   ],
+   "fixes": [
+    "Keep a simplified dial needle at every size: at 16/20px, one short diagonal stroke inside a half-round window. Don't drop it, because it is what tells a meter apart from a train.",
+    "Make the head a dome or round-topped meter head (wider than tall, round top) instead of a rounded rectangle, so the shape moves away from the Rail body.",
+    "Draw the post as one single stroke (or one narrow filled bar in solid) down to a short base line, and remove the two-leg look.",
+    "Enlarge the glyph so the head spans about 16–18 of the 24 units in width and the whole meter uses the full 20-unit height, matching how fully the truck and envelope fill the frame. Redraw 16/20 separately to fill the frame the same way.",
+    "Solid: knock out the dial window with its needle (a half-disc with a needle) as the main knockout, plus a small coin slot. Make sure the knockouts stay at least 1.5px open at 16px.",
+    "At 16px, drop the inner window outline and keep only the head outline, the needle and the post, so the shape stays open."
+   ]
+  },
+  "cost": 1.31
  }
 ]
