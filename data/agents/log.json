@@ -6361,5 +6361,41 @@
    ]
   },
   "cost": 2.85
+ },
+ {
+  "date": "2026-11-30",
+  "at": "2026-11-30T23:34:30.013Z",
+  "mode": "add",
+  "id": "biofuel-mandates",
+  "name": "Biofuel Mandates",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: At 16px the leaf shrinks to a thin diagonal lens. In outline it looks like a slashed zero (Ø) or a 'no' slash inside a rounded rectangle. That makes it look like a 'prohibited / empty pump' icon and not a biofuel one.; At 16px solid the leaf knockout is a hairline sliver. It reads as a diagonal slash in a filled rounded rectangle, almost the same as the solid 'loans' icon at 16 (rounded rectangle with a diagonal slash). Only the hose tells them apart.; At 20px both styles still draw the l",
+  "scores": {
+   "recognisable": 4,
+   "small_sizes": 3,
+   "solid": 3,
+   "consistency": 4,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "A fuel pump with a leaf on its body, the usual 'biofuel / green fuel' picture. It shows biofuel but nothing about a mandate. That is fine for a theme, but the picture has to read clearly because it does all the work.",
+   "problems": [
+    "At 16px the leaf shrinks to a thin diagonal lens. In outline it looks like a slashed zero (Ø) or a 'no' slash inside a rounded rectangle. That makes it look like a 'prohibited / empty pump' icon and not a biofuel one.",
+    "At 16px solid the leaf knockout is a hairline sliver. It reads as a diagonal slash in a filled rounded rectangle, almost the same as the solid 'loans' icon at 16 (rounded rectangle with a diagonal slash). Only the hose tells them apart.",
+    "At 20px both styles still draw the leaf as a narrow sliver. The midrib and outline merge, so the leaf shape is lost.",
+    "At 16 and 20px the hose hook is drawn so tight that the loop nearly closes and looks like a blob next to the body.",
+    "At 16, 20 and 24px the pump has no display window, so the body is a bare rounded rectangle. Unless the hose reads clearly, it could be a phone or a tag. The window appears only at 32 and 48px, so the icon's identity changes between sizes.",
+    "The '-near' preview is the same image as the main preview, with no parent or siblings, so neighbour comparison was done only from the full sheets."
+   ],
+   "fixes": [
+    "At 16 and 20px, draw the leaf as a wider, simpler teardrop or almond that fills most of the pump body's inner width, at least 4px across at 16. Drop the inner midrib at 16, or keep only a short stem that pokes out at the lower left, so it cannot read as a slash.",
+    "In solid at 16 and 20px, make the leaf knockout a solid filled teardrop (or a teardrop knockout with a filled vein) at least 2px wide at its widest point, never a single-stroke sliver.",
+    "Turn the leaf so it sits more upright (about 30° from vertical, not 45°) so it doesn't line up with the diagonal slash used in 'loans' and in 'no' symbols.",
+    "Open up the hose at small sizes: give it a wider U, keep at least 1.5px of clear space between the hose and the body, and end the hose in a clear nozzle tip.",
+    "Think about keeping a short display bar at the top of the body at 24px (and 20px if there is room) so the pump reads the same at every size. Or shorten the body slightly and use the space for a bigger leaf.",
+    "Re-render the -near preview with the actual parent (energy/oil-gas) and siblings before the next review."
+   ]
+  },
+  "cost": 3.68
  }
 ]
