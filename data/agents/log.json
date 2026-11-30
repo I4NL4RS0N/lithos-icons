@@ -6324,5 +6324,42 @@
    ]
   },
   "cost": 1.91
+ },
+ {
+  "date": "2026-11-30",
+  "at": "2026-11-30T23:32:10.866Z",
+  "mode": "add",
+  "id": "grid-resilience-spending",
+  "name": "Grid Resilience Spending",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The icon sits small in its box. The pylon is narrow and the shield is a small badge at the lower right, so the pair covers roughly 60–70% of the frame width and leaves empty space top-right. Neighbours like energy-equipment-services, cyber-and-outage-risk and gambling-betting fill the frame much more fully.; At 16px the pylon's lattice falls apart into an 'A'/'K'-like glyph with a crossbar. The cross-arm, the X-bracing and the legs merge, so the pylon is not recognisable and it looks like",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 2,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "At 32/48: a transmission pylon with a small shield badge beside it. At 16/20: a stick figure or a letter 'A'/'K' next to a small 'u'/shield. It does not say 'resilience spending'.",
+   "problems": [
+    "The icon sits small in its box. The pylon is narrow and the shield is a small badge at the lower right, so the pair covers roughly 60–70% of the frame width and leaves empty space top-right. Neighbours like energy-equipment-services, cyber-and-outage-risk and gambling-betting fill the frame much more fully.",
+    "At 16px the pylon's lattice falls apart into an 'A'/'K'-like glyph with a crossbar. The cross-arm, the X-bracing and the legs merge, so the pylon is not recognisable and it looks like a letter.",
+    "At 20 and 24px the X-bracing inside the pylon legs is too tight: several crossing strokes pile up in a few pixels and the middle of the tower looks dense and smudged.",
+    "At 16 and 20px the shield is about 5–6px wide, too small to read as a shield. It looks like a 'u' or a dot.",
+    "In the solid version only the shield is filled. The pylon stays thin line-work, so the solid reads as an outline pylon plus a filled dot and has none of the visual mass of other solid icons.",
+    "The weights don't balance: the pylon is a spindly line drawing while the shield is a compact closed shape, so the two halves look like separate icons stuck together.",
+    "The 48px pylon is drawn with stubby insulator ticks hanging from the cross-arms. That detail doesn't carry down to the smaller sizes and is more detail than the rest of the set uses."
+   ],
+   "fixes": [
+    "Re-compose so the icon fills the frame: make the pylon span the full height (about 2–22 on the 24 grid) and make the shield a large overlapping element, about 11–12px wide, cutting into the pylon's lower right with a 1.5–2px knockout gap. The pair should span the full width.",
+    "Simplify the pylon to a silhouette that reads at small sizes: an A-frame with one wide cross-arm (or two) and at most one X brace. Drop the insulator ticks below 48px.",
+    "At 16px, draw a dedicated version: a plain A-frame tower with one cross-arm, no lattice, plus a shield at least 7px wide. Check that it no longer reads as a letter.",
+    "At 20px, keep at most one brace inside the legs and leave 2px or more of open space between strokes.",
+    "For the solid version, fill the pylon's legs/body as a solid trapezoid with the cross-arm on top, or fill the shield and knock a pylon or bolt out of it, so solid and outline have the same visual mass and footprint.",
+    "Another option is to put the pylon inside the shield (shield as the container, pylon knocked out or stroked inside). That uses the full frame like covered-bonds and cyber-and-outage-risk, but keep it clearly different from cyber-and-outage-risk's shield-plus-crack."
+   ]
+  },
+  "cost": 2.85
  }
 ]
