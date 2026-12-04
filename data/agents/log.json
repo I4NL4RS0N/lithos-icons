@@ -6647,5 +6647,39 @@
    ]
   },
   "cost": 1.89
+ },
+ {
+  "date": "2026-12-04",
+  "at": "2026-12-04T07:36:37.130Z",
+  "mode": "add",
+  "id": "rare-earths",
+  "name": "Rare Earths",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: Solid 16/20/24: the knockouts that mark the pole caps shrink to tiny side notches, so the poles don't read as magnet tips. The shape becomes a solid letter-U blob, which risks failing the no-letters rule.; Outline 16/20/24 has no mineral or ore cue, only the magnet. It is the stock 'magnet' icon found in many common icon sets, so it says 'magnet/attraction' (a metaphor finance UIs also use for lead generation) rather than rare-earth elements.; Detail changes between sizes: the pentagon nu",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 4,
+   "solid": 3,
+   "consistency": 4,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "A generic horseshoe magnet in outline. In solid at 16–24 it reads as a thick letter 'U'. A finance reader would say 'magnet' or 'attraction', not 'rare earths'.",
+   "problems": [
+    "Solid 16/20/24: the knockouts that mark the pole caps shrink to tiny side notches, so the poles don't read as magnet tips. The shape becomes a solid letter-U blob, which risks failing the no-letters rule.",
+    "Outline 16/20/24 has no mineral or ore cue, only the magnet. It is the stock 'magnet' icon found in many common icon sets, so it says 'magnet/attraction' (a metaphor finance UIs also use for lead generation) rather than rare-earth elements.",
+    "Detail changes between sizes: the pentagon nugget only appears at 32/48. So the concept cue is missing at the sizes used most and appears suddenly at large sizes. Inside the bowl it reads as a vague gem or badge, not ore.",
+    "Outline 48: the nugget sits close to the inner arc of the bowl. The gap is tight compared with the open interiors elsewhere in the set.",
+    "The preview of parent and siblings only repeated the icon's own sheet, so the parent (materials / metals-mining) couldn't be compared side by side. On the full sheet there is no duplicate."
+   ],
+   "fixes": [
+    "Solid: make the pole caps clear full-width bands. Either knock out a stroke-width gap across each leg (at least 1.5px at 16, 2px at 24) between the cap and the body, or draw the caps as separate filled blocks with a clean gap. The tips must not read as a plain U.",
+    "Add the material cue at every size, scaled down: a small nugget or crystal cluster (2–3 faceted chips) between the arms or attracted at the open end. At 16/20 use one simple faceted chip with a 1px+ clear gap from the arms.",
+    "Or angle the magnet about 30–45° with the chip or ore attracted at the poles, so the silhouette stops reading as a letter U at any size and reads as 'magnet + mineral'.",
+    "Replace the pentagon with a clearly faceted crystal or rock (an irregular polygon with an inner facet line in outline, a facet knockout in solid) so it reads as ore, not a badge.",
+    "Keep the overall footprint (it fills the frame like its neighbours), and keep the bowl interior as open as the set's other open interiors at 48."
+   ]
+  },
+  "cost": 1.38
  }
 ]
