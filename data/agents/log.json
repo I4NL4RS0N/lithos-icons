@@ -6539,5 +6539,39 @@
    ]
   },
   "cost": 1.14
+ },
+ {
+  "date": "2026-12-04",
+  "at": "2026-12-04T07:25:09.345Z",
+  "mode": "add",
+  "id": "stadiums",
+  "name": "Stadiums",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The top-down plan is abstract. Without the centre line and circle it is just a rectangle inside four bars. At 16 and 20px the centre circle is gone, leaving a rectangle split by one line, so it looks like a battery, film frame or server rack.; At 16px the stands and the pitch outline sit about 1px apart, so the separate pieces blur into a striped block.; Solid 16, 20 and 24 lose almost every knockout. The centre circle disappears and only a thin vertical line is left, so it reads as a dar",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 2,
+   "solid": 2,
+   "consistency": 3,
+   "distinct": 3,
+   "verdict": "fail",
+   "reads_as": "At 32–48px: a pitch seen from above, with four stands. At 16–24px: a framed banknote, a film frame, a battery or a server bay. It does not read as a stadium.",
+   "problems": [
+    "The top-down plan is abstract. Without the centre line and circle it is just a rectangle inside four bars. At 16 and 20px the centre circle is gone, leaving a rectangle split by one line, so it looks like a battery, film frame or server rack.",
+    "At 16px the stands and the pitch outline sit about 1px apart, so the separate pieces blur into a striped block.",
+    "Solid 16, 20 and 24 lose almost every knockout. The centre circle disappears and only a thin vertical line is left, so it reads as a dark battery or film strip. The circle only appears as a knockout from 32px up.",
+    "It sits small in its box. It is wide and short, filling about 60–70% of the height, while its neighbours (dice, mask, us-dollar-strength) fill much more. At 16px it looks clearly smaller than the rest of the row.",
+    "In the set it looks a lot like us-dollar-strength: a rounded rectangle with a central circle and horizontal bars, placed right next to it on the sheet. It also looks a bit like data-centres and abs, which are boxes with bars."
+   ],
+   "fixes": [
+    "Change the picture to a three-quarter or side view of a stadium bowl: a wide elliptical rim on top, a tiered side band, and maybe two floodlight masts or a small flag. This reads as 'stadium' far better than a flat plan. If you keep the plan view, make it an oval bowl, not four separate bars.",
+    "Fill the frame. Use the full 20–21px of the 24 grid vertically as well as horizontally, matching the dice and mask.",
+    "At 16 and 20px, drop the halfway line and centre circle. Draw a simplified bowl (outer oval plus inner oval pitch) with at least 2px of open space between the strokes.",
+    "In solid, make the stands solid and leave the pitch as one large open knockout, with no inner marks below 32px. Keep the outer footprint identical to the outline version.",
+    "Move clearly away from the us-dollar-strength banknote: no rounded rectangle with a centre dot."
+   ]
+  },
+  "cost": 2.96
  }
 ]
