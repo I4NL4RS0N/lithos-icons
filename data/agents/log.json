@@ -6681,5 +6681,42 @@
    ]
   },
   "cost": 1.38
+ },
+ {
+  "date": "2026-12-04",
+  "at": "2026-12-04T07:38:22.501Z",
+  "mode": "add",
+  "id": "supply-chain-diversification",
+  "name": "Supply Chain Diversification",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: Fills the frame poorly: the glyph is a short, wide strip that uses only about the middle 40–50% of the height at every size. In the 24px sheet it looks visibly smaller and lighter than neighbours such as private-credit, us-dollar-strength and scientific-research.; At 16px and 20px the container ribs crowd into a grey barcode, the three node dots shrink to specks, and the fork arms nearly touch the container. The 16px outline reads as a smudge.; The container is too generic. Without corner",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 2,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "A wide ribbed box (could be a radiator, barcode, battery or shipping container) with a three-pronged fork/network connector on its left. It reads as a 'merge' or 'network into box' diagram, not clearly as several supply sources feeding a container.",
+   "problems": [
+    "Fills the frame poorly: the glyph is a short, wide strip that uses only about the middle 40–50% of the height at every size. In the 24px sheet it looks visibly smaller and lighter than neighbours such as private-credit, us-dollar-strength and scientific-research.",
+    "At 16px and 20px the container ribs crowd into a grey barcode, the three node dots shrink to specks, and the fork arms nearly touch the container. The 16px outline reads as a smudge.",
+    "The container is too generic. Without corner castings, door bars or a proper proportion it reads as a battery, radiator or barcode rather than a shipping container.",
+    "The direction means the wrong thing: three lines merging into one box says consolidation or aggregation, not diversification (spreading across several suppliers).",
+    "The solid version barely differs from the outline. The container fill keeps the same ribs as knockouts, and the fork and nodes are unchanged, so solid and outline look almost identical in the sheet.",
+    "The node 'dots' are drawn as small squares or blobs, which clashes with the round-cap style used across the set."
+   ],
+   "fixes": [
+    "Recompose to fill the square frame. Make the container taller (about 10–12 units high on the 24 grid) or stack the composition vertically, for example three sources across the top feeding one container below, so the glyph spans roughly 20×20.",
+    "Make the container recognisable: give it a 4:3-ish box with corner castings and two or three vertical door ribs, not five or six. At 16px use only 2 ribs, and at 20px use 2–3.",
+    "Show diversification, not merging. Draw several small distinct source boxes or nodes (e.g. three small squares or circles) each with its own line to the container, spread wide, or one container with arrows fanning out to several destinations. Make the source nodes large enough to survive at 16px (at least 2.5px circles with round caps).",
+    "At 16px, drop to two or three source nodes with short straight links and at least 1.5px of clear gap between each node and the container.",
+    "Solid: fill the container as a mass with only 1–2 rib knockouts, and fill the source nodes as discs, so the solid version has clearly more weight than the outline while keeping the same footprint.",
+    "Use round nodes and round caps and joins to match the set's corner style."
+   ],
+   "problems_note": "n/a"
+  },
+  "cost": 1.3
  }
 ]
