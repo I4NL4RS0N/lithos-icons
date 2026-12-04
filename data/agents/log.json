@@ -6397,5 +6397,40 @@
    ]
   },
   "cost": 3.68
+ },
+ {
+  "date": "2026-12-04",
+  "at": "2026-12-04T07:10:28.684Z",
+  "mode": "add",
+  "id": "prisons",
+  "name": "Prisons",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The full-width horizontal crossbar plus 3–4 vertical bars makes a grid of panes. That reads as an ordinary arched window or a birdcage, not as prison bars. The 'bars' read is what makes the metaphor work, and it gets lost.; 16px outline: a rounded arch, 3 inner bars and a crossbar packed into about 12px of width. Gaps are about 2px, so the shape looks like a dense hatch rather than open bars.; 20px outline is also tight. The cells between bars are about 2px wide, and the arch top merges w",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 3,
+   "solid": 3,
+   "consistency": 4,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "An arched window with a grid of panes on a sill. It could pass as a jail window, but it reads just as easily as a church or arched window, a birdcage or a gate. The full-height horizontal crossbar turns the bars into window panes.",
+   "problems": [
+    "The full-width horizontal crossbar plus 3–4 vertical bars makes a grid of panes. That reads as an ordinary arched window or a birdcage, not as prison bars. The 'bars' read is what makes the metaphor work, and it gets lost.",
+    "16px outline: a rounded arch, 3 inner bars and a crossbar packed into about 12px of width. Gaps are about 2px, so the shape looks like a dense hatch rather than open bars.",
+    "20px outline is also tight. The cells between bars are about 2px wide, and the arch top merges with the bar ends.",
+    "16px and 20px solid: the knockouts are tiny slits and pinholes. In the light preview the 16px solid reads as a dark dome with faint texture. The 20px solid is only slightly better.",
+    "Solid 24px also has narrow slit knockouts that fill in visually. The bars are only clear at 32px and 48px.",
+    "At 32px and 48px the arched top with vertical members on a base line echoes the parent Government icon (a dome over columns on a base). It's still distinguishable but leans toward it."
+   ],
+   "fixes": [
+    "Strengthen the prison read: drop the full-width middle crossbar, or replace it with a short band set low so the verticals clearly read as bars. Consider a flatter or rectangular top with a thick frame instead of a tall round arch, so it doesn't look like a church window or birdcage.",
+    "At 16px use only 2–3 inner bars, with at least 2.5–3px clear gaps, and no crossbar. At 20px use 3 bars with gaps of at least 2.5px.",
+    "Solid: make the frame a heavy filled band and knock out wide openings between the bars (each at least 1.5–2px wide at 16 and 20), with fewer bars per opening. Or fill only the frame and sill and keep the bars as strokes over an open interior, so the knockouts don't collapse into slits.",
+    "Keep the footprint close to neighbours, about 18–20px wide at 24px, while keeping clear gaps. Check the 16px and 20px solid at 1x before re-submitting.",
+    "To separate it from Government, keep the top flat or only slightly rounded, and avoid a dome-over-columns silhouette at 32px and 48px."
+   ]
+  },
+  "cost": 1.3
  }
 ]
