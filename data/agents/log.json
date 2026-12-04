@@ -6718,5 +6718,41 @@
    "problems_note": "n/a"
   },
   "cost": 1.3
+ },
+ {
+  "date": "2026-12-04",
+  "at": "2026-12-04T07:40:20.913Z",
+  "mode": "add",
+  "id": "carbon-pricing",
+  "name": "Carbon Pricing",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The smokestack doesn't read as a smokestack. It is a single narrow, slightly tapered tube that bends into the smoke, so it looks like a pipe, a hook or a tap. There is no base or ground line to make it read as industrial, unlike industrials and oil-gas in the set.; At 16 and 20px the smoke shrinks to one round puff on a stick. The outline looks like a question mark or a hook, and the solid looks like a head on a body, so the whole icon reads as a person holding a tag.; In the solid versio",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 2,
+   "solid": 2,
+   "consistency": 3,
+   "distinct": 3,
+   "verdict": "fail",
+   "reads_as": "At 24-48px: a short bent pipe or chimney with puffs, plus a price tag. At 16-20px: a hook or tap beside a tag. The solid 16px reads as a person holding a tag.",
+   "problems": [
+    "The smokestack doesn't read as a smokestack. It is a single narrow, slightly tapered tube that bends into the smoke, so it looks like a pipe, a hook or a tap. There is no base or ground line to make it read as industrial, unlike industrials and oil-gas in the set.",
+    "At 16 and 20px the smoke shrinks to one round puff on a stick. The outline looks like a question mark or a hook, and the solid looks like a head on a body, so the whole icon reads as a person holding a tag.",
+    "In the solid version the tag overlaps the stack with no knockout gap, so the stack and tag merge into one black blob at 16, 20 and 24px. The tag's hole is a pinprick at 16px and nearly disappears.",
+    "In the outline version the tag's stroke runs into the stack's stroke where they overlap, with no clearance. At 16px that junction clogs.",
+    "The weight is uneven. The tag reads visibly lighter and smaller than the stack, so the two shapes don't feel like one composition. At 16px the art sits low and to the left, leaving the top-right corner empty compared with its neighbours.",
+    "The tag is the same diagonal tag used in inflation, and pairing a tall left object with a tag at bottom right repeats the layout of rental-leasing (tag + key). In the set these three read as one family rather than distinct concepts.",
+    "The near preview contains only this icon, with no parent or siblings shown, so distinctness from the parent could not be checked directly."
+   ],
+   "fixes": [
+    "Redraw the stack as a clear industrial chimney: a straight, wider, slightly tapered column on a short ground line or base block, with a rim or cap at the top. Don't bend the tube into the smoke; let the smoke float above, detached by a clear gap.",
+    "Keep at least two distinct smoke puffs at 16 and 20px, drawn flatter and wider (a cloud drifting sideways) so the top can never read as a head or hook. Put them over the top-right area to fill the empty corner.",
+    "Move the tag off the stack, or cut a knockout gap at least 1px wide (1.5px at 24) around the tag where it crosses the stack, in both outline and solid. Make the tag hole at least 2px at 16px, or drop the hole at 16 and use a bold notch instead.",
+    "Balance the composition: make the tag about 50-60% of the stack's height, place it bottom right so it overlaps the stack's base area with a gap, and scale the whole group to the same live area as industrials and oil-gas at every size.",
+    "To separate it from inflation and rental-leasing, consider reusing the existing industrials factory-with-stack shape (data/metaphors.json) with a small tag hanging from the chimney on a string, rather than a free-floating diagonal tag."
+   ]
+  },
+  "cost": 1.66
  }
 ]
