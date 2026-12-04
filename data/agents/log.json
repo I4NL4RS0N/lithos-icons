@@ -6432,5 +6432,42 @@
    ]
   },
   "cost": 1.3
+ },
+ {
+  "date": "2026-12-04",
+  "at": "2026-12-04T07:13:55.206Z",
+  "mode": "add",
+  "id": "manufactured-housing",
+  "name": "Manufactured Housing",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: It sits small in its box. The body is a short, wide strip that uses only about half the frame's height, so at every size it looks much smaller than Real Estate and REITs next to it. It looks worst at 16/20, where it shrinks to a speck.; 16px outline: the door is a tiny stub stuck to the left wall, there are no windows, and the legs are 1px ticks. It reads as a vague lump rather than a home.; 16px solid: one dark blob. The door knockout is about 1–2px and almost disappears, and the legs bl",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 2,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "A low cabin or shed on stilts, or a stall or table with a roof. At 32/48 it can pass for a prefab or mobile home. It doesn't clearly say 'single-wide' or 'manufactured home'.",
+   "problems": [
+    "It sits small in its box. The body is a short, wide strip that uses only about half the frame's height, so at every size it looks much smaller than Real Estate and REITs next to it. It looks worst at 16/20, where it shrinks to a speck.",
+    "16px outline: the door is a tiny stub stuck to the left wall, there are no windows, and the legs are 1px ticks. It reads as a vague lump rather than a home.",
+    "16px solid: one dark blob. The door knockout is about 1–2px and almost disappears, and the legs blur into the base.",
+    "The level of detail jumps between sizes: no window at 16, one dash at 20, two small dots at 24, two dashes at 32/48. That isn't a steady progression, and the 24px dots are too small to read.",
+    "The door is pressed against the left wall with no gap. In the outline its stroke merges with the wall, so the shape is unclear at 16–24.",
+    "The roof pitch is so shallow that at small sizes it reads as a box with chamfered corners, not a gabled home. The thin, widely spaced stilt legs make it look like a table or a sign on posts rather than a home on blocks or a chassis.",
+    "The solid's footprint is fine, but its knockouts (the window dashes) are tiny and break up at 16–24."
+   ],
+   "fixes": [
+    "Fill the frame. Keep the long-box proportion (about 2.2:1 instead of the current ~3:1) and make it as wide as the full 24px live area, so the height reaches roughly 14–16px of the 24 grid, in line with the visual weight of the real-estate house.",
+    "Replace the two stilt legs with a clear chassis cue: a short, thick base line with two small wheels or blocks underneath, or a hitch tongue on one end. That says 'mobile/manufactured' without turning it into a table.",
+    "Make the roof pitch steeper, or use a clear low gable with an overhang, so it still reads as a house at 16px.",
+    "Move the door in from the left wall by at least one stroke width. Pick one window treatment (a single wide rectangle) and use it at every size from 20 to 48. At 16 use only the door and one window, drawn to the pixel grid.",
+    "16px: redraw it on the pixel grid with at least 1px clear space between the door and the walls. Merge the legs into a single base or two 2px blocks.",
+    "Solid: make the door and window knockouts at least 2px at 16 and 20. Replace the dot pair with one rectangle knockout so it doesn't break up."
+   ]
+  },
+  "cost": 1.41
  }
 ]
