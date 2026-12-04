@@ -6469,5 +6469,40 @@
    ]
   },
   "cost": 1.41
+ },
+ {
+  "date": "2026-12-04",
+  "at": "2026-12-04T07:15:01.853Z",
+  "mode": "add",
+  "id": "aircraft-finance",
+  "name": "Aircraft Finance",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: Recognition: from the front, a turbofan is just curved blades in a circle, which is the standard camera-aperture / fan / spiral glyph. Without the label, a finance user would not think of aircraft. Seen in the sheet beside the other circular glyphs (market-stabilisation lifebuoy, sovereigns globe, equity-volatility gauge), it reads as a generic round symbol.; Detail changes between sizes: the 48px drawing adds a thick double nacelle ring and more blades, while 16–32px have one thin ring. ",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 3,
+   "solid": 3,
+   "consistency": 3,
+   "distinct": 3,
+   "verdict": "fail",
+   "reads_as": "A camera aperture/shutter iris, a desk or vent fan, or a pinwheel. It does not read as a jet engine or aircraft, and nothing ties it to aviation.",
+   "problems": [
+    "Recognition: from the front, a turbofan is just curved blades in a circle, which is the standard camera-aperture / fan / spiral glyph. Without the label, a finance user would not think of aircraft. Seen in the sheet beside the other circular glyphs (market-stabilisation lifebuoy, sovereigns globe, equity-volatility gauge), it reads as a generic round symbol.",
+    "Detail changes between sizes: the 48px drawing adds a thick double nacelle ring and more blades, while 16–32px have one thin ring. The 48px looks like a different icon and is far heavier than its neighbours at 48 (anchor, truck, rail).",
+    "Small sizes: at 16px the curved blades and the centre hub merge into a busy swirl. The blade gaps are under about 1px and the counters look clogged in both outline and solid.",
+    "Solid: the knockouts are thin curved slivers. At 16–24px the solid looks like a black disc with faint scratches, and the blade shapes are lost.",
+    "Distinctness: it sits too close to common shutter/fan/aperture icons, so it is open to a 'looks copied from a known icon' reading. It also shows nothing of aircraft, so it fails to set itself apart from the parent's existing aviation siblings (aerospace-defense plane, airlines) in a way that makes sense.",
+    "No aviation cue: the set already uses a plane silhouette (aerospace-defense) and a plane with a ground line (airlines). This icon drops the plane altogether instead of reusing that metaphor with a finance modifier."
+   ],
+   "fixes": [
+    "Draw the engine in side or three-quarter view instead of face-on: a nacelle capsule (rounded inlet lip, tapered exhaust cone) hanging from a short pylon or wing stub. That reads as a jet engine and not as a fan or aperture.",
+    "Alternatively, reuse the set's plane metaphor from data/metaphors.json and add a finance modifier that differs from airlines and aerospace-defense, e.g. a plane above a lease tag or a plane with a coin or document badge (no currency symbols or text).",
+    "If the face-on fan is kept, add an unmistakable aviation cue: a pylon or wing stub coming off the top of the nacelle ring, and a spinner cone with a clear hub. Cut the blades to 5–6 straighter, wider blades so the gaps are at least 1.5px at 16px.",
+    "Keep the same structure at every size: one ring weight and the same blade count from 16 to 48. Draw the 48px with the set's standard stroke instead of the heavy double ring.",
+    "Solid: use a filled nacelle with 2–3 bold knockouts (inlet opening, hub) rather than thin curved slits. Make sure each knockout is at least 1.5px at 16px and that the footprint matches the outline."
+   ]
+  },
+  "cost": 1.79
  }
 ]
