@@ -6609,5 +6609,43 @@
    ]
   },
   "cost": 1.84
+ },
+ {
+  "date": "2026-12-04",
+  "at": "2026-12-04T07:33:06.388Z",
+  "mode": "add",
+  "id": "quantum-encryption-risk",
+  "name": "Quantum Encryption Risk",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: 16/20/24: the atom has only two crossing ellipses, and they knot into a scribble around a nucleus dot that clogs. The orbit shape doesn't read as an atom.; 16/20/24: the glyph fills only about 60–65% of the frame. The 32/48 drawings fill much more, so the small sizes sit small in their box compared with their own larger sizes and with neighbours such as safe-haven-gold and sanctions lock.; The drawings are inconsistent across sizes: 16–24 use a 2-orbit atom with a thin lock, while 32/48 s",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 2,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "At 32/48: an atom with a padlock (at 48 the atom reads as the React logo). At 16–24: a tangled scribble with a tiny lock in the corner. It reads as 'atom + lock' at best, not clearly as 'risk'.",
+   "problems": [
+    "16/20/24: the atom has only two crossing ellipses, and they knot into a scribble around a nucleus dot that clogs. The orbit shape doesn't read as an atom.",
+    "16/20/24: the glyph fills only about 60–65% of the frame. The 32/48 drawings fill much more, so the small sizes sit small in their box compared with their own larger sizes and with neighbours such as safe-haven-gold and sanctions lock.",
+    "The drawings are inconsistent across sizes: 16–24 use a 2-orbit atom with a thin lock, while 32/48 switch to a 3-orbit atom with a much heavier lock. They look like two different icons.",
+    "Intended picture is an OPEN lock. At 48 (and arguably 32) the shackle looks closed or nearly closed, so the 'risk / broken encryption' meaning is lost. At 16 the open gap is a single pixel and disappears.",
+    "At 48 the 3-orbit atom with a central dot is nearly identical to the React logo, a brand-mark risk.",
+    "Solid: the lock body is filled, but the atom stays as strokes with no knockout separating the lock from the orbits it overlaps. At 16/20 the lock merges into the orbit lines. The solid footprint also looks smaller than the outline at 16.",
+    "The lock overlaps the atom orbits with no clear gap or cut-out, so the shapes collide at every size."
+   ],
+   "fixes": [
+    "Use one composition at every size: an atom with 3 orbits (or 2 orbits plus a clear nucleus) in the upper left, about 16px across in the 24 master, and an open padlock in the lower right. Redraw each size from the 24 master with simplified detail, not a different design.",
+    "Make the shackle clearly open at every size: lift one leg well clear of the body (at least 2px gap at 16, 3px at 24) so 'unlocked' reads instantly.",
+    "Cut a 1.5–2px knockout gap in the orbits where they pass behind the lock, in both outline and solid, so the two shapes don't collide.",
+    "Scale the composition up to fill the frame like its neighbours: about 20–21px of live area at 24, and the equivalent at 16/20.",
+    "At 16/20, drop to 2 clean orbits with no nucleus dot (or a 2px solid nucleus), and give the lock a simple 6×5 body with no keyhole.",
+    "Change the atom so it doesn't match the React logo: e.g. use 2 orbits plus one electron dot on an orbit, or tilt the orbits off the 0/60/120° symmetry.",
+    "Solid: fill the lock body with a keyhole knockout, and fill the nucleus. Keep the outline's footprint exactly."
+   ]
+  },
+  "cost": 1.89
  }
 ]
