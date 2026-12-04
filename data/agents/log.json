@@ -6573,5 +6573,41 @@
    ]
   },
   "cost": 2.96
+ },
+ {
+  "date": "2026-12-04",
+  "at": "2026-12-04T07:27:29.742Z",
+  "mode": "add",
+  "id": "supranationals",
+  "name": "Supranationals",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: Poles cross too high, just under the flags, so the flags crowd into the centre and nearly touch; the outline at 16/20px reads as scissors or tongs rather than two flags.; Flags are too small compared with the long thin poles, so the visual weight is much lower than the sovereigns globe and the other icons in the sheet; the icon looks spindly and sits small in its frame.; The wavy, notched flag outlines leave holes only 1–2px wide at 16/20px; they close up into cramped rings.; The solid at",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 3,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "Two crossed flags on poles (signal/rally flags); at 16–20px the solid reads as a bowtie or crossed axes on stilts.",
+   "problems": [
+    "Poles cross too high, just under the flags, so the flags crowd into the centre and nearly touch; the outline at 16/20px reads as scissors or tongs rather than two flags.",
+    "Flags are too small compared with the long thin poles, so the visual weight is much lower than the sovereigns globe and the other icons in the sheet; the icon looks spindly and sits small in its frame.",
+    "The wavy, notched flag outlines leave holes only 1–2px wide at 16/20px; they close up into cramped rings.",
+    "The solid at 16/20px merges into one bowtie blob: the filled flags touch at the poles with no knockout, and the poles below join into a thin inverted V.",
+    "It shows flags but not 'supranational': nothing suggests nations acting together and there is no visual link to the parent globe. It fits a sports or signalling concept equally well.",
+    "Pole stroke looks thinner than the flag outline stroke at 24px, breaking the even stroke weight of the set."
+   ],
+   "fixes": [
+    "Move the pole crossing down to about 55–60% of the height and spread the flags outward, leaving at least a 2px gap at 24px (1.5px at 16px) between the flags and the crossing.",
+    "Make the flags about 40% bigger (around 9x7 units each at 24px) and shorten the poles so the icon fills the 2–22 unit area like the globe and anchor.",
+    "At 16/20px, drop the wave and notch and use a plain rectangle or slightly slanted parallelogram so the outline's inner hole stays at least 2px wide.",
+    "In the solid, add a background-coloured gap where each flag crosses the other pole, or offset the flags so they never touch; keep two separate filled flags at 16px.",
+    "Use the same stroke width for poles and flag outlines (match the set's 2px at 24px).",
+    "Consider tying it to the parent: two small crossed flags in front of a partial globe arc, or a single flag with a ring of dots. Check data/metaphors.json first."
+   ]
+  },
+  "cost": 1.84
  }
 ]
