@@ -6504,5 +6504,40 @@
    ]
   },
   "cost": 1.79
+ },
+ {
+  "date": "2026-12-04",
+  "at": "2026-12-04T07:25:07.561Z",
+  "mode": "add",
+  "id": "oil-supply-glut",
+  "name": "Oil Supply Glut",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The icon sits small in its box. At 16, 20 and 24px the cluster takes up roughly the middle half of the frame and leaves wide empty margins top and sides. Neighbouring icons fill the frame, and this one doesn't.; 16px outline is clogged. Each barrel is about 3px wide, so the hoop lines merge with the outer stroke and the five shapes blur into a cluster of 'θ' glyphs.; 16px and 20px solid: the hoop knockouts shrink to dots or are lost, so the barrels read as plain blobs and the barrel cue d",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 2,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "At 32/48px, a pyramid of five barrels (2 on 3), so a stockpile at best. At 16–24px it looks like a clump of small rounded pills or ice-cube trays rather than oil barrels.",
+   "problems": [
+    "The icon sits small in its box. At 16, 20 and 24px the cluster takes up roughly the middle half of the frame and leaves wide empty margins top and sides. Neighbouring icons fill the frame, and this one doesn't.",
+    "16px outline is clogged. Each barrel is about 3px wide, so the hoop lines merge with the outer stroke and the five shapes blur into a cluster of 'θ' glyphs.",
+    "16px and 20px solid: the hoop knockouts shrink to dots or are lost, so the barrels read as plain blobs and the barrel cue disappears.",
+    "The barrels are drawn as rounded capsules with flat hoops and no rim ellipse or bulge. Even at 48px they read as pills or batteries more than oil drums, which weakens recognition.",
+    "Five barrels with two hoops each is too much detail for this set at small sizes. It is denser than the rest of the set.",
+    "The 'near' preview shows only this icon, with no parent or siblings, so distinctness against the parent couldn't be confirmed."
+   ],
+   "fixes": [
+    "Cut to three barrels (2 on the bottom, 1 on top, or 1 on 2) and scale them up so the stack fills the live area, about 20×20 of 24, like the neighbouring icons.",
+    "Draw 16px and 20px separately with only 2–3 barrels and one hoop line each, or a single rim line. Keep at least 1.5px of clear space between barrels and between hoop and outline.",
+    "Give each barrel a clear oil-drum silhouette: a flat top rim (a short horizontal line or shallow ellipse at the top) and straight sides with slightly rounded corners, not a capsule.",
+    "In solid, make the hoop knockouts at least 1.5px thick at 16/20 and keep the gaps between barrels as clear knockouts so the outline and solid footprints match.",
+    "Optionally put a ground line or a down arrow above the stack to signal excess or falling price. Only do this if it stays distinct from existing commodity and inventory icons; check data/metaphors.json for an existing barrel metaphor first."
+   ]
+  },
+  "cost": 1.14
  }
 ]
