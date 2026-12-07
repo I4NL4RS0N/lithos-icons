@@ -7042,5 +7042,41 @@
    ]
   },
   "cost": 1.21
+ },
+ {
+  "date": "2026-12-07",
+  "at": "2026-12-07T23:40:36.170Z",
+  "mode": "add",
+  "id": "mergers-and-acquisitions",
+  "name": "Mergers & Acquisitions",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: At 16px and 20px the two upper blocks are only about 4px across, and their outline counters shrink to about 1px. The arrowheads collapse into dots between them, so the top half becomes a clogged cluster of tiny shapes.; In the solid style at 16 and 20, the filled blocks and arrowheads merge into one dark lump with no knockouts. The 'two things moving into one' story is lost.; The proportions are unbalanced: the upper blocks are much smaller than the base and smaller than detail elements e",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 3,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "Two small squares with arrows dropping into a wide empty tray. It reads as a generic 'collect / combine into' flowchart, or an inbox or sorting diagram. A finance professional would not reliably say 'M&A'.",
+   "problems": [
+    "At 16px and 20px the two upper blocks are only about 4px across, and their outline counters shrink to about 1px. The arrowheads collapse into dots between them, so the top half becomes a clogged cluster of tiny shapes.",
+    "In the solid style at 16 and 20, the filled blocks and arrowheads merge into one dark lump with no knockouts. The 'two things moving into one' story is lost.",
+    "The proportions are unbalanced: the upper blocks are much smaller than the base and smaller than detail elements elsewhere in the set. Combined, the parts look like a diagram rather than one icon.",
+    "The base rectangle is a plain empty box with nothing showing the two inputs have joined. Nothing says 'combined entity', so the picture reads as a tray or inbox rather than a merger.",
+    "The silhouette is wide and short, leaving empty space above and below at 16–24. It feels lighter and smaller than neighbours like medical-devices and money-market-funds.",
+    "The near preview shows only this icon, with no parent or siblings, so distinctness against the parent could not be checked visually."
+   ],
+   "fixes": [
+    "Make the two input blocks much bigger, about 7–8px squares on the 24px grid with at least a 3px inner counter. At 16px, use filled-looking 4px squares with no counter, or 5px squares with a 1px counter, drawn separately for that size.",
+    "Drop the separate arrows at 16 and 20. Use short converging diagonal stems, or butt the blocks against the base with a 1.5px gap, so the scene is two blocks over one wider block. Keep arrowheads only at 32 and 48.",
+    "Show the result as a combination: split the base block with a central seam line or notch, or draw it as two halves joined like interlocking pieces, so it reads as 'two became one'.",
+    "Stretch the composition to the full live area (about 2–22 vertically on the 24px grid), so its height matches neighbours like nonprofit-institutions and medical-devices.",
+    "Solid: keep a clear stroke-width gap between the input blocks and the base, and between the arrows and blocks. Knock out the base seam so the solid version keeps the merge cue.",
+    "Re-render the near preview with the parent and siblings so distinctness can be checked."
+   ]
+  },
+  "cost": 1.79
  }
 ]
