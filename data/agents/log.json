@@ -7007,5 +7007,40 @@
    ]
   },
   "cost": 0.87
+ },
+ {
+  "date": "2026-12-07",
+  "at": "2026-12-07T23:34:27.762Z",
+  "mode": "add",
+  "id": "long-term-bond-yields",
+  "name": "Long-Term Bond Yields",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: Nothing in the picture is specific to the concept. One rising curve on two axes is the stock 'analytics/line chart' glyph. Nothing marks maturity points, the long end or bonds, so without the label it would not be read as long-term bond yields.; The outline at 16, 20 and 24 is very sparse: two axis strokes, one thin arc and a small ring. On sheet-24 and sheet-16 it looks noticeably lighter and emptier than its neighbours (life-settlements, marine-loans, gambling-betting). Roughly the top-",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 4,
+   "solid": 3,
+   "consistency": 3,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "A generic line chart: an L-shaped axis with one rising curve that flattens and ends in a dot. A reader would call it 'growth', 'analytics' or 'chart'. Nothing in it says yield curve, bonds or long-term. The solid reads as a dome or quarter-circle area chart.",
+   "problems": [
+    "Nothing in the picture is specific to the concept. One rising curve on two axes is the stock 'analytics/line chart' glyph. Nothing marks maturity points, the long end or bonds, so without the label it would not be read as long-term bond yields.",
+    "The outline at 16, 20 and 24 is very sparse: two axis strokes, one thin arc and a small ring. On sheet-24 and sheet-16 it looks noticeably lighter and emptier than its neighbours (life-settlements, marine-loans, gambling-betting). Roughly the top-right half of the frame is empty space.",
+    "The maturity-point dots appear only at 32 and 48. At 16, 20 and 24 the only data point is the end ring, so the picture changes between sizes and the small sizes lose the 'curve through tenors' idea.",
+    "The solid fills the area under the curve, making a big dome or quarter-circle blob. It reads as a hill, a bell or a pie quarter, not a yield curve. At 16px the end dot almost merges into the dome.",
+    "The outline and solid tell different stories: the outline is a line, the solid is an area. The solid's visual mass is much heavier than the outline's.",
+    "The near-siblings preview shows only this icon, with no parent or siblings. Nearness to the parent could not be checked; the score is based on the full sheet only."
+   ],
+   "fixes": [
+    "Make it a real yield curve. Draw 4–5 evenly spaced tenor points (dots, or short ticks on the x-axis) joined by a concave-down curve that flattens at the right. Emphasise the long end, for example with a larger filled point or a bracket or highlight over the last two tenors. Show the dots at every size, using 3 at 16px if needed.",
+    "Add a bond cue that ties it to the concept, for example a small certificate or scroll shape sitting at the long end. Or reuse the existing bond metaphor from data/metaphors.json (municipal-bonds or covered-bonds) instead of inventing a new one.",
+    "Fill the frame. Start the curve higher and run it to the right edge, so it reaches the same visual weight and bounding box as its neighbours at 16, 20 and 24.",
+    "Solid: don't fill the area under the curve. Keep the curve as a stroke and make the tenor points filled discs, optionally with a filled bond badge. If an area is used, keep it as a shallow band and leave a clear gap of at least 1px at 16px between the end dot and the fill.",
+    "Keep the same composition across all five sizes, drawing each size separately from the 24px master. Don't add or drop the data points depending on size."
+   ]
+  },
+  "cost": 1.21
  }
 ]
