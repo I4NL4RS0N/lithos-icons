@@ -360,5 +360,8 @@
  ],
  "gas-cylinder": [
   "propane-distribution"
+ ],
+ "clock-moon": [
+  "extended-hours-trading"
  ]
 }

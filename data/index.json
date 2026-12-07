@@ -188,6 +188,23 @@
     "since": "0.1.0"
   },
   {
+    "id": "extended-hours-trading",
+    "name": "24-Hour Trading",
+    "kind": "theme",
+    "metaphor": "clock-moon",
+    "keywords": [
+      "23-hour trading",
+      "24/7 trading",
+      "extended hours",
+      "overnight trading",
+      "after-hours liquidity"
+    ],
+    "reduction": "A large clock face (hands at twelve and nine) with a crescent moon tucked into its lower-right corner, the dial cut clear around it: the market clock keeps running into the night. Same parts at every size; 16/20 use a slightly larger moon and a deeper bite so the crescent stays open, 32/48 a slimmer crescent. Solid: dial filled with the hands knocked out; crescent filled.",
+    "status": "active",
+    "replacedBy": null,
+    "since": "0.1.0"
+  },
+  {
     "id": "financial-guaranties",
     "name": "Financial Guaranties",
     "kind": "industry",

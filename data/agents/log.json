@@ -6897,5 +6897,41 @@
    ]
   },
   "cost": 1.63
+ },
+ {
+  "date": "2026-12-07",
+  "at": "2026-12-07T23:19:42.428Z",
+  "mode": "add",
+  "id": "extended-hours-trading",
+  "name": "24-Hour Trading",
+  "kind": "theme",
+  "picture": "clock-moon",
+  "moves": "Shifts liquidity, spreads and volatility in US equities and retail brokerages as trading hours extend.",
+  "source": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651",
+  "result": "added",
+  "attempts": 1,
+  "scores": {
+   "recognisable": 4,
+   "small_sizes": 4,
+   "solid": 4,
+   "consistency": 4,
+   "distinct": 5,
+   "verdict": "pass",
+   "reads_as": "A clock with a crescent moon at the lower right: after-hours or overnight time, so extended-hours trading. It is the standard picture for this idea and isn't tied to any brand.",
+   "problems": [
+    "The near-preview image is the same as the main preview. It shows no parent or sibling icons, so I checked distinctness only against the full sheets. Nothing else in the set uses a clock or moon. The nearest icons are equity-volatility (a gauge) and life-settlements (an hourglass), and both are clearly different.",
+    "At 16px solid the crescent is small and its inner curve is shallow, so it nearly reads as a round blob attached to the clock disc. It is still readable, but only just.",
+    "At 16px outline the moon's inner cut-out is only about 2px across. The crescent holds up, but there is no room to spare.",
+    "The moon suggests after-hours or overnight trading more than literally 24 hours a day. That suits the id (extended-hours-trading) but not exactly the label '24-Hour Trading'.",
+    "The clock is offset to the upper left to make room for the moon, so the main shape looks a little smaller than in single-object neighbours like the it-services cloud. The combined shape still fills the frame from corner to corner, so this is acceptable."
+   ],
+   "fixes": [
+    "Optional polish, not required to pass: at 16px solid, deepen the crescent's inner cut (move the cutting circle's centre further toward the upper right) so the moon stays clearly crescent-shaped.",
+    "Optional: at 16px outline, make the crescent slightly larger (about 0.5px bigger radius) and keep at least a 1px knockout gap between it and the clock ring."
+   ]
+  },
+  "mapped": 0,
+  "why": "Markets are moving to near round-the-clock equity trading.",
+  "cost": 0.55
  }
 ]

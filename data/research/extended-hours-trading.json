@@ -1,0 +1,829 @@
+{
+  "concept": "extended-hours-trading",
+  "query": "clock moon",
+  "fetched": "2026-12-07T23:11:17.681Z",
+  "topTerms": [
+    [
+      "clock",
+      50
+    ],
+    [
+      "moon",
+      49
+    ],
+    [
+      "time",
+      29
+    ],
+    [
+      "night",
+      27
+    ],
+    [
+      "midnight",
+      10
+    ],
+    [
+      "hour",
+      9
+    ],
+    [
+      "night time",
+      8
+    ],
+    [
+      "night-time",
+      8
+    ],
+    [
+      "sleep",
+      7
+    ],
+    [
+      "alarm",
+      6
+    ],
+    [
+      "watch",
+      6
+    ],
+    [
+      "new-years-eve",
+      5
+    ],
+    [
+      "stars",
+      4
+    ],
+    [
+      "nighttime",
+      3
+    ],
+    [
+      "lunate",
+      3
+    ],
+    [
+      "crescent-moon",
+      2
+    ],
+    [
+      "sky",
+      2
+    ],
+    [
+      "pm",
+      2
+    ],
+    [
+      "clouds",
+      2
+    ],
+    [
+      "darkness",
+      2
+    ],
+    [
+      "crescent",
+      2
+    ],
+    [
+      "wellness",
+      2
+    ],
+    [
+      "sun",
+      2
+    ],
+    [
+      "sleeping",
+      2
+    ],
+    [
+      "fasting",
+      2
+    ],
+    [
+      "sehri time",
+      2
+    ],
+    [
+      "islamic",
+      2
+    ],
+    [
+      "ramadhan",
+      2
+    ],
+    [
+      "ramadhan-month",
+      2
+    ],
+    [
+      "sehri-time",
+      2
+    ],
+    [
+      "happy-new-year",
+      2
+    ],
+    [
+      "countdown",
+      2
+    ],
+    [
+      "cycle",
+      2
+    ],
+    [
+      "moon hour",
+      1
+    ],
+    [
+      "moon-hour",
+      1
+    ],
+    [
+      "ramadan time",
+      1
+    ],
+    [
+      "ramadan-time",
+      1
+    ],
+    [
+      "star",
+      1
+    ],
+    [
+      "bone",
+      1
+    ],
+    [
+      "ghost",
+      1
+    ]
+  ],
+  "sources": {
+    "nounProject": {
+      "results": [
+        {
+          "title": "Night",
+          "tags": [
+            "clock",
+            "crescent-moon",
+            "moon",
+            "night",
+            "sky"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5513161-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Night",
+          "tags": [
+            "clock",
+            "crescent-moon",
+            "moon",
+            "night",
+            "sky"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5513118-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Night",
+          "tags": [
+            "clock",
+            "moon",
+            "night",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5463968-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "night time",
+          "tags": [
+            "clock",
+            "hour",
+            "moon",
+            "night-time",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7660226-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "moon hour",
+          "tags": [
+            "alarm",
+            "clock",
+            "moon",
+            "moon-hour",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7506107-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "night time",
+          "tags": [
+            "clock",
+            "midnight",
+            "moon",
+            "night-time",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5681579-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "nighttime",
+          "tags": [
+            "clock",
+            "moon",
+            "night",
+            "nighttime",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4797503-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Night",
+          "tags": [
+            "alarm",
+            "clock",
+            "moon",
+            "night",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4788010-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Night",
+          "tags": [
+            "alarm",
+            "clock",
+            "moon",
+            "night",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4787892-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "pm",
+          "tags": [
+            "clock",
+            "moon",
+            "night",
+            "pm",
+            "watch"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4351598-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Time",
+          "tags": [
+            "clock",
+            "moon",
+            "night",
+            "time",
+            "watch"
+          ],
+          "thumb": "https://static.thenounproject.com/png/3620668-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Time",
+          "tags": [
+            "clock",
+            "moon",
+            "night",
+            "time",
+            "watch"
+          ],
+          "thumb": "https://static.thenounproject.com/png/3620606-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "ramadan time",
+          "tags": [
+            "clock",
+            "hour",
+            "moon",
+            "night",
+            "ramadan-time",
+            "star"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8311231-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "clock",
+          "tags": [
+            "bone",
+            "clock",
+            "clock",
+            "ghost",
+            "halloween",
+            "moon"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8071847-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "night time",
+          "tags": [
+            "clock",
+            "midnight",
+            "moon",
+            "night",
+            "night-time",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7751279-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "nighttime",
+          "tags": [
+            "clock",
+            "clouds",
+            "darkness",
+            "moon",
+            "nighttime",
+            "stars"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7010308-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "nighttime",
+          "tags": [
+            "clock",
+            "clouds",
+            "darkness",
+            "moon",
+            "nighttime",
+            "stars"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6916199-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "night time",
+          "tags": [
+            "clock",
+            "crescent",
+            "moon",
+            "night",
+            "night-time",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6894055-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "night time",
+          "tags": [
+            "clock",
+            "crescent",
+            "moon",
+            "night-time",
+            "sleep",
+            "watch"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6894022-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "midnight",
+          "tags": [
+            "clock",
+            "midnight",
+            "moon",
+            "night",
+            "sleep",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6459638-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "sleep",
+          "tags": [
+            "clock",
+            "moon",
+            "sleep",
+            "stars",
+            "time",
+            "wellness"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6269130-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "sleep",
+          "tags": [
+            "clock",
+            "moon",
+            "sleep",
+            "stars",
+            "time",
+            "wellness"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6269110-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Time",
+          "tags": [
+            "clock",
+            "day",
+            "moon",
+            "night",
+            "sun",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6243031-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "sleeping",
+          "tags": [
+            "clock",
+            "moon",
+            "night",
+            "sleep",
+            "sleeping",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6016366-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "sleeping",
+          "tags": [
+            "clock",
+            "moon",
+            "night",
+            "sleep",
+            "sleeping",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6016337-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "night time",
+          "tags": [
+            "clock",
+            "moon",
+            "night-time",
+            "sleep-time",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5864475-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "night time",
+          "tags": [
+            "clock",
+            "moon",
+            "night",
+            "night-time",
+            "time",
+            "watch"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5678095-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Night",
+          "tags": [
+            "alarm",
+            "clock",
+            "hour",
+            "moon",
+            "night",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4905642-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Night",
+          "tags": [
+            "alarm",
+            "clock",
+            "hour",
+            "moon",
+            "night",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4905628-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Night",
+          "tags": [
+            "alarm",
+            "clock",
+            "hour",
+            "moon",
+            "night",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4905547-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "standby mode",
+          "tags": [
+            "clock",
+            "moon",
+            "standby",
+            "standby-mode",
+            "time",
+            "wait"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4538333-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "sahur time",
+          "tags": [
+            "clock",
+            "fasting",
+            "moon",
+            "sahur",
+            "sahur-time",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/2389338-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "sleep",
+          "tags": [
+            "clock",
+            "evening",
+            "moon",
+            "night",
+            "person",
+            "sleep"
+          ],
+          "thumb": "https://static.thenounproject.com/png/668036-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "dinner",
+          "tags": [
+            "clock",
+            "dinner",
+            "moon",
+            "plate",
+            "pm",
+            "utensils"
+          ],
+          "thumb": "https://static.thenounproject.com/png/668031-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "sehri time",
+          "tags": [
+            "clock",
+            "islamic",
+            "moon",
+            "ramadhan",
+            "ramadhan-month",
+            "sehri-time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7816024-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "sehri time",
+          "tags": [
+            "clock",
+            "islamic",
+            "moon",
+            "ramadhan",
+            "ramadhan-month",
+            "sehri-time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7815992-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "night time",
+          "tags": [
+            "clock",
+            "hour",
+            "moon",
+            "night-time",
+            "night-time",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7660272-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Iftar",
+          "tags": [
+            "clock",
+            "eid-mubarak",
+            "fasting",
+            "iftar",
+            "moon",
+            "ramadan"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6746941-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "green clock",
+          "tags": [
+            "clock",
+            "green-clock",
+            "green-time",
+            "moon",
+            "sun",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6424039-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "midnight",
+          "tags": [
+            "clock",
+            "midnight",
+            "moon",
+            "new-years-eve",
+            "party"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5691311-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "midnight",
+          "tags": [
+            "clock",
+            "happy-new-year",
+            "midnight",
+            "moon",
+            "night"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4733101-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "midnight",
+          "tags": [
+            "clock",
+            "happy-new-year",
+            "midnight",
+            "moon",
+            "night"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4704967-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "midnight",
+          "tags": [
+            "clock",
+            "lunate",
+            "midnight",
+            "moon",
+            "new-years-eve",
+            "night"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5691342-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "midnight",
+          "tags": [
+            "celebration",
+            "clock",
+            "midnight",
+            "moon",
+            "new-years-eve",
+            "night"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5393549-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "midnight",
+          "tags": [
+            "clock",
+            "countdown",
+            "lunate",
+            "midnight",
+            "moon",
+            "new-years-eve"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5393534-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "midnight",
+          "tags": [
+            "clock",
+            "countdown",
+            "lunate",
+            "midnight",
+            "moon",
+            "new-years-eve"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5393513-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "One A.m.",
+          "tags": [
+            "clock",
+            "cycle",
+            "early",
+            "hour",
+            "moon",
+            "morning",
+            "night",
+            "one-am",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/220129-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "three quarters Hour",
+          "tags": [
+            "cheese",
+            "clock",
+            "face",
+            "pacman",
+            "period",
+            "quarter-moon",
+            "section",
+            "three-quarters-hour",
+            "time"
+          ],
+          "thumb": "https://static.thenounproject.com/png/487228-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Smartwatch",
+          "tags": [
+            "burden",
+            "clock",
+            "hour",
+            "imprint",
+            "moon",
+            "object",
+            "smartwatch",
+            "technology",
+            "this-day",
+            "time",
+            "watch"
+          ],
+          "thumb": "https://static.thenounproject.com/png/298257-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "twelve p.m.",
+          "tags": [
+            "clock",
+            "cycle",
+            "eat",
+            "hour",
+            "lunch",
+            "meal",
+            "moon",
+            "night",
+            "noon",
+            "twelve",
+            "twelve-pm"
+          ],
+          "thumb": "https://static.thenounproject.com/png/220150-84.png",
+          "licence": "creative-commons-attribution"
+        }
+      ]
+    },
+    "iconfinder": {
+      "skipped": "ICONFINDER_KEY not set"
+    }
+  },
+  "decision": {
+    "metaphor": null,
+    "rationale": null
+  }
+}
