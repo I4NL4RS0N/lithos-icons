@@ -7078,5 +7078,40 @@
    ]
   },
   "cost": 1.79
+ },
+ {
+  "date": "2026-12-07",
+  "at": "2026-12-07T23:47:17.184Z",
+  "mode": "add",
+  "id": "wage-growth",
+  "name": "Wage Growth",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: Recognisability: an up arrow filling a document outline is the standard UI 'upload file' glyph. Nothing marks the document as a payslip rather than a till receipt, so the wage/pay meaning doesn't come through. With the torn edge it reads just as easily as 'expenses/prices rising'.; The arrow takes up the whole interior. Its head nearly touches the top edge of the document, and at 16px and 20px outline the arrowhead strokes merge into the top border, so the top of the icon clogs.; Nothing ",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 3,
+   "solid": 4,
+   "consistency": 4,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "A receipt (zigzag torn bottom) with a large up arrow, which most people would read as \"upload receipt/document\" or \"rising expenses\", not as a payslip or wage growth.",
+   "problems": [
+    "Recognisability: an up arrow filling a document outline is the standard UI 'upload file' glyph. Nothing marks the document as a payslip rather than a till receipt, so the wage/pay meaning doesn't come through. With the torn edge it reads just as easily as 'expenses/prices rising'.",
+    "The arrow takes up the whole interior. Its head nearly touches the top edge of the document, and at 16px and 20px outline the arrowhead strokes merge into the top border, so the top of the icon clogs.",
+    "Nothing payslip-specific is drawn: no lines for pay items and no amount/total row.",
+    "The footprint is narrow (about 14 of 24 units wide). It's acceptable next to other portrait documents such as loans and accounting-services, but it looks light beside the wider neighbours in its row (rmbs, abs, municipal-bonds).",
+    "The 'near' preview shows the icon on its own with no parent or siblings, so distinctness could only be checked against the full sheet. Nothing duplicates it there, but inflation (tag + up arrow) and life-settlements/loans (document) share part of the visual language."
+   ],
+   "fixes": [
+    "Make the document read as a payslip: draw 2–3 short horizontal line items in the upper half of the slip, plus a heavier total line, so it's a pay document rather than a blank page.",
+    "Shrink the arrow and move it out of the centre. Either use a small up-right trend arrow breaking out of the top-right corner of the slip (reusing the growth-arrow metaphor from inflation/us-dollar-strength), or put a small up arrow in a badge at the bottom-right corner. Leave at least 2 units of clearance between the arrow and the document edge.",
+    "Don't centre a vertical arrow inside the page; that is what makes it read as 'upload'.",
+    "Widen the slip slightly (about 16 units) or let the external arrow extend the footprint, so the icon fills the frame as much as its neighbours.",
+    "At 16px, cut the payslip lines down to two strokes and keep the arrow clear of the outline, with a solid-version knockout of at least 1.5px around it.",
+    "Check data/metaphors.json for existing 'payslip' or 'growth-arrow' entries and reuse them."
+   ]
+  },
+  "cost": 2.29
  }
 ]
