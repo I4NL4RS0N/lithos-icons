@@ -6860,5 +6860,42 @@
    ]
   },
   "cost": 1.77
+ },
+ {
+  "date": "2026-12-07",
+  "at": "2026-12-07T23:16:20.287Z",
+  "mode": "add",
+  "id": "social-housing",
+  "name": "Social Housing",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: Outline has no party wall between the two units. The one continuous perimeter with a V roof valley reads as a single M-roofed building, or as the letter M. That is a letterform risk.; The two outline doors are cut into the bottom stroke and joined by a short bottom segment, so the lower half reads as an 'm' glyph rather than two doors.; Outline and solid draw different things. Solid has two separate houses with a vertical gap and no shared wall; outline has one merged shape. The pair does",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 3,
+   "solid": 3,
+   "consistency": 4,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "Outline: one building with an M-shaped double-gable roof, close to a letter 'M' over an 'm' because the two doors run into the base line. Solid: two narrow houses (or church spires) side by side. Neither clearly suggests semi-detached or social housing, and the two styles show different pictures.",
+   "problems": [
+    "Outline has no party wall between the two units. The one continuous perimeter with a V roof valley reads as a single M-roofed building, or as the letter M. That is a letterform risk.",
+    "The two outline doors are cut into the bottom stroke and joined by a short bottom segment, so the lower half reads as an 'm' glyph rather than two doors.",
+    "Outline and solid draw different things. Solid has two separate houses with a vertical gap and no shared wall; outline has one merged shape. The pair doesn't read as one icon in two styles.",
+    "Solid: the gap between the two houses shrinks to a hairline at the roof valley (at 48px the gables touch) and nearly disappears at 16/20px, where it clogs into one blob with two spikes.",
+    "Solid 16px: the door knockouts are tiny slivers. The units are tall and narrow, so the shape reads as spires or pencils rather than houses.",
+    "Outline 16px: door verticals sit about 1px from the outer walls, and the roof valley and door tops crowd together. Counters are tighter than real-estate at 16px.",
+    "Outline and solid at 16/20/24px look slightly narrow and small next to neighbours like real-estate and wholesale-trade; the 48px is fine."
+   ],
+   "fixes": [
+    "Draw a clear semi-detached pair: one wide body with a shared central party-wall stroke from the roof valley down to the ground, so it's obvious that two homes are joined. Keep two gables, but make each unit wider (about 9-10px each at 24px) so they read as houses, not spires.",
+    "Don't cut the doors into the base outline. Draw a closed baseline, then put a small door or window in each unit (a short door or a 2x2 window) set back from the party wall and the outer walls by at least 2px at 24px.",
+    "Make the solid match the outline exactly: the same joined silhouette with one party-wall knockout (stroke-width gap) down the middle and the door knockouts in the same positions. Don't use two separate floating pentagons.",
+    "Keep the roof valley open. Raise the valley point or lower the gable peaks so the V reads at 16px; at 16px use a single knockout per unit (door only) and drop any extra detail.",
+    "At 16/20px, redraw on the pixel grid with at least 2px clear counters between door verticals and the walls. Use the full 14-15px width so the footprint matches real-estate.",
+    "Optionally add a shared chimney on the party wall, or a small grouping cue such as a ground line, to push the reading toward 'housing estate' rather than 'house'. Keep it simple and use no text."
+   ]
+  },
+  "cost": 1.63
  }
 ]
