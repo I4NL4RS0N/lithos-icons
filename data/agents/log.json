@@ -6969,5 +6969,43 @@
    ]
   },
   "cost": 1.73
+ },
+ {
+  "date": "2026-12-07",
+  "at": "2026-12-07T23:30:53.485Z",
+  "mode": "add",
+  "id": "glp-1-obesity-drugs",
+  "name": "Obesity Drugs",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: Sits small in its box: the drawing fills only about the middle 60% of the frame in both width and height at every size. In the sheet it looks clearly smaller and lighter than neighbours like gambling-betting, inflation and life-settlements.; The barrel is squat and almost square, and the needle is a short stub, so it doesn't have the long, thin shape that says 'syringe'. With its tapered bottom it reads as a funnel, a cup or a tap.; Outline at 16px and 20px: the three graduation ticks on ",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 2,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "A short, squat syringe pointing down. At 16–24px it could also pass for a funnel, a tap, or a cup on a stand. It reads as an injection/medical icon, not specifically as obesity drugs.",
+   "problems": [
+    "Sits small in its box: the drawing fills only about the middle 60% of the frame in both width and height at every size. In the sheet it looks clearly smaller and lighter than neighbours like gambling-betting, inflation and life-settlements.",
+    "The barrel is squat and almost square, and the needle is a short stub, so it doesn't have the long, thin shape that says 'syringe'. With its tapered bottom it reads as a funnel, a cup or a tap.",
+    "Outline at 16px and 20px: the three graduation ticks on the left wall merge with the barrel stroke into a dark clump. At 16px the inside looks like an 'E' or a '≡' glyph, which comes close to a letter.",
+    "Two stacked horizontal bars at the top (the plunger handle and the barrel flange) sit too close together. At small sizes they merge into one thick T-bar.",
+    "Solid: the knockouts at 16px and 20px are tiny slits that fill in, so the solid becomes a blob. At 48px the bottom of the barrel has a lumpy notch where it meets the needle hub.",
+    "The tick marks change between sizes: three ticks plus a side ladder on the outline at 48px, but two bars on the solid. Level of detail isn't consistent across sizes and styles.",
+    "Mild overlap with the pharmaceuticals (pill) and hospitals/health-care family. It's acceptable, but a generic syringe adds little that says 'obesity / GLP-1'."
+   ],
+   "fixes": [
+    "Draw the syringe on a 45° diagonal, the usual metaphor, so it runs corner to corner and fills the 24px frame (about 2px padding). Or, if you keep it vertical, stretch it to the full 20px height and make the barrel longer and narrower (roughly 1:2.5).",
+    "Make the needle longer (at least 4px at 24px) and thinner-looking, with a clear hub, so the picture can't be read as a funnel or tap.",
+    "Merge the plunger handle and the flange into a single clearly separated element. Leave at least 2px of open space between the thumb-rest bar and the finger flange, or drop the flange at 16px and 20px.",
+    "At 16px and 20px drop the graduation ticks, or use only one or two short ticks set away from the wall, so nothing reads as an 'E' or '≡'.",
+    "Solid: use one or two bold knockout ticks (at least 1.5px wide at 16px), or a single knockout band showing the liquid level. Smooth the barrel-to-hub join so there's no notch.",
+    "Keep the same tick count and layout across sizes and styles; only simplify when going down in size.",
+    "Optionally pair it with a pen-injector shape (a long cylinder with a dial cap), which is more specific to GLP-1 drugs, while still checking data/metaphors.json for an existing injection metaphor."
+   ]
+  },
+  "cost": 0.87
  }
 ]
