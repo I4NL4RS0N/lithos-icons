@@ -6933,5 +6933,41 @@
   "mapped": 0,
   "why": "Markets are moving to near round-the-clock equity trading.",
   "cost": 0.55
+ },
+ {
+  "date": "2026-12-07",
+  "at": "2026-12-07T23:21:51.284Z",
+  "mode": "add",
+  "id": "public-power",
+  "name": "Public Power",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: 16px and 20px: the bolt inside the house is only 2-3px tall and fills in to a smudge in outline. In solid, the bolt knockout nearly closes up.; 16px and 20px: the service-drop wire and the pole crossarm collapse into a small jagged hook at the top-left. The 'drop' part of the metaphor is lost at the sizes that matter most.; The house is lopsided: the wire meets a clipped left shoulder of the roof. This makes the outline look like a tag (close to the 'inflation' icon's tag outline) rather ",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 3,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "A utility pole with a wire running to a small house with a lightning bolt on it ('home electricity supply'). At 16px the house reads more like a lopsided price tag with a squiggle than a house.",
+   "problems": [
+    "16px and 20px: the bolt inside the house is only 2-3px tall and fills in to a smudge in outline. In solid, the bolt knockout nearly closes up.",
+    "16px and 20px: the service-drop wire and the pole crossarm collapse into a small jagged hook at the top-left. The 'drop' part of the metaphor is lost at the sizes that matter most.",
+    "The house is lopsided: the wire meets a clipped left shoulder of the roof. This makes the outline look like a tag (close to the 'inflation' icon's tag outline) rather than a house.",
+    "It has too much detail for the set: three motifs (pole with crossarm, wire, house with bolt) in one 24px frame, where neighbours use one bold motif. The thin pole beside the small house leaves the icon looking busy and lopsided compared with its row.",
+    "The house holds the visual weight in the lower-right and the top-left is mostly empty. The icon looks smaller and more off-centre than neighbours such as real-estate and utilities.",
+    "Solid version: only the house is filled while the pole and wire stay as lines. The solid gains little weight and the bolt knockout is cramped."
+   ],
+   "fixes": [
+    "Cut it to two motifs. Drop the bolt from the house and let the pole plus wire carry 'power', or keep the bolt and drop the pole. Don't ask a 10px house to hold a glyph.",
+    "Make the house a symmetric pentagon with full-height walls, about 12-13px wide at 24px, so it can't be read as a tag. Attach the drop wire at the roof peak or upper wall, not at a clipped corner.",
+    "Draw the service drop as one clean sagging curve with at least 2px of clearance from the crossarm and the roof. At 16px, simplify it to a straight diagonal and replace the crossarm with a plain T.",
+    "If the bolt stays, make it at least 8px tall at 24px. Draw a separate, simpler bolt (3 segments, 2px knockout gaps) for 16px and 20px rather than shrinking the master.",
+    "Balance the composition so pole and house together fill the 2-22 live area at every size: make the pole about as tall as the house and use the empty top-left space.",
+    "For solid, fill the house and draw the pole at about 2.5px. Check that every knockout stays at least 1.5px open at 16px."
+   ]
+  },
+  "cost": 1.73
  }
 ]
