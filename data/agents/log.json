@@ -6823,5 +6823,42 @@
   "mapped": 4,
   "why": "Fitch 1.2.3 title borrowing the burner flame bottled-gas distribution differs from piped utilities.",
   "cost": 0.5
+ },
+ {
+  "date": "2026-12-07",
+  "at": "2026-12-07T23:14:37.244Z",
+  "mode": "add",
+  "id": "school-districts",
+  "name": "School Districts",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The body is too short and stubby for a bus. The length-to-height ratio is about 1.6:1, and with the separate hood step and oversized wheels the 16, 20 and 24px versions look like a jeep or SUV, not a school bus.; The wheels are oversized and sink deep into the body. At 16 and 20px outline, the wheel rings merge with the lower body line and the hood step, so the bottom half becomes a knot of strokes.; The window row at 16px is a narrow band of tiny cells that blur into one striped bar. It ",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 3,
+   "solid": 3,
+   "consistency": 3,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "At 32 and 48px it reads as a bus. At 16 to 24px it reads as a jeep or off-road SUV: a short, tall cab with a roll-bar row of windows, a stubby hood and big wheels. Nothing in it says 'school bus', and it does not clearly suggest school districts.",
+   "problems": [
+    "The body is too short and stubby for a bus. The length-to-height ratio is about 1.6:1, and with the separate hood step and oversized wheels the 16, 20 and 24px versions look like a jeep or SUV, not a school bus.",
+    "The wheels are oversized and sink deep into the body. At 16 and 20px outline, the wheel rings merge with the lower body line and the hood step, so the bottom half becomes a knot of strokes.",
+    "The window row at 16px is a narrow band of tiny cells that blur into one striped bar. It reads as a roof rack or roll cage, not passenger windows.",
+    "Solid 16 and 20px: the window knockouts are only slivers, and the wheels fuse into the body with no hub or gap. The result is a featureless car-shaped blob.",
+    "Solid wheels have no hub knockout. The outline has hub circles, so the two styles don't match in detail.",
+    "At 16, 20 and 24px the icon sits low and small in its box. The bus is only about 55% of the frame height, so it looks visibly smaller than neighbours like municipal-bonds and automobiles, and the empty space above makes it look bottom-heavy.",
+    "There is little difference from the automobiles and transportation icons at a glance. All are side-view vehicles with two big wheels, and only the window row sets this one apart."
+   ],
+   "fixes": [
+    "Redraw the 24px master as a longer, lower-slung bus. Make the body about 20–21 units long and 11–12 tall, so it is clearly longer than it is tall, and centre it vertically so it fills the frame like its neighbours.",
+    "Keep the short hood as a small step at one end, but make the passenger body clearly dominant: at least 3 square windows plus a driver window, evenly spaced and with gaps of at least 1.5 units at 24px.",
+    "Shrink the wheels to about 4 units in diameter at 24px and drop them so they cut only slightly into the body. Leave a clear gap between the wheel arcs and the body line (break the body stroke around the wheels).",
+    "At 16px use just 2 or 3 large windows and simple solid wheels with no inner hub, so nothing clogs. At 20px use 3 windows.",
+    "Solid: knock out the windows as clear rectangles at least 1.5px wide at 16px, and knock out a gap ring between each wheel and the body (or a hub dot at 32 and 48px) so the wheels separate from the body silhouette.",
+    "Optional: add a short horizontal belt line or a stop-sign arm stub on the side. It is a school-bus cue that sets the icon apart from automobiles and transportation without using text."
+   ]
+  },
+  "cost": 1.77
  }
 ]
