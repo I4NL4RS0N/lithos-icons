@@ -1,0 +1,773 @@
+{
+  "concept": "native-american-finance",
+  "query": "tipi",
+  "fetched": "2026-12-07T22:57:04.650Z",
+  "topTerms": [
+    [
+      "tipi",
+      50
+    ],
+    [
+      "tent",
+      37
+    ],
+    [
+      "camping",
+      14
+    ],
+    [
+      "camp",
+      12
+    ],
+    [
+      "native-american",
+      11
+    ],
+    [
+      "wigwam",
+      9
+    ],
+    [
+      "teepee",
+      9
+    ],
+    [
+      "shelter",
+      8
+    ],
+    [
+      "native",
+      7
+    ],
+    [
+      "tipee",
+      6
+    ],
+    [
+      "indigenous",
+      5
+    ],
+    [
+      "tepee",
+      5
+    ],
+    [
+      "village",
+      4
+    ],
+    [
+      "indian",
+      4
+    ],
+    [
+      "nomadic",
+      3
+    ],
+    [
+      "traditional",
+      3
+    ],
+    [
+      "travel",
+      3
+    ],
+    [
+      "adventure",
+      3
+    ],
+    [
+      "wild-west",
+      3
+    ],
+    [
+      "culture",
+      2
+    ],
+    [
+      "cultural",
+      2
+    ],
+    [
+      "tribal",
+      2
+    ],
+    [
+      "tribe",
+      2
+    ],
+    [
+      "holidays",
+      2
+    ],
+    [
+      "miscellaneous",
+      2
+    ],
+    [
+      "tent-house",
+      2
+    ],
+    [
+      "hiking",
+      2
+    ],
+    [
+      "cowboy",
+      2
+    ],
+    [
+      "western",
+      2
+    ],
+    [
+      "pavilion",
+      2
+    ],
+    [
+      "campfire",
+      2
+    ],
+    [
+      "campsite",
+      2
+    ],
+    [
+      "canvas",
+      2
+    ],
+    [
+      "conical",
+      1
+    ],
+    [
+      "nature",
+      1
+    ],
+    [
+      "beach-tent",
+      1
+    ],
+    [
+      "mexico",
+      1
+    ],
+    [
+      "desert",
+      1
+    ],
+    [
+      "heritage",
+      1
+    ],
+    [
+      "kids",
+      1
+    ]
+  ],
+  "sources": {
+    "nounProject": {
+      "results": [
+        {
+          "title": "Tipi",
+          "tags": [
+            "culture",
+            "indigenous",
+            "native",
+            "shelter",
+            "tent",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8038319-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camping",
+            "tent",
+            "tipi",
+            "tipi",
+            "wigwam"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7670606-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "indigenous",
+            "nomadic",
+            "shelter",
+            "tipi",
+            "traditional"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7392557-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7316918-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7316896-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7316893-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "cultural",
+            "native-american",
+            "tent",
+            "tipi",
+            "tribal",
+            "tribe"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7123035-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "cultural",
+            "native-american",
+            "tent",
+            "tipi",
+            "tribal",
+            "tribe"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7123031-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camping",
+            "native",
+            "tent",
+            "tipi",
+            "village",
+            "wigwam"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6924063-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "holidays",
+            "miscellaneous",
+            "native",
+            "tent",
+            "tipi",
+            "wigwam"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6868900-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "holidays",
+            "miscellaneous",
+            "native",
+            "tent",
+            "tipi",
+            "wigwam"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6868865-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camping",
+            "native",
+            "tent",
+            "tipi",
+            "village",
+            "wigwam"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6754528-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camping",
+            "native",
+            "tent",
+            "tipi",
+            "village",
+            "wigwam"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6658609-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camping",
+            "conical",
+            "native-american",
+            "shelter",
+            "tipi",
+            "traditional"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6507782-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camping",
+            "native",
+            "tent",
+            "tipi",
+            "village",
+            "wigwam"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6213040-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "indigenous",
+            "nomadic",
+            "shelter",
+            "tipi",
+            "traditional"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6028014-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "culture",
+            "indigenous",
+            "nomadic",
+            "teepee",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4214519-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camp",
+            "tent",
+            "tepee",
+            "tipi",
+            "travel"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4130099-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camp",
+            "tent",
+            "tepee",
+            "tipi",
+            "travel"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4130079-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camp",
+            "tent",
+            "tepee",
+            "tipi",
+            "travel"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4129946-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camping",
+            "native-american",
+            "nature",
+            "shelter",
+            "tent",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/3957742-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "indian",
+            "teepee",
+            "tent-house",
+            "tipi",
+            "wigwam"
+          ],
+          "thumb": "https://static.thenounproject.com/png/3357485-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camp",
+            "camping",
+            "tent",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/3026939-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camp",
+            "camping",
+            "tent",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/3026923-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camp",
+            "camping",
+            "tent",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/3026908-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camp",
+            "camping",
+            "tent",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/3026882-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "indian",
+            "native-american",
+            "teepee",
+            "tipi",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/2388753-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "beach-tent",
+            "teepee",
+            "tent",
+            "tent-house",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1996947-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "adventure",
+            "camp",
+            "hiking",
+            "tent",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1899013-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "adventure",
+            "camp",
+            "hiking",
+            "tent",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1899011-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "indigenous",
+            "native-american",
+            "teepee",
+            "tent",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1878155-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "cowboy",
+            "mexico",
+            "native-american",
+            "tipi",
+            "western",
+            "wild-west"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1791660-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "cowboy",
+            "desert",
+            "native-american",
+            "tipi",
+            "western",
+            "wild-west"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1780885-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "heritage",
+            "indian",
+            "native-american",
+            "shelter",
+            "tent",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1676592-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "kids",
+            "play",
+            "tipi",
+            "toy",
+            "toy-store",
+            "toys"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1665377-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "home",
+            "tipee",
+            "tipi",
+            "wigwam"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1574738-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camping",
+            "outdoor",
+            "tent",
+            "tipee",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1560561-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "tent",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1437192-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "native-american",
+            "pavilion",
+            "tent",
+            "tipee",
+            "tipi",
+            "united-states"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1285531-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "teepee",
+            "tent",
+            "tipee",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1187869-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "native-american",
+            "teepee",
+            "tent",
+            "tipee",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1187868-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "teepee",
+            "tent",
+            "tipee",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1187867-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "campfire",
+            "campsite",
+            "shelter",
+            "tent",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1106006-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "campfire",
+            "campsite",
+            "shelter",
+            "tent",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1099829-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "tent",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/1093740-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "indian",
+            "indigenous-people",
+            "teepee",
+            "tent",
+            "tipi",
+            "wild-west"
+          ],
+          "thumb": "https://static.thenounproject.com/png/924483-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "adventure",
+            "camp",
+            "camping",
+            "tent",
+            "tepee",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/827189-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "american-indian",
+            "camping",
+            "tent",
+            "tepee",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/824438-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camp",
+            "canvas",
+            "pavilion",
+            "tent",
+            "tipi"
+          ],
+          "thumb": "https://static.thenounproject.com/png/817794-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Tipi",
+          "tags": [
+            "camp",
+            "canvas",
+            "tent",
+            "tipi",
+            "trip"
+          ],
+          "thumb": "https://static.thenounproject.com/png/817556-84.png",
+          "licence": "creative-commons-attribution"
+        }
+      ]
+    },
+    "iconfinder": {
+      "skipped": "ICONFINDER_KEY not set"
+    }
+  },
+  "decision": {
+    "metaphor": null,
+    "rationale": null
+  }
+}

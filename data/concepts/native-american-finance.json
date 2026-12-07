@@ -1,0 +1,16 @@
+{
+  "id": "native-american-finance",
+  "name": "Native American Finance",
+  "kind": "industry",
+  "parent": "municipal-bonds",
+  "metaphor": "tipi",
+  "keywords": [
+    "tribal finance",
+    "tribal gaming bonds",
+    "Native American bonds"
+  ],
+  "reduction": "Every size: one full-width tipi cover (a single closed triangle) with a pointed door notch cut up from the base and poles crossing out above the apex. 16 and 20: wider door so the notch stays open. 32+: a third, upright pole between the crossed two. Solid: cover filled, the door is part of the silhouette, poles stay strokes.",
+  "status": "active",
+  "replacedBy": null,
+  "since": "0.1.0"
+}

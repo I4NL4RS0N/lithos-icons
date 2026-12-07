@@ -18,5 +18,33 @@
  "project-finance": {
   "fails": 2,
   "last": "judge: It doesn't read as a bridge. A wide curved top bar sits over one narrow, tall arch with a short ground line underneath. That shape is a torii gate or doorway: the deck barely spans past the arch, and there is no water or gap underneath and no road running across. A torii also carries cultural"
+ },
+ "parking-facilities": {
+  "fails": 2,
+  "last": "judge: At 16, 20 and 24px the dial needle is dropped, leaving only a rounded box, a window and a slot. That is the same set of parts as the Rail icon (rounded body, window, short legs), so the two siblings look like near-duplicates in the near preview.; Solid at 16/20/24px is a dark rounded blob wit"
+ },
+ "aircraft-finance": {
+  "fails": 2,
+  "last": "judge: Recognition: from the front, a turbofan is just curved blades in a circle, which is the standard camera-aperture / fan / spiral glyph. Without the label, a finance user would not think of aircraft. Seen in the sheet beside the other circular glyphs (market-stabilisation lifebuoy, sovereigns g"
+ },
+ "toll-roads": {
+  "fails": 2,
+  "last": "judge: At 16 and 20px the boom has no stripes, so nothing marks it as a barrier. It is just a post with a short rounded arm, which looks like a faucet, a flag or a letter F.; The letter-like F silhouette at small sizes breaks the no-letters rule in spirit.; The boom is very short. It reaches only ab"
+ },
+ "stadiums": {
+  "fails": 2,
+  "last": "judge: The top-down plan is abstract. Without the centre line and circle it is just a rectangle inside four bars. At 16 and 20px the centre circle is gone, leaving a rectangle split by one line, so it looks like a battery, film frame or server rack.; At 16px the stands and the pitch outline sit abou"
+ },
+ "supranationals": {
+  "fails": 2,
+  "last": "judge: Poles cross too high, just under the flags, so the flags crowd into the centre and nearly touch; the outline at 16/20px reads as scissors or tongs rather than two flags.; Flags are too small compared with the long thin poles, so the visual weight is much lower than the sovereigns globe and th"
+ },
+ "manufactured-housing": {
+  "fails": 2,
+  "last": "judge: It sits small in its box. The body is a short, wide strip that uses only about half the frame's height, so at every size it looks much smaller than Real Estate and REITs next to it. It looks worst at 16/20, where it shrinks to a speck.; 16px outline: the door is a tiny stub stuck to the left "
+ },
+ "prisons": {
+  "fails": 2,
+  "last": "judge: The full-width horizontal crossbar plus 3–4 vertical bars makes a grid of panes. That reads as an ordinary arched window or a birdcage, not as prison bars. The 'bars' read is what makes the metaphor work, and it gets lost.; 16px outline: a rounded arch, 3 inner bars and a crossbar packed into"
  }
 }

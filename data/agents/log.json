@@ -6754,5 +6754,40 @@
    ]
   },
   "cost": 1.66
+ },
+ {
+  "date": "2026-12-07",
+  "at": "2026-12-07T23:04:19.687Z",
+  "mode": "add",
+  "id": "native-american-finance",
+  "name": "Native American Finance",
+  "kind": "industry",
+  "picture": "tipi",
+  "result": "added",
+  "attempts": 1,
+  "scores": {
+   "recognisable": 4,
+   "small_sizes": 4,
+   "solid": 4,
+   "consistency": 4,
+   "distinct": 4,
+   "verdict": "pass",
+   "reads_as": "A tipi: a triangle with crossed poles sticking out at the top and a pointed door flap at the base. Some viewers may just see a camping tent.",
+   "problems": [
+    "The solid version's 16px door knockout is only a small notch at the base. It still reads as a tipi silhouette, but the door is barely there.",
+    "At 16px the outline is close to paper-forest-product, which is also an open triangle on a base. The crossed poles at the top are the only thing that tells them apart.",
+    "Its visual mass is lighter than nearby boxy icons such as municipal-bonds, nonprofit and pension-funds, because it is a thin triangle with lots of empty space. Its footprint still fills the frame from edge to edge, so this isn't a pass/fail problem.",
+    "The metaphor itself is a risk. A tipi is a Plains-specific image and can come across as a stereotype for tribal or sovereign-nation finance. The concept owner should approve it. It isn't a drawing fault.",
+    "Without the label, a viewer would get 'tipi' but not necessarily 'tribal or Native American finance', which is normal for a picture-level metaphor."
+   ],
+   "fixes": [
+    "Optional: make the solid 16px door knockout about 1px wider and taller so it reads as a clear opening.",
+    "Optional: at 16 and 20px, lengthen the crossed pole tips a little so the tipi stands apart from the paper-forest-product triangle.",
+    "Before release, have the concept owner confirm the tipi metaphor. If it is rejected, use a sovereign or tribal government motif from data/metaphors.json instead."
+   ]
+  },
+  "mapped": 0,
+  "why": "Fitch 3.6 sector with no own icon tribal government and gaming credit is distinct.",
+  "cost": 0.55
  }
 ]
