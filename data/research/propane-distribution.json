@@ -1,0 +1,799 @@
+{
+  "concept": "propane-distribution",
+  "query": "gas cylinder",
+  "fetched": "2026-12-07T23:04:20.479Z",
+  "topTerms": [
+    [
+      "gas-cylinder",
+      50
+    ],
+    [
+      "cylinder",
+      47
+    ],
+    [
+      "gas",
+      45
+    ],
+    [
+      "gas cylinder",
+      31
+    ],
+    [
+      "cooking-gas",
+      26
+    ],
+    [
+      "gas-bottle",
+      25
+    ],
+    [
+      "gas-cylinders",
+      13
+    ],
+    [
+      "gas-tank",
+      12
+    ],
+    [
+      "lpg",
+      6
+    ],
+    [
+      "propane",
+      3
+    ],
+    [
+      "cooking-gas-cylinder",
+      3
+    ],
+    [
+      "fuel",
+      3
+    ],
+    [
+      "gas-container",
+      2
+    ],
+    [
+      "natural-gas",
+      2
+    ],
+    [
+      "flame",
+      2
+    ],
+    [
+      "petrol",
+      2
+    ],
+    [
+      "industry",
+      2
+    ],
+    [
+      "gas leakage",
+      1
+    ],
+    [
+      "gas-leakage",
+      1
+    ],
+    [
+      "lpg-gas",
+      1
+    ],
+    [
+      "pressurized cylinder",
+      1
+    ],
+    [
+      "oxygen",
+      1
+    ],
+    [
+      "pressurized-cylinder",
+      1
+    ],
+    [
+      "eco gas",
+      1
+    ],
+    [
+      "eco-gas",
+      1
+    ],
+    [
+      "propane tank",
+      1
+    ],
+    [
+      "grill",
+      1
+    ],
+    [
+      "heat",
+      1
+    ],
+    [
+      "indian-gas-cylinder",
+      1
+    ],
+    [
+      "propane-tank",
+      1
+    ],
+    [
+      "tank",
+      1
+    ],
+    [
+      "signaling",
+      1
+    ],
+    [
+      "oil-tank",
+      1
+    ],
+    [
+      "gas-burner",
+      1
+    ],
+    [
+      "gas-stove",
+      1
+    ],
+    [
+      "energy",
+      1
+    ],
+    [
+      "industrial",
+      1
+    ],
+    [
+      "storage",
+      1
+    ]
+  ],
+  "sources": {
+    "nounProject": {
+      "results": [
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cylinder",
+            "gas",
+            "gas-cylinder",
+            "gas-cylinders",
+            "gas-tank"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8482040-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cylinder",
+            "gas",
+            "gas-cylinder",
+            "gas-cylinder",
+            "gas-cylinders",
+            "gas-tank"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7878820-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cylinder",
+            "gas",
+            "gas-cylinder",
+            "gas-cylinder",
+            "gas-cylinders",
+            "gas-tank"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7878750-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cylinder",
+            "gas",
+            "gas-cylinder",
+            "gas-cylinder",
+            "gas-cylinders",
+            "gas-tank"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7860218-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cylinder",
+            "gas",
+            "gas-cylinder",
+            "gas-cylinder",
+            "gas-cylinders",
+            "gas-tank"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7860210-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cylinder",
+            "gas",
+            "gas-cylinder",
+            "gas-cylinder",
+            "gas-cylinders",
+            "gas-tank"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7841261-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cylinder",
+            "gas",
+            "gas-cylinder",
+            "gas-cylinder",
+            "gas-cylinders",
+            "gas-tank"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7841260-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cylinder",
+            "gas",
+            "gas-cylinder",
+            "gas-cylinders",
+            "gas-tank"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7156297-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Gas",
+          "tags": [
+            "cylinder",
+            "gas",
+            "gas-cylinder",
+            "gas-cylinders",
+            "lpg"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5476252-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Gas",
+          "tags": [
+            "cylinder",
+            "gas",
+            "gas-cylinder",
+            "gas-cylinders",
+            "lpg"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5476217-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8208618-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-cylinder",
+            "gas-cylinders",
+            "lpg"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8202800-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8162854-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-cylinder",
+            "gas-cylinders",
+            "lpg"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8142571-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-cylinder",
+            "gas-cylinders",
+            "lpg"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8142550-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8119409-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8105594-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7841254-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7841253-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7760890-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7760687-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7654147-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7654126-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Gas",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7295866-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "propane",
+          "tags": [
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder",
+            "gas-tank",
+            "propane"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7130807-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "propane",
+          "tags": [
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder",
+            "gas-tank",
+            "propane"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7130781-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas leakage",
+          "tags": [
+            "cylinder",
+            "gas-container",
+            "gas-cylinder",
+            "gas-leakage",
+            "lpg-gas"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6135580-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "pressurized cylinder",
+          "tags": [
+            "cylinder",
+            "gas",
+            "gas-cylinder",
+            "oxygen",
+            "pressurized-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6046681-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Eco Gas",
+          "tags": [
+            "cylinder",
+            "eco-gas",
+            "gas-container",
+            "gas-cylinder",
+            "natural-gas"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5764926-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Gas",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5671318-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Gas",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4445120-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Gas",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4445119-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Gas",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4445118-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Gas",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4445117-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Gas",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4445116-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Gas",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4445115-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Gas",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4445114-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Gas",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4445113-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Gas",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/4235771-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas-cylinder",
+            "cylinder",
+            "gas",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/2222817-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas-cylinder",
+            "cylinder",
+            "gas",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/2222816-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas-cylinder",
+            "cylinder",
+            "gas",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/2222792-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Propane Tank",
+          "tags": [
+            "cylinder",
+            "gas",
+            "gas-cylinder",
+            "grill",
+            "heat",
+            "indian-gas-cylinder",
+            "propane-tank"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8486-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cylinder",
+            "gas",
+            "gas-cylinder",
+            "lpg",
+            "propane",
+            "tank"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8501209-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cylinder",
+            "flame",
+            "gas-cylinder",
+            "gas-tank",
+            "petrol",
+            "signaling"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8479223-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "fuel",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8472642-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "flame",
+            "gas-cylinder",
+            "gas-tank",
+            "industry",
+            "oil-tank",
+            "petrol"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8469651-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "cooking-gas",
+            "cylinder",
+            "fuel",
+            "gas",
+            "gas-bottle",
+            "gas-cylinder"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8450301-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "gas",
+            "gas-burner",
+            "gas-cylinder",
+            "gas-cylinder",
+            "gas-stove",
+            "natural-gas"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8421531-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "gas cylinder",
+          "tags": [
+            "energy",
+            "fuel",
+            "gas-cylinder",
+            "industrial",
+            "industry",
+            "storage"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8414038-84.png",
+          "licence": "creative-commons-attribution"
+        }
+      ]
+    },
+    "iconfinder": {
+      "skipped": "ICONFINDER_KEY not set"
+    }
+  },
+  "decision": {
+    "metaphor": null,
+    "rationale": null
+  }
+}

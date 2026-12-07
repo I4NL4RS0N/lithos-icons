@@ -6789,5 +6789,39 @@
   "mapped": 0,
   "why": "Fitch 3.6 sector with no own icon tribal government and gaming credit is distinct.",
   "cost": 0.55
+ },
+ {
+  "date": "2026-12-07",
+  "at": "2026-12-07T23:11:16.724Z",
+  "mode": "add",
+  "id": "propane-distribution",
+  "name": "Natural Gas & Propane",
+  "kind": "industry",
+  "picture": "gas-cylinder",
+  "result": "added",
+  "attempts": 1,
+  "scores": {
+   "recognisable": 4,
+   "small_sizes": 4,
+   "solid": 4,
+   "consistency": 4,
+   "distinct": 5,
+   "verdict": "pass",
+   "reads_as": "A propane / LPG gas cylinder: rounded tank with a valve collar and carry handle on top, a horizontal seam band, and a flared foot ring. It reads as bottled gas. 'Natural gas' only comes through via the parent concept.",
+   "problems": [
+    "At 16px the handle opening in the top collar is dropped, so the collar becomes a plain small box. Together with the round body and the foot, the 16px outline can read as a lantern or toilet-like shape. It is still acceptable, but this is the weakest size.",
+    "The footprint is narrow (about 2/3 of the box width at 24px). That suits a cylinder and matches other tall icons like accounting-services and data-centres, but it looks lighter than square neighbours such as private-credit.",
+    "The picture covers only the propane half of 'Natural Gas & Propane'. The natural-gas meaning depends on the parent gas-utilities flame. This is acceptable because the intended picture was a gas cylinder.",
+    "The 16px solid shows the seam band as a thin knockout, and it is close to closing up. It is readable now, but there is no margin left."
+   ],
+   "fixes": [
+    "Optional: at 16px keep a 1px handle notch in the collar, or make the collar slightly narrower than the body shoulder, so the top reads as a valve guard rather than a lid.",
+    "Optional: widen the body by about 1px on each side at 20 and 24px so the visual weight is closer to square neighbours, while keeping the foot narrower than the body.",
+    "Optional: keep the 16px solid seam knockout at least 1px wide and pixel-aligned so it doesn't close up."
+   ]
+  },
+  "mapped": 4,
+  "why": "Fitch 1.2.3 title borrowing the burner flame bottled-gas distribution differs from piped utilities.",
+  "cost": 0.5
  }
 ]

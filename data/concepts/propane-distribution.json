@@ -1,0 +1,17 @@
+{
+  "id": "propane-distribution",
+  "name": "Natural Gas & Propane",
+  "kind": "industry",
+  "parent": "gas-utilities",
+  "metaphor": "gas-cylinder",
+  "keywords": [
+    "propane",
+    "LPG",
+    "natural gas distribution",
+    "gas marketers"
+  ],
+  "reduction": "Every size: a domed gas cylinder with a U-shaped collar handle on top, one weld seam across the middle and a skirt foot underneath. 16 and 20: empty collar. 24+: a short valve stem stands inside the collar. Solid: body filled with the seam knocked out; collar, valve and foot stay strokes.",
+  "status": "active",
+  "replacedBy": null,
+  "since": "0.1.0"
+}
