@@ -7150,5 +7150,42 @@
    ]
   },
   "cost": 1.13
+ },
+ {
+  "date": "2026-12-11",
+  "at": "2026-12-11T03:00:00.342Z",
+  "mode": "add",
+  "id": "tariffs-and-trade",
+  "name": "Tariffs & Trade",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The container doesn't look like a container. It's a short, wide bar with 3–4 short vertical ticks, which looks like a ruler or a scale. It has no corrugated sides, no door seam and no corner posts.; The stamp is a small knob-handle block perched on top. With the bar under it, the whole thing looks like a weight on a scale, not a customs stamp on cargo. The stamp isn't shown pressing down and leaves no mark on the container.; It sits small in the frame. The icon only fills about the lower ",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 3,
+   "solid": 3,
+   "consistency": 2,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "A rubber stamp sitting on a ruler or a kitchen scale, or a weight on a measuring bar. It does not read as a shipping container, and nothing suggests tariffs, customs or trade.",
+   "problems": [
+    "The container doesn't look like a container. It's a short, wide bar with 3–4 short vertical ticks, which looks like a ruler or a scale. It has no corrugated sides, no door seam and no corner posts.",
+    "The stamp is a small knob-handle block perched on top. With the bar under it, the whole thing looks like a weight on a scale, not a customs stamp on cargo. The stamp isn't shown pressing down and leaves no mark on the container.",
+    "It sits small in the frame. The icon only fills about the lower 55–60% of the box and leaves a lot of empty space at the top-left and top-right. Neighbours like ports, private-credit and us-dollar-strength fill the frame much more fully at 24 and 16.",
+    "At 16px outline, the four ticks inside the thin bar crowd together and the counter is nearly closed. The stamp handle loop is only a few pixels across and reads as a dot.",
+    "At 16px and 20px solid, the stamp body and the bar are separated by only a hairline gap. The tick knockouts are tiny slits that almost disappear, so the solid becomes two black slabs with a dot on top.",
+    "The solid has a heavier visual mass than the outline because the stamp head sits as a wide slab. The footprint matches, but the silhouette is just as ambiguous.",
+    "The neighbour preview (agent-tariffs-and-trade-near.png) shows only this icon, not the parent or siblings, so the parent comparison couldn't be checked directly. It was checked against the full sheet instead."
+   ],
+   "fixes": [
+    "Redraw the container as a clear shipping container. Make it a taller box, about 3:2 rather than 5:1, that fills most of the 24px frame (about x 3–21, y 8–20). Give it 2–3 full-height vertical corrugation lines and a slightly inset top and bottom rail, and at 24/32/48 add a door seam on one end. At 16px use only 2 corrugation lines.",
+    "Make the stamp clearly a stamp acting on the container. Overlap a smaller rubber stamp, angled about 15–20°, over the top-right corner. Or drop the stamp entirely and put a stamp mark on the container face, for example a roundel or a rectangle with a check, using shapes only, no text.",
+    "Another option is to reuse an existing trade metaphor from data/metaphors.json, such as a container with a stamped check badge in the corner, the same pattern as the set's badge icons. That fills the frame and reads more clearly at 16px.",
+    "Scale the composition to the set's live area so the top of the icon reaches about y=3 at 24px. Re-check at 16px that it fills about 13–14px vertically, like ports and private-credit.",
+    "In the solid version, keep at least a 1.5px (24 grid) gap between the stamp and the container. Make the corrugation knockouts full-height, at least 1.5px wide, so they survive at 16/20.",
+    "At 16px, remove the stamp-handle loop or simplify it to a solid knob, and draw that size separately with fewer details."
+   ]
+  },
+  "cost": 2.26
  }
 ]
