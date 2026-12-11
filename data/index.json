@@ -357,6 +357,22 @@
     "since": "0.1.0"
   },
   {
+    "id": "mortgage-servicers",
+    "name": "Mortgage Servicers",
+    "kind": "industry",
+    "parent": "rmbs",
+    "metaphor": "house-mailbox",
+    "keywords": [
+      "loan servicing",
+      "RMBS servicers",
+      "servicer rating"
+    ],
+    "reduction": "Every size: a house-shaped mailbox seen from the front (gabled roof, square body) with a letter slot across it, standing on a post with a foot, and a raised flag on an arm from the right wall. The flag is a bar about two strokes thick at the top of the pole, pointing away from the box, sized per tier. Solid: body filled with the letter slot knocked out; post, foot, arm and pole stay strokes; flag filled.",
+    "status": "active",
+    "replacedBy": null,
+    "since": "0.1.0"
+  },
+  {
     "id": "motion-pictures",
     "name": "Film & TV Production",
     "kind": "industry",

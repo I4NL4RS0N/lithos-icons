@@ -1,0 +1,802 @@
+{
+  "concept": "mortgage-servicers",
+  "query": "mailbox",
+  "fetched": "2026-12-11T03:16:47.601Z",
+  "topTerms": [
+    [
+      "mailbox",
+      50
+    ],
+    [
+      "mail",
+      30
+    ],
+    [
+      "letter",
+      29
+    ],
+    [
+      "post",
+      20
+    ],
+    [
+      "delivery",
+      16
+    ],
+    [
+      "email",
+      8
+    ],
+    [
+      "inbox",
+      8
+    ],
+    [
+      "envelope",
+      7
+    ],
+    [
+      "postbox",
+      7
+    ],
+    [
+      "box",
+      6
+    ],
+    [
+      "letterbox",
+      6
+    ],
+    [
+      "communications",
+      6
+    ],
+    [
+      "message",
+      5
+    ],
+    [
+      "postal-service",
+      5
+    ],
+    [
+      "communication",
+      5
+    ],
+    [
+      "heart",
+      3
+    ],
+    [
+      "address",
+      3
+    ],
+    [
+      "greeting",
+      2
+    ],
+    [
+      "mail-slot",
+      2
+    ],
+    [
+      "celebration",
+      2
+    ],
+    [
+      "christmas",
+      2
+    ],
+    [
+      "festive",
+      2
+    ],
+    [
+      "holiday",
+      2
+    ],
+    [
+      "winter",
+      2
+    ],
+    [
+      "contact-us",
+      2
+    ],
+    [
+      "support",
+      2
+    ],
+    [
+      "property",
+      2
+    ],
+    [
+      "correspondence",
+      2
+    ],
+    [
+      "receive",
+      2
+    ],
+    [
+      "love",
+      1
+    ],
+    [
+      "valentine",
+      1
+    ],
+    [
+      "post-box",
+      1
+    ],
+    [
+      "postage",
+      1
+    ],
+    [
+      "letters",
+      1
+    ],
+    [
+      "house",
+      1
+    ],
+    [
+      "residence",
+      1
+    ],
+    [
+      "smarthome",
+      1
+    ],
+    [
+      "cargo",
+      1
+    ],
+    [
+      "logistics",
+      1
+    ],
+    [
+      "service",
+      1
+    ]
+  ],
+  "sources": {
+    "nounProject": {
+      "results": [
+        {
+          "title": "mailbox",
+          "tags": [
+            "mailbox"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5501435-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "heart",
+            "letter",
+            "love",
+            "mailbox",
+            "message",
+            "valentine"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8533667-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "envelope",
+            "greeting",
+            "letter",
+            "mail",
+            "mailbox",
+            "post"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8522884-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "envelope",
+            "greeting",
+            "letter",
+            "mail",
+            "mailbox",
+            "post"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8522868-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "box",
+            "delivery",
+            "letter",
+            "mail",
+            "mailbox"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8520322-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "envelope",
+            "letter",
+            "mail",
+            "mailbox",
+            "post"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8520239-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "envelope",
+            "letter",
+            "mail",
+            "mailbox",
+            "post"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8520237-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "delivery",
+            "email",
+            "mail-slot",
+            "mailbox",
+            "postal-service"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8515885-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "delivery",
+            "mail",
+            "mail-slot",
+            "mailbox",
+            "postal-service"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8515870-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "celebration",
+            "christmas",
+            "festive",
+            "holiday",
+            "mailbox",
+            "winter"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8497040-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "celebration",
+            "christmas",
+            "festive",
+            "holiday",
+            "mailbox",
+            "winter"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8497027-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "envelope",
+            "inbox",
+            "letter",
+            "letterbox",
+            "mail",
+            "mailbox"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8488949-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "letter",
+            "letterbox",
+            "mailbox",
+            "post",
+            "postbox"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8480799-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "delivery",
+            "letter",
+            "mail",
+            "mailbox",
+            "postal-service"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8478593-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "delivery",
+            "email",
+            "inbox",
+            "mail",
+            "mailbox",
+            "post"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8478525-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "communication",
+            "mail",
+            "mailbox",
+            "post",
+            "post-box",
+            "postal-service"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8477318-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "email",
+            "inbox",
+            "mail",
+            "mailbox",
+            "message",
+            "post"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8477298-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "communication",
+            "delivery",
+            "mail",
+            "mailbox",
+            "postal-service",
+            "postbox"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8475166-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "delivery",
+            "letter",
+            "mailbox",
+            "mailbox"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8467670-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "contact-us",
+            "letter",
+            "mailbox",
+            "postage",
+            "support"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8457485-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "address",
+            "box",
+            "email",
+            "letter",
+            "mailbox",
+            "mailbox"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8455272-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "address",
+            "box",
+            "email",
+            "letter",
+            "mailbox"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8455271-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "communication",
+            "inbox",
+            "letters",
+            "mailbox",
+            "post"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8437345-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "house",
+            "mail",
+            "mailbox",
+            "property",
+            "residence"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8435994-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "correspondence",
+            "delivery",
+            "letter",
+            "mailbox",
+            "post",
+            "smarthome"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8411225-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "communications",
+            "envelope",
+            "letter",
+            "mail",
+            "mailbox",
+            "postbox"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8383054-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "cargo",
+            "delivery",
+            "logistics",
+            "mailbox",
+            "service",
+            "shipping"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8382966-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "communication",
+            "correspondence",
+            "delivery",
+            "letter",
+            "mailbox",
+            "post"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8371518-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "delivery",
+            "inbox",
+            "letter",
+            "mail",
+            "mailbox",
+            "post"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8370969-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "delivery",
+            "inbox",
+            "letter",
+            "mail",
+            "mailbox",
+            "post"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8370955-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "box",
+            "heart",
+            "letter",
+            "mail",
+            "mailbox",
+            "message"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8368140-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "address",
+            "box",
+            "heart",
+            "letter",
+            "mail",
+            "mailbox"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8368079-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "box",
+            "delivery",
+            "letter",
+            "mail",
+            "mailbox",
+            "post"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8367317-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "contact-us",
+            "mail",
+            "mailbox",
+            "support"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8360401-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "communications",
+            "letterbox",
+            "mailbox",
+            "post",
+            "postbox"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8359121-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "communications",
+            "delivery",
+            "letterbox",
+            "mail",
+            "mailbox",
+            "postbox"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8354303-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "communications",
+            "delivery",
+            "letterbox",
+            "mail",
+            "mailbox",
+            "postbox"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8354266-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "communication",
+            "delivery",
+            "letter",
+            "mail",
+            "mailbox",
+            "post"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8348167-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "email",
+            "letterbox",
+            "mail",
+            "mailbox",
+            "mailbox",
+            "postbox"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8333502-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "letter",
+            "mail",
+            "mailbox",
+            "post"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8322758-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "mailbox",
+            "open",
+            "organize",
+            "store",
+            "view"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8315476-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "inbox",
+            "letter",
+            "mail",
+            "mailbox",
+            "post",
+            "receive"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8311764-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "inbox",
+            "letter",
+            "mail",
+            "mailbox",
+            "post",
+            "receive"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8311739-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "communications",
+            "envelope",
+            "hand",
+            "letter",
+            "mail",
+            "mailbox"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8310986-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "agency",
+            "email",
+            "home",
+            "mailbox",
+            "property",
+            "residential"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8309261-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "letter",
+            "mail",
+            "mailbox",
+            "message",
+            "post"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8280548-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "email",
+            "letter",
+            "mailbox",
+            "mailing",
+            "message",
+            "notification"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8278171-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "communications",
+            "love-and-romance",
+            "love-letter",
+            "mailbox",
+            "romantic",
+            "valentines-day"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8262092-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "letter",
+            "mail",
+            "mailbox"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8258448-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "mailbox",
+          "tags": [
+            "answer",
+            "business",
+            "concept",
+            "faq",
+            "mailbox",
+            "question"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8223164-84.png",
+          "licence": "creative-commons-attribution"
+        }
+      ]
+    },
+    "iconfinder": {
+      "skipped": "ICONFINDER_KEY not set"
+    }
+  },
+  "decision": {
+    "metaphor": null,
+    "rationale": null
+  }
+}

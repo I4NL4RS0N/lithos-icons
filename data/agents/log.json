@@ -7443,5 +7443,38 @@
    ]
   },
   "cost": 2.38
+ },
+ {
+  "date": "2026-12-11",
+  "at": "2026-12-11T03:34:11.412Z",
+  "mode": "add",
+  "id": "mortgage-servicers",
+  "name": "Mortgage Servicers",
+  "kind": "industry",
+  "picture": "house-mailbox",
+  "result": "added",
+  "attempts": 2,
+  "scores": {
+   "recognisable": 4,
+   "small_sizes": 4,
+   "solid": 4,
+   "consistency": 4,
+   "distinct": 4,
+   "verdict": "pass",
+   "reads_as": "A house-shaped mailbox on a post with its flag up. The picture is easy to name. The concept (mortgage servicer: the statements and payments that come to the home) is a reasonable step from it but is not obvious without the label.",
+   "problems": [
+    "The mail slot is a short horizontal dash in the middle of the house. At 16px outline it sits close to the bottom wall and could be mistaken for a minus sign instead of a slot.",
+    "The house apex is left of the icon's centre and the flag sits top-right, so the glyph looks a little lopsided next to symmetric neighbours like rmbs and real-estate. It still fills the frame about as fully as they do.",
+    "Because the box is house-shaped, someone glancing quickly could see a birdhouse or a house with a signpost before they see a mailbox. The post and flag are what make it read as a mailbox.",
+    "Solid 16px: the slot knockout is very small, but it can still be seen. The flag and pole stay separate from the body."
+   ],
+   "fixes": [
+    "Optional polish: at 16 and 20px, move the slot up by about 0.5px, or make it a little shorter, so there is clear space between it and the floor line.",
+    "Optional polish: at 16px, make the slot knockout in the solid version slightly larger so it stays clear."
+   ]
+  },
+  "mapped": 2,
+  "why": "Fitch 2.3.11 and 2.2.9 servicer titles borrow a parent's icon.",
+  "cost": 1.43
  }
 ]
