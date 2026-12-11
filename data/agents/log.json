@@ -7113,5 +7113,42 @@
    ]
   },
   "cost": 2.29
+ },
+ {
+  "date": "2026-12-11",
+  "at": "2026-12-11T02:58:33.255Z",
+  "mode": "add",
+  "id": "debt-maturity-wall",
+  "name": "Debt Maturity Wall",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: Wrong picture for the brief. The intended metaphor is a cliff-drop, but this draws a literal brick wall. The 'wall' in 'maturity wall' is a figure of speech, and finance users know it as a spike in the maturity-profile chart, not as masonry. Without the label, nobody would name the concept.; The brick grid nearly duplicates construction-materials (same set, same row of sheets), which is also a brick wall made of rectangular cells. Only the small arrow tells them apart.; The brick pattern ",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 3,
+   "solid": 3,
+   "consistency": 3,
+   "distinct": 3,
+   "verdict": "fail",
+   "reads_as": "A brick wall with a hooked down-arrow on its right side, on a baseline. It reads as \"firewall / blocked, then drop\" or \"export or move down\", not as a cliff-drop or a debt maturity wall.",
+   "problems": [
+    "Wrong picture for the brief. The intended metaphor is a cliff-drop, but this draws a literal brick wall. The 'wall' in 'maturity wall' is a figure of speech, and finance users know it as a spike in the maturity-profile chart, not as masonry. Without the label, nobody would name the concept.",
+    "The brick grid nearly duplicates construction-materials (same set, same row of sheets), which is also a brick wall made of rectangular cells. Only the small arrow tells them apart.",
+    "The brick pattern changes from size to size in a way that changes the meaning. At 16 it is 2 cells plus 1, the 20px solid is three plain horizontal bands that read as a server rack or stacked bars, and 24 is a 3x3 grid. The 20px solid looks like a different icon.",
+    "At 16px the down-arrow almost touches the wall. The arrowhead is a tiny chevron and the hook is cramped, so the drop gesture is lost. At 20px it is only a little better.",
+    "Solid: the knockouts between bricks at 24px and smaller are hairline slivers that close up visually. At 16px the solid becomes a blob with a notch.",
+    "The arrow is squeezed into a narrow strip on the right. The arrowhead is smaller than the arrowheads elsewhere in the set (e.g. inflation, climate-risk, central-bank-rate-path). This makes the composition feel lopsided and under-scaled next to its neighbours.",
+    "The near-preview (agent-debt-maturity-wall-near.png) is the same as the main preview and shows no parent or siblings, so I could not check distinctness against the parent directly."
+   ],
+   "fixes": [
+    "Redraw around a recognisable maturity-wall or cliff picture. Option A: a short row of 3–4 bars on a baseline in which one bar (2nd or 3rd) rises abruptly to near full height, the 'wall' of maturities, with no bricks. Option B (cliff-drop, as briefed): a flat plateau line from the left that ends in a sharp vertical edge at about 60% width, with a bold down-arrow falling past the edge to the baseline. Check data/metaphors.json for an existing cliff/drop or maturity-profile metaphor first.",
+    "If any part stays a wall, remove the brick coursing so it does not collide with construction-materials. Use one solid vertical slab or tall bar instead.",
+    "Give the arrow at least 2px of clear space from the wall/cliff at 16 and 20. Enlarge the arrowhead to match the set's arrowheads (e.g. inflation, climate-risk), and use a straight drop rather than a tight hook at small sizes.",
+    "Keep the same structure at all five sizes (drop detail at small sizes, never change the motif). The 20px solid must not turn into horizontal bands.",
+    "For the solid, avoid internal knockouts narrower than 1.5px at 24px and smaller. Fill the bars or slab solidly and keep the arrow as a stroke, so the footprint matches the outline.",
+    "Fill the 24px live area like the neighbours do (e.g. data-centres, equipment-finance): the composition should span the full width and height, not a wide wall with a squeezed arrow strip."
+   ]
+  },
+  "cost": 1.13
  }
 ]
