@@ -7405,5 +7405,43 @@
    ]
   },
   "cost": 1.17
+ },
+ {
+  "date": "2026-12-11",
+  "at": "2026-12-11T03:32:05.401Z",
+  "mode": "add",
+  "id": "savings-banks",
+  "name": "Savings Banks",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: Outline: the egg is only an open arch whose sides end at the nest strokes, so it reads as a doorway or handle, not an egg. It has no closed oval shape.; The nest is three stacked curves with little hooked ends. At 16–24px they merge into a bowl or face-mask shape, and they don't read as woven twigs.; Footprint: at 16, 20 and 24px the icon is roughly 60% of the width and height of the Banks icon next to it and sits small in its box. At 48px it suddenly fills the frame, so the sizes are not",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 2,
+   "solid": 2,
+   "consistency": 2,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "Outline: a bowl, basket or face-mask with an arch on top. Solid: an acorn, bell or onion dome. Only at 48px does it start to read as an egg in a nest. Nothing in it says 'savings bank' or ties it to the parent bank icon.",
+   "problems": [
+    "Outline: the egg is only an open arch whose sides end at the nest strokes, so it reads as a doorway or handle, not an egg. It has no closed oval shape.",
+    "The nest is three stacked curves with little hooked ends. At 16–24px they merge into a bowl or face-mask shape, and they don't read as woven twigs.",
+    "Footprint: at 16, 20 and 24px the icon is roughly 60% of the width and height of the Banks icon next to it and sits small in its box. At 48px it suddenly fills the frame, so the sizes are not scaled consistently.",
+    "16px outline: the egg arch is tiny and the nest curves nearly touch, so the image is muddy.",
+    "16px solid: one black blob (acorn or bell) with no knockout. The nest-band separations disappear and the shape doesn't read as an egg in a nest.",
+    "20/24px solid: the knockout lines between the nest bands are hairline-thin and break up. The egg merges into the nest mass.",
+    "The egg highlight knockout appears only at 32/48px solid, so detail is inconsistent across sizes. The hooked twig ends make the outline busier than the rest of the set.",
+    "Nothing links it to the Banks parent, and the nest-egg alone is weakly tied to 'savings banks' (it overlaps with pension or retirement concepts)."
+   ],
+   "fixes": [
+    "Draw the egg as a full closed oval (about 10×13 in the 24 grid), with the nest covering only the lower third. Keep a clear gap where the nest stroke crosses in front of the egg, so the whole egg silhouette shows.",
+    "Simplify the nest to one shallow bowl curve plus at most one inner weave line. Drop the hooked side ticks at 16/20, or use two short twig stubs that stick out.",
+    "Fill the frame like the siblings: about 20–21px wide and 20px tall in the 24 grid, scaled to match at 16/20/32 so the visual weight equals the Banks icon. Keep 48 in proportion with the others rather than oversized.",
+    "16px: draw only the egg oval and a single nest arc, with at least 1.5px of clear space between them.",
+    "Solid: fill the egg, and draw the nest as a separate filled bowl with a clear knockout gap of at least 1px at 16/20 between egg and nest. Add the egg highlight at every size from 24 up, or leave it out everywhere.",
+    "Consider tying it to the parent: put a small bank pediment or columns into the nest, or place the egg on the bank base line, so it reads as a bank rather than generic savings or retirement. Check against pension-funds (piggy bank) to keep them distinct."
+   ]
+  },
+  "cost": 2.38
  }
 ]
