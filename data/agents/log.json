@@ -7370,5 +7370,40 @@
    ]
   },
   "cost": 2.17
+ },
+ {
+  "date": "2026-12-11",
+  "at": "2026-12-11T03:21:05.772Z",
+  "mode": "add",
+  "id": "provincial-debt",
+  "name": "Provincial Debt",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The outer outline (wavy top, slanted sides, flat bottom) looks like a torn page or a folded map sheet, not a recognisable province or region. The inner curve that splits off the bottom-right wedge reads as a page curl or tear, not a border between regions.; The dot in the bottom-right wedge (presumably a capital marker) is too small to mean anything. At 16px and 20px it shrinks to a speck that crowds the curved inner line.; Nothing points to debt or sub-sovereign finance. The baseline is ",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 3,
+   "solid": 3,
+   "consistency": 3,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "A torn or folded sheet of paper (or a crumpled flag or open book) with a curved wedge and a dot in one corner, sitting on a baseline. It doesn't clearly read as a map region, and nothing in it says debt or province.",
+   "problems": [
+    "The outer outline (wavy top, slanted sides, flat bottom) looks like a torn page or a folded map sheet, not a recognisable province or region. The inner curve that splits off the bottom-right wedge reads as a page curl or tear, not a border between regions.",
+    "The dot in the bottom-right wedge (presumably a capital marker) is too small to mean anything. At 16px and 20px it shrinks to a speck that crowds the curved inner line.",
+    "Nothing points to debt or sub-sovereign finance. The baseline is the only link to the 'on base' family (rmbs, cmbs, municipal-bonds), and nothing ties it visually to its parent globe (sovereigns).",
+    "Solid: only the right-hand wedge is filled and the rest of the shape stays an outline. That reads as a half-finished or highlighted fill, not a solid icon. It also doesn't match the set's solid convention, where siblings like municipal-bonds and rmbs fill the whole main body.",
+    "Footprint: the shape is wide and squat. At 16, 20 and 24px in the per-icon preview it sits clearly smaller in its box than the sovereigns globe and the other base icons, with a lot of empty space above and below.",
+    "At 16px the inner curve, the dot and the slanted right edge all meet in the bottom-right corner, and that corner clogs into a dark knot in both styles."
+   ],
+   "fixes": [
+    "Redraw the province as a clearly bounded, irregular but compact landmass (a chunky region outline with 5–7 vertices, no torn or wavy page edge). Make it fill about 18–20px of height on the 24px grid so it matches the height of the other base icons.",
+    "Drop the inner dividing curve. If a region-within-country cue is needed, make the province the solid or highlighted shape and leave out the surrounding country, or use a single bold star/pin knockout centred in the region, at least 3px on the 24px master.",
+    "Give the solid version one fully filled province body with a single clear knockout (the capital marker) and the same baseline, matching the municipal-bonds and rmbs solids. Don't fill just one part of the shape.",
+    "Consider reusing the set's existing debt/bond metaphor from data/metaphors.json (as municipal-bonds does with its building on a base) so the icon reads as debt, not as geography alone.",
+    "Draw the 16px and 20px versions separately with fewer vertices and no interior detail apart from the one knockout, and keep at least 1.5px of clear space between the strokes."
+   ]
+  },
+  "cost": 1.17
  }
 ]
