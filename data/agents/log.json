@@ -7294,5 +7294,43 @@
   "mapped": 0,
   "why": "Fitch 3.3.4 title that borrows the health-care parent icon.",
   "cost": 0.52
+ },
+ {
+  "date": "2026-12-11",
+  "at": "2026-12-11T03:16:46.770Z",
+  "mode": "add",
+  "id": "single-family-rental",
+  "name": "Single-Family Rental",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: 16px and 20px: the house inside the board is only about 3–4px wide. Its roof and walls merge into a blob in outline, and in solid the house knockout fills in, leaving a dark board with a vague notch.; The meaning depends entirely on the inner house glyph, which is the detail that fails first at small sizes. Remove the house and the picture is just a sign or screen on a stand.; Silhouette (wide rounded rectangle on a short centred post) is close to the media icon (TV on a stand) and to gen",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 3,
+   "distinct": 3,
+   "verdict": "fail",
+   "reads_as": "A rounded signboard on a single post with a tiny house glyph inside, so a property or real-estate sign at best. At 16–24px the house becomes a smudge, and the whole thing reads as a small monitor or TV on a stand, a map-pin board, or a generic display sign. Nothing in it says 'rental' or 'single-family' as opposed to the parent house.",
+   "problems": [
+    "16px and 20px: the house inside the board is only about 3–4px wide. Its roof and walls merge into a blob in outline, and in solid the house knockout fills in, leaving a dark board with a vague notch.",
+    "The meaning depends entirely on the inner house glyph, which is the detail that fails first at small sizes. Remove the house and the picture is just a sign or screen on a stand.",
+    "Silhouette (wide rounded rectangle on a short centred post) is close to the media icon (TV on a stand) and to generic monitor/display icons, so it is not distinct at small sizes.",
+    "Detail level is too high for the set: a house nested inside a frame is two levels of outline at 16px, while neighbours like real-estate and reits use a single clear shape.",
+    "The board takes up only the top ~60% of the box and the post is a thin, short stick. The visual weight sits high and the icon looks smaller than real-estate and reits at 16–24px.",
+    "Solid: the house knockout is so small that at 16/20px the solid icon reads as a filled rectangle with a dent. The knockout is not clear.",
+    "A yard sign with a centred post on a plain board does not suggest 'rental'. As drawn it reads just as well as for-sale or generic real estate."
+   ],
+   "fixes": [
+    "Flip the hierarchy: make the house the main shape, filling the frame the way real-estate does, and add a small yard sign as a secondary element. For example, a hanging sign on an L-shaped post (arm plus hanging board) at the lower-right in front of or beside the house. The L-post with a hanging board is the yard-sign cue that sets it apart from a TV on a stand.",
+    "If the sign stays primary, use the classic hanging yard sign: a vertical post on one side, a horizontal arm across the top, and a board hanging on two short chains or links. Do not use a centred stick under a box, which reads as a monitor.",
+    "Drop the nested house at 16 and 20px, or swap it for a single roof chevron at least 6px wide with full stroke weight. Keep each interior gap at 2px or more at 16px.",
+    "Make the shape taller so the icon fills the 24px live area vertically (about 2–22). Lengthen the post and enlarge the board so its optical size matches real-estate and reits.",
+    "Solid: either fill the house and leave the board as an outline, or knock the board out of a filled house, so there is one large, clear knockout instead of a tiny one.",
+    "Draw 16 and 20 separately with simplified geometry (fewer elements, larger gaps). Don't shrink the 24 master's detail.",
+    "Check the silhouette against media, rental-leasing and real-estate at 16px before resubmitting."
+   ]
+  },
+  "cost": 1.34
  }
 ]
