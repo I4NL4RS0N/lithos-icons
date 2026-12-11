@@ -7222,5 +7222,43 @@
    ]
   },
   "cost": 1.37
+ },
+ {
+  "date": "2026-12-11",
+  "at": "2026-12-11T03:03:46.812Z",
+  "mode": "add",
+  "id": "central-bank-independence",
+  "name": "Central Bank Independence",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The metaphor is inverted. The two links sit joined by a short bar, which shows an intact chain across the bank. There is no break, gap, splayed ends or separation to show that the bank has been unchained.; The links don't read as chain. They are horizontal rounded rectangles side by side, so they look like spectacles, pills or scale pans. A real chain has links that overlap at 90°.; The chain replaces the columns. That removes the strongest cue that this is a bank (the colonnade) and leav",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 2,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "A bank or temple pediment with two pill shapes (or eyeglasses or a weighing scale) across the columns. At 16px it looks like a small table or balance. Nothing in it says \"unchained\" or \"independent\". If the pills are read as chain links, the picture means a *chained* bank, which is the opposite of the concept.",
+   "problems": [
+    "The metaphor is inverted. The two links sit joined by a short bar, which shows an intact chain across the bank. There is no break, gap, splayed ends or separation to show that the bank has been unchained.",
+    "The links don't read as chain. They are horizontal rounded rectangles side by side, so they look like spectacles, pills or scale pans. A real chain has links that overlap at 90°.",
+    "The chain replaces the columns. That removes the strongest cue that this is a bank (the colonnade) and leaves only a roof over two stubby posts.",
+    "It sits small in its box. At every size the glyph covers about 60–70% of the frame, while its neighbours (central-bank-rate-path, banks, accounting-services) fill the full height. In the 24 sheet it looks visibly shorter and lighter than the row.",
+    "At 16 and 20px the link counters fill in to slits and the joining bar merges with the link outlines. The middle band turns into a clogged horizontal smear.",
+    "In the solid version the counters inside the links are thin slits that nearly close at 16–24px. The solid roof plus filled links make it top-heavy, and it doesn't match the outline's weight distribution.",
+    "The near/siblings preview is the same image as the main preview. It shows no parent or siblings, so distinctness against the parent (e.g. banks, central-bank-rate-path) can't be checked directly from it. In the sheet it is close to central-bank-rate-path in framing but still distinguishable."
+   ],
+   "fixes": [
+    "Keep the standard bank from data/metaphors.json (pediment, 3–4 columns, base) at full frame height, the same as the 'banks' icon. Then add the independence cue as a secondary element, not as a replacement for the columns.",
+    "Show the chain as broken. Put one or two overlapping links (one horizontal, one vertical, interlocked) next to the bank, with a clear gap and two short splayed tick marks at the break. Or draw a broken shackle or open padlock off to one side. At 16px use only one open link plus a gap.",
+    "Make the links read as chain: interlock them at 90° instead of setting two flat pills side by side with a bar between them.",
+    "Scale the composition up to the shared live area. The roof apex should touch the top keyline and the base the bottom keyline, matching the neighbours in the 24 and 16 sheets.",
+    "Draw 16 and 20px as separate simplified versions: 2–3 columns, a single broken link, and counters of at least 1.5px. Don't use a squeezed-down 24px.",
+    "Solid: fill the building but keep each column gap as a knockout, and draw the broken link as an outline stroke or a filled link with a clear counter of at least 2px at 24px. Keep the footprint identical to the outline.",
+    "Regenerate previews/agent-central-bank-independence-near.png so that it actually shows the parent and siblings for the distinctness review."
+   ]
+  },
+  "cost": 1.78
  }
 ]
