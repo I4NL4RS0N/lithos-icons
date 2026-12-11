@@ -7332,5 +7332,43 @@
    ]
   },
   "cost": 1.34
+ },
+ {
+  "date": "2026-12-11",
+  "at": "2026-12-11T03:18:29.841Z",
+  "mode": "add",
+  "id": "shadow-banking",
+  "name": "Shadow Banking",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: Outline 16/20/24 is a plain closed diamond with a horizontal line, with no peaks and no dashed underwater part. It reads as a gem, not an iceberg, and loses the 'hidden below the surface' idea that makes the metaphor work.; The sizes don't match each other. 32/48 use a jagged two-peak tip and a dashed submerged hull, while 16–24 drop both. The difference is a change of idea, not a simplification of the same one.; Footprint is badly undersized at 16/20/24. The glyph fills only about half t",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 2,
+   "solid": 2,
+   "consistency": 2,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "At 16–24 outline: a gem/diamond or an acorn with a line through it. Solid 16–24: a down-pointing arrow or funnel under a small triangle, a bit like a 'sort'/'collapse' glyph. Only the 32/48 outline (peaks above a waterline, dashed hull below) reads as an iceberg.",
+   "problems": [
+    "Outline 16/20/24 is a plain closed diamond with a horizontal line, with no peaks and no dashed underwater part. It reads as a gem, not an iceberg, and loses the 'hidden below the surface' idea that makes the metaphor work.",
+    "The sizes don't match each other. 32/48 use a jagged two-peak tip and a dashed submerged hull, while 16–24 drop both. The difference is a change of idea, not a simplification of the same one.",
+    "Footprint is badly undersized at 16/20/24. The glyph fills only about half the frame, while neighbours in sheet-24 (private-credit, sanctions, us-dollar-strength) fill it edge to edge. At 32/48 it fills the frame properly, so the sizes don't line up.",
+    "Solid 16/20/24: a tiny triangle sits on a bar above a small wedge. It reads as a sort/collapse arrow or funnel, and the tip is just a few pixels at 16px.",
+    "In the solid, the diagonal slash knockout in the hull looks like a crack or a 'no' stroke rather than ice texture, and at 24 it nearly cuts the shape in two.",
+    "In the solid, the waterline is drawn as a separate bar with gaps above and below. The tip and hull look like three stacked unrelated pieces instead of one berg cut by the water.",
+    "Dashed hull strokes at 32/48 have uneven dash lengths. The dash at the bottom tip is broken and blobby, especially in dark mode at 48.",
+    "The near-siblings preview showed only this icon, so parent/sibling distinctness could not be fully checked. In the full sheet nothing duplicates it."
+   ],
+   "fixes": [
+    "Use one iceberg concept at every size: a small jagged tip above a full-width waterline and a larger hull below. Redraw 16/20/24 from the 24 master with the peak(s) kept, simplified to one peak at 16 if needed, not a diamond.",
+    "Show 'hidden' at small sizes without dashes, which clog: e.g. draw the hull as a solid stroke and break the waterline into short wave segments either side. Or keep the dashes only from 24 up with at least 2px gaps on the pixel grid.",
+    "Scale the footprint to the set's live area. The waterline should run nearly full width (about 2–22 on the 24 grid) and the hull should reach the bottom of the live area, so the icon fills the frame like its neighbours at 16/20/24.",
+    "Solid: fill the tip and the hull as one silhouette and cut the waterline in as a clean horizontal knockout gap, not a separate floating bar. Make the tip clearly visible (at least 4px tall at 16).",
+    "Remove the diagonal slash in the solid hull, or replace it with a short facet knockout that doesn't run edge to edge, so it doesn't read as a crack or a 'prohibited' mark.",
+    "Even out dash lengths on the 32/48 hull and end the dashes symmetrically at the bottom point so no blob forms."
+   ]
+  },
+  "cost": 2.17
  }
 ]
