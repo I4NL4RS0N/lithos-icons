@@ -7187,5 +7187,40 @@
    ]
   },
   "cost": 2.26
+ },
+ {
+  "date": "2026-12-11",
+  "at": "2026-12-11T03:01:20.693Z",
+  "mode": "add",
+  "id": "currency-intervention",
+  "name": "Currency Intervention",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The intended picture, a floor bounce, isn't drawn. The falling zigzag just runs into the chart baseline and stops. The up arrow is a separate vertical stroke to its right, not a continuation of the line, so nothing bounces and there is no visible support level.; Nothing points to currency or a central bank stepping in. Without the label it reads as a generic 'decline then recovery' chart that could stand for rebound, turnaround or buy-the-dip.; At 16px the outline clogs at top left. The f",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 3,
+   "solid": 3,
+   "consistency": 4,
+   "distinct": 3,
+   "verdict": "fail",
+   "reads_as": "A falling line chart in an L-shaped axis frame with a separate up arrow beside it: \"market drop, then rebound\" or \"reversal\". There is no floor, no bounce and nothing that says currency or intervention.",
+   "problems": [
+    "The intended picture, a floor bounce, isn't drawn. The falling zigzag just runs into the chart baseline and stops. The up arrow is a separate vertical stroke to its right, not a continuation of the line, so nothing bounces and there is no visible support level.",
+    "Nothing points to currency or a central bank stepping in. Without the label it reads as a generic 'decline then recovery' chart that could stand for rebound, turnaround or buy-the-dip.",
+    "At 16px the outline clogs at top left. The first falling segment leaves the vertical axis at a very sharp angle, so the wedge between them fills in, and the small notch in the zigzag is barely visible. At 20px it is only slightly better.",
+    "In the solid version the area under the line becomes a dark wedge with a sharp spike at top left. At 16 and 20px the zigzag notch disappears and the shape reads as a ramp or mountain. The arrow stays a thin stroke, so the solid looks top-heavy on the left and doesn't fill the box the way the outline does.",
+    "Too close to industrials (an L-frame with a sawtooth profile, filled in solid). At 16px the two silhouettes are easy to mix up. It also repeats the 'object plus separate up arrow' layout of climate-risk and central-bank-rate-path in the same row, so the three blur together.",
+    "The sharp angles where the line meets the axis clash with the set's soft, rounded geometry."
+   ],
+   "fixes": [
+    "Draw the bounce as one continuous stroke: a line falls steeply, touches a clearly separate horizontal floor bar, and rises into an arrowhead at top right, like a V or check mark ending in an arrow. The floor bar should sit above the bottom edge, about y=17 on the 24 grid. A short gap or a dashed line can show it as a support level.",
+    "Add a currency cue with no symbol: a plain coin (circle, optionally with an inner ring) at the bottom of the V resting on the floor, or a small open hand or plate under the floor bar to show official support. Reuse the coin or hand from data/metaphors.json if one exists.",
+    "Remove the L-shaped axis frame. That ends the resemblance to industrials and frees width so the V and floor fill the 24px frame edge to edge, like their neighbours.",
+    "Keep every corner at 45° or wider and leave at least 2px of clear space at 16px between the falling stroke and the floor. Draw the 16 and 20px versions with a simpler V of one fall and one rise, with no extra zigzag notch.",
+    "For the solid version, keep the line and arrow as strokes and fill the coin (and the hand or floor bar), with a ring knocked out of the coin. Don't fill the area under the chart, so the solid takes up the same space as the outline."
+   ]
+  },
+  "cost": 1.37
  }
 ]
