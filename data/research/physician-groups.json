@@ -1,0 +1,808 @@
+{
+  "concept": "physician-groups",
+  "query": "doctor bag",
+  "fetched": "2026-12-11T03:00:00.894Z",
+  "topTerms": [
+    [
+      "doctor bag",
+      44
+    ],
+    [
+      "doctor-bag",
+      44
+    ],
+    [
+      "bag",
+      32
+    ],
+    [
+      "medical",
+      27
+    ],
+    [
+      "doctor",
+      17
+    ],
+    [
+      "hospital",
+      15
+    ],
+    [
+      "first-aid-kit",
+      10
+    ],
+    [
+      "medicine",
+      9
+    ],
+    [
+      "healthcare",
+      9
+    ],
+    [
+      "health",
+      8
+    ],
+    [
+      "tools",
+      7
+    ],
+    [
+      "suitcase",
+      7
+    ],
+    [
+      "equipment",
+      7
+    ],
+    [
+      "healthcare-and-medical",
+      6
+    ],
+    [
+      "first-aid",
+      6
+    ],
+    [
+      "medical-tools",
+      6
+    ],
+    [
+      "doctors-bag",
+      6
+    ],
+    [
+      "medical-kit",
+      5
+    ],
+    [
+      "stethoscope",
+      4
+    ],
+    [
+      "health-care",
+      4
+    ],
+    [
+      "doctor's bag",
+      3
+    ],
+    [
+      "doctors bag",
+      3
+    ],
+    [
+      "briefcase",
+      3
+    ],
+    [
+      "doctor-briefcase",
+      3
+    ],
+    [
+      "handbag",
+      3
+    ],
+    [
+      "diagnosis",
+      3
+    ],
+    [
+      "examination",
+      3
+    ],
+    [
+      "healthcare-professional",
+      3
+    ],
+    [
+      "medical-box",
+      2
+    ],
+    [
+      "medication",
+      2
+    ],
+    [
+      "medical-professional",
+      2
+    ],
+    [
+      "physician",
+      2
+    ],
+    [
+      "first-aid-box",
+      2
+    ],
+    [
+      "treatment",
+      2
+    ],
+    [
+      "fashion",
+      1
+    ],
+    [
+      "case",
+      1
+    ],
+    [
+      "emergency",
+      1
+    ],
+    [
+      "kit",
+      1
+    ],
+    [
+      "care",
+      1
+    ],
+    [
+      "portable",
+      1
+    ]
+  ],
+  "sources": {
+    "nounProject": {
+      "results": [
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor",
+            "doctor-bag",
+            "hospital",
+            "medical"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8365395-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "doctor-bag",
+            "doctor-bag",
+            "fashion",
+            "healthcare-and-medical",
+            "medical",
+            "medicine"
+          ],
+          "thumb": "https://static.thenounproject.com/png/8132884-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor-bag",
+            "first-aid-kit",
+            "medical-box"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7680850-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor-bag",
+            "first-aid",
+            "health",
+            "medical-tools",
+            "stethoscope"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7679674-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "case",
+            "doctor-bag",
+            "emergency",
+            "first-aid",
+            "medicine"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7554787-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor",
+            "doctor-bag",
+            "first-aid",
+            "kit",
+            "medical"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7430068-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Doctor's Bag",
+          "tags": [
+            "doctors-bag"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7367218-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Doctor's Bag",
+          "tags": [
+            "care",
+            "doctors-bag",
+            "health",
+            "medical",
+            "portable",
+            "tools"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7367188-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor-bag",
+            "first-aid",
+            "health",
+            "medical-tools",
+            "stethoscope"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7284067-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor-bag",
+            "first-aid",
+            "health",
+            "medical-tools",
+            "stethoscope"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7284055-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctors bag",
+          "tags": [
+            "doctors-bag",
+            "first-aid-kit",
+            "health-care",
+            "medical",
+            "medication",
+            "suitcase"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7219777-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctors bag",
+          "tags": [
+            "doctors-bag",
+            "first-aid-kit",
+            "health-care",
+            "medica",
+            "medication",
+            "suitcase"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7219757-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor-bag",
+            "first-aid-bag",
+            "healthcare-and-medical",
+            "hospital",
+            "job"
+          ],
+          "thumb": "https://static.thenounproject.com/png/7110924-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor",
+            "doctor-bag",
+            "hospital",
+            "medicine",
+            "stethoscope"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6901907-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor",
+            "doctor-bag",
+            "health",
+            "hospital",
+            "medicine"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6809591-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctors bag",
+          "tags": [
+            "bag",
+            "doctor",
+            "doctors-bag",
+            "home-visit",
+            "medical",
+            "medicine"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6805734-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "doctor-bag",
+            "equipment",
+            "healthcare",
+            "medical-professional",
+            "physician",
+            "tools"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6614841-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "doctor-bag",
+            "equipment",
+            "healthcare",
+            "medical-professional",
+            "physician",
+            "tools"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6614816-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "box",
+            "doctor",
+            "doctor-bag",
+            "equipment",
+            "first-aid"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6599656-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "briefcase",
+            "doctor-bag",
+            "first-aid-kit",
+            "medical",
+            "suitcase"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6498897-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "briefcase",
+            "doctor-bag",
+            "first-aid-kit",
+            "medical",
+            "suitcase"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6498884-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor",
+            "doctor-bag",
+            "first-aid-kit",
+            "healthcare",
+            "medical"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6485284-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor-bag",
+            "doctor-briefcase",
+            "first-aid-kit",
+            "medical-kit"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6411948-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor-bag",
+            "doctor-briefcase",
+            "first-aid-kit",
+            "medical-kit"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6411926-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor-bag",
+            "doctor-briefcase",
+            "first-aid-kit",
+            "medical-kit"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6411860-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor-bag",
+            "handbag",
+            "health-care",
+            "healthcare-and-medical",
+            "medical"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6348385-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor",
+            "doctor-bag",
+            "healthcare",
+            "hospital",
+            "medical"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6317522-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor",
+            "doctor-bag",
+            "healthcare",
+            "hospital",
+            "medical"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6316978-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor",
+            "doctor-bag",
+            "healthcare",
+            "hospital",
+            "medical"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6316952-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag-medicine",
+            "doctor-bag",
+            "healthcare",
+            "hospital",
+            "medical"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6314779-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor",
+            "doctor-bag",
+            "first-aid-kit",
+            "healthcare",
+            "medical"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6300445-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "doctor-bag",
+            "first-aid-box",
+            "healthcare-and-medical",
+            "hospital",
+            "treatment"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6236028-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "doctor-bag",
+            "first-aid-box",
+            "healthcare-and-medical",
+            "hospital",
+            "treatment"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6236023-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor-bag",
+            "health",
+            "healthcare",
+            "medical"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6179842-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor",
+            "doctor-bag",
+            "hospital",
+            "medical",
+            "tools"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6179561-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor",
+            "doctor-bag",
+            "hospital",
+            "medical",
+            "tools"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6179532-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor",
+            "doctor-bag",
+            "hospital",
+            "medical",
+            "tools"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6179510-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor",
+            "doctor-bag",
+            "hospital",
+            "medical",
+            "tools"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6179508-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "briefcase",
+            "doctor",
+            "doctor-bag",
+            "medical",
+            "suitcase"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6163990-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "cross",
+            "doctor-bag",
+            "handbag",
+            "medical",
+            "medicine"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6111724-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor-bag",
+            "equipment",
+            "health",
+            "medical",
+            "medicine"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6066474-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "doctor",
+            "doctor-bag",
+            "hospital",
+            "physicians"
+          ],
+          "thumb": "https://static.thenounproject.com/png/6053065-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "doctor-bag",
+            "medical-bag",
+            "medical-satchel",
+            "physician-bag",
+            "satchel-bag"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5969004-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "Doctor's Bag",
+          "tags": [
+            "bag",
+            "doctors-bag",
+            "health",
+            "medical",
+            "medical-box"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5882495-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "diagnosis",
+            "doctor-bag",
+            "equipment",
+            "examination",
+            "healthcare-professional",
+            "medical-tools"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5853796-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "diagnosis",
+            "doctor-bag",
+            "equipment",
+            "examination",
+            "healthcare-professional",
+            "medical-tools"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5853775-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "diagnosis",
+            "doctor-bag",
+            "equipment",
+            "examination",
+            "healthcare-professional",
+            "medical-tools"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5853749-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "bag",
+            "doctor-bag",
+            "handbag",
+            "health-care",
+            "healthcare-and-medical",
+            "medical"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5834198-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "doctor-bag",
+            "medical",
+            "medical-kit",
+            "medicine",
+            "suitcase"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5774536-84.png",
+          "licence": "creative-commons-attribution"
+        },
+        {
+          "title": "doctor bag",
+          "tags": [
+            "doctor-bag",
+            "medical",
+            "medical-kit",
+            "medicine",
+            "suitcase"
+          ],
+          "thumb": "https://static.thenounproject.com/png/5774485-84.png",
+          "licence": "creative-commons-attribution"
+        }
+      ]
+    },
+    "iconfinder": {
+      "skipped": "ICONFINDER_KEY not set"
+    }
+  },
+  "decision": {
+    "metaphor": null,
+    "rationale": null
+  }
+}

@@ -422,6 +422,22 @@
     "since": "0.1.0"
   },
   {
+    "id": "physician-groups",
+    "name": "Physician Groups",
+    "kind": "industry",
+    "parent": "health-care",
+    "metaphor": "doctor-bag",
+    "keywords": [
+      "physician practice",
+      "medical group",
+      "doctor practices"
+    ],
+    "reduction": "Doctor's bag at every size: a body that flares from a narrow top to a wide, round-cornered base, a clasp frame bar that sticks out past the top corners, an arched handle and a medical cross on the front. 16 and 20: the cross is a little smaller relative to the body and the frame bar overhangs less so the ends stay clear of the handle. 32 and 48: the frame bar gets two clasp studs. Solid: body and frame filled as one silhouette with the cross knocked out (wider bars at 16/20); handle stays a live stroke.",
+    "status": "active",
+    "replacedBy": null,
+    "since": "0.1.0"
+  },
+  {
     "id": "ports",
     "name": "Ports",
     "kind": "industry",

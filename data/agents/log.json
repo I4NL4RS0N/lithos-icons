@@ -7260,5 +7260,39 @@
    ]
   },
   "cost": 1.78
+ },
+ {
+  "date": "2026-12-11",
+  "at": "2026-12-11T03:06:06.091Z",
+  "mode": "add",
+  "id": "physician-groups",
+  "name": "Physician Groups",
+  "kind": "industry",
+  "picture": "doctor-bag",
+  "result": "added",
+  "attempts": 1,
+  "scores": {
+   "recognisable": 4,
+   "small_sizes": 4,
+   "solid": 4,
+   "consistency": 4,
+   "distinct": 4,
+   "verdict": "pass",
+   "reads_as": "a doctor's or medical bag (first-aid kit) with a plus, so medical practitioners / physician services",
+   "problems": [
+    "Shares its silhouette with professional-services (briefcase): same rounded body and top handle. Only the plus versus the crossbar tells them apart, which is enough but not by much.",
+    "Uses a plus inside a container, like hospitals (plus on a building) and the parent health-care (heart with a plus). Fine within the health family, but this is the third plus-in-a-shape.",
+    "At 16px the bag is wide but short, so it looks a little light next to taller neighbours. It is still within the range of the set.",
+    "It is a generic medical-bag metaphor that many icon sets use (e.g. a 'briefcase-medical' type glyph). It is not copied, but it is not distinctive either.",
+    "The rivet dots at 32/48 are only on the outline version and disappear in solid. This is minor, but the two styles have slightly different levels of detail."
+   ],
+   "fixes": [
+    "Optional: make the body a little taller or the lid flap more trapezoidal (a classic Gladstone doctor's bag) so it moves further from the professional-services briefcase silhouette.",
+    "Optional: drop the rivet dots at 32/48 or keep them in both styles, so outline and solid have the same detail."
+   ]
+  },
+  "mapped": 0,
+  "why": "Fitch 3.3.4 title that borrows the health-care parent icon.",
+  "cost": 0.52
  }
 ]
