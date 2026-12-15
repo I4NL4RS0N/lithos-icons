@@ -7693,5 +7693,39 @@
    ]
   },
   "cost": 3.51
+ },
+ {
+  "date": "2026-12-15",
+  "at": "2026-12-15T07:35:30.518Z",
+  "mode": "add",
+  "id": "treasury-basis-trade",
+  "name": "Treasury Basis Trade",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The two loads are too small to identify. At 16, 20 and 24px the bond (folded-corner document) and the futures contract (lined card) are about 4 to 6px boxes. Their inner details are dropped or blurred, so they read as two generic squares rather than cash bond versus future.; The fulcrum triangle is tiny at 16 and 20px, about 3 to 4px. In outline its counter almost closes up, and in solid it shrinks to a small wedge. The seesaw shape, which carries the whole idea, is weak exactly where it ",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 3,
+   "solid": 3,
+   "consistency": 4,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "At 32 and 48px it reads as a seesaw holding a document and a card. At 16 to 24px it reads as two small boxes on a tilted shelf over a tiny triangle. Nothing in it points to bonds versus futures.",
+   "problems": [
+    "The two loads are too small to identify. At 16, 20 and 24px the bond (folded-corner document) and the futures contract (lined card) are about 4 to 6px boxes. Their inner details are dropped or blurred, so they read as two generic squares rather than cash bond versus future.",
+    "The fulcrum triangle is tiny at 16 and 20px, about 3 to 4px. In outline its counter almost closes up, and in solid it shrinks to a small wedge. The seesaw shape, which carries the whole idea, is weak exactly where it matters.",
+    "The solid 16 and 20px versions lose their knockouts. The document's fold notch and the card's line vanish, the two loads become featureless blobs, and the thin beam between them almost disappears visually.",
+    "The composition is heavy at the top. Both loads sit high and are squeezed together over a short beam, with little space between them, so at small sizes the left and right objects run together into one cluster.",
+    "The near-preview image shows only the icon itself, with no parent or siblings, so distinctness could only be checked against the full sheet. There it does not duplicate anything, but legal-services (scales) is a related balance metaphor."
+   ],
+   "fixes": [
+    "Make the beam longer and the fulcrum bigger. Run the beam close to the full 20 to 22px width at 24px. Make the fulcrum a clear triangle about 6px wide and 5px tall, with a solid counter in outline, sitting on the baseline.",
+    "Make the two loads bigger, simpler and more different from each other. Make the bond a tall document with a clear corner fold, about 6x8 at 24px. Make the futures contract a wider, shorter card, or a different shape such as a coin stack or a calendar-tab card, so the two silhouettes differ even without inner detail.",
+    "Draw 16px and 20px separately from the 24px master. Drop the inner lines, keep one fold notch on the bond, and set the loads at full size on each end of the beam with at least a 2px gap between them. Don't use a shrunk copy of the 24px drawing.",
+    "In solid, give each load one bold knockout (the fold notch, and a single wide line on the card) that is at least 1.5px at 16px. Make the beam at least as thick as the outline stroke so the solid keeps the same footprint as the outline.",
+    "Make the tilt slightly steeper and keep both loads clearly resting on the beam ends, so the seesaw imbalance (the basis) reads at a glance."
+   ]
+  },
+  "cost": 1.93
  }
 ]
