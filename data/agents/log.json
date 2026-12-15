@@ -7511,5 +7511,39 @@
   "mapped": 0,
   "why": "Fitch 2.1.7 title borrowing the loans icon distinct SME consumer-credit segment.",
   "cost": 0.5
+ },
+ {
+  "date": "2026-12-15",
+  "at": "2026-12-15T06:56:58.311Z",
+  "mode": "add",
+  "id": "tax-liens",
+  "name": "Tax Liens",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: Solid version reads as a 'user/person' avatar rather than a stamp. The filled round knob sits right on a filled rounded body, and the neck is so short and narrow at 16/20/24 that it disappears, leaving a head-and-shoulders shape. This is clearest at 16 and 20 solid in both light and dark.; The solid has no knockout at all. Neighbouring solids (loans, cmbs, abs, municipal-bonds) keep an internal line or cut-out that holds the identity, but here every inner detail is lost, so the outline an",
+  "scores": {
+   "reads_as": "Outline: a rubber stamp (round knob, neck, wide pad, baseline). Solid: looks more like a person/user avatar (head on shoulders) standing on a line.",
+   "recognisable": 4,
+   "small_sizes": 4,
+   "solid": 3,
+   "consistency": 4,
+   "distinct": 4,
+   "verdict": "fail",
+   "problems": [
+    "Solid version reads as a 'user/person' avatar rather than a stamp. The filled round knob sits right on a filled rounded body, and the neck is so short and narrow at 16/20/24 that it disappears, leaving a head-and-shoulders shape. This is clearest at 16 and 20 solid in both light and dark.",
+    "The solid has no knockout at all. Neighbouring solids (loans, cmbs, abs, municipal-bonds) keep an internal line or cut-out that holds the identity, but here every inner detail is lost, so the outline and solid read as two different objects.",
+    "At 48 solid the neck becomes a tiny stepped collar that looks like a drawing glitch rather than a deliberate stamp handle.",
+    "The metaphor is generic. A rubber stamp suggests 'approved/notarised/certified' more than 'tax lien', so the concept itself is weak, but this is acceptable because the picture is clear in outline.",
+    "At 16 outline the knob and neck are slightly cramped. It is still open, but the knob counter is small compared with the stroke weight."
+   ],
+   "fixes": [
+    "Solid: make the neck clearly longer and narrower than the knob (for example knob Ø ~7, neck ~3–4 wide and ≥3 tall on the 24 grid) so the shape reads as a handle, not a neck on shoulders. Draw this separately at 16 and 20 with the neck at least 2px wide and 2px tall.",
+    "Solid: add a horizontal knockout across the body to split the handle block from the rubber pad (a 1.5–2px gap line about 2/3 down the body), or knock out the knob centre as a ring. Either gives the solid internal structure like its siblings and kills the avatar reading.",
+    "Optionally make the pad a distinct thinner slab that is slightly wider than the body (body plus a separate pad), so the solid silhouette has the stepped stamp profile, not rounded shoulders.",
+    "At 48 solid, remove the tiny collar step, or make it a proper proportioned flange that matches the outline.",
+    "Keep the baseline and the same footprint. Re-check 16 outline to make sure the knob counter stays open after any proportion change."
+   ]
+  },
+  "cost": 0.92
  }
 ]
