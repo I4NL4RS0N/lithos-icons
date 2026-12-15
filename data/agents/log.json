@@ -7583,5 +7583,40 @@
    ]
   },
   "cost": 1.26
+ },
+ {
+  "date": "2026-12-15",
+  "at": "2026-12-15T07:16:17.672Z",
+  "mode": "add",
+  "id": "credit-risk-transfer",
+  "name": "Credit Risk Transfer",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The 'tray' is a tall, narrow, round-bottomed U that reads as the letter U, which comes close to the no-letters rule. It does not look like a tray (wide and shallow) or any container.; The curved arrow is cramped against the roof peak. At 16px it shrinks to a small squiggle that touches the roof, so the direction of transfer is lost. At 20px it is only just readable.; The arrow starts at the roof apex and drops straight into the U, so it reads as a U-turn or 'return' symbol, not a transfer",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 3,
+   "solid": 3,
+   "consistency": 4,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "A house next to a letter \"U\" with a curved arrow above them. It could be \"move home\" or a magnet or U-turn beside a house. It does not read as risk being passed to a tray or investor, and a finance professional would not name it Credit Risk Transfer.",
+   "problems": [
+    "The 'tray' is a tall, narrow, round-bottomed U that reads as the letter U, which comes close to the no-letters rule. It does not look like a tray (wide and shallow) or any container.",
+    "The curved arrow is cramped against the roof peak. At 16px it shrinks to a small squiggle that touches the roof, so the direction of transfer is lost. At 20px it is only just readable.",
+    "The arrow starts at the roof apex and drops straight into the U, so it reads as a U-turn or 'return' symbol, not a transfer from the house to a receiver.",
+    "In the solid version the house is filled but the U stays an outline stroke, so the two halves have different weights. At 16 and 20px the solid house has no door knockout and turns into a plain blob.",
+    "Nothing in the icon shows 'risk'. Without a hint (a shield, a warning mark or a cracked tile) it only means 'house goes somewhere', which is too vague to tell it apart from other mortgage or real-estate concepts.",
+    "The house and U are squeezed together with almost no gap at 16 and 20px, so the composition looks dense compared with open neighbours like rmbs and real-estate."
+   ],
+   "fixes": [
+    "Redraw the tray as a wide, shallow shape (about 9–10px wide by 3–4px high on the 24 grid), with straight or slightly flared sides, a flat base and a lip. Place it low on the right so it can't be read as a 'U'.",
+    "Shrink the house to the left two-thirds and drop it to the baseline. Run a clear arc or bent arrow from the house's right wall down into the tray, keeping at least a 1.5px gap from the roof. At 16px, use a simpler L-shaped arrow with a bigger head.",
+    "In the solid version, fill the tray too (solid trough with a knocked-out lip line). At 16 and 20px, keep a door knockout in the solid house so it still reads as a house.",
+    "Optionally add a small risk marker that travels with the arrow (for example a small solid tile or shield inside the tray) so the picture says 'risk handed from mortgage to holder'. Check data/metaphors.json for an existing risk metaphor first.",
+    "Draw 16 and 20px separately with fewer elements: house, simple arrow, flat tray. Then confirm the icon fills the frame as fully as rmbs at each size."
+   ]
+  },
+  "cost": 1.49
  }
 ]
