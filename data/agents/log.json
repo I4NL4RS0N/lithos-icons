@@ -7803,5 +7803,45 @@
    ]
   },
   "cost": 1.32
+ },
+ {
+  "date": "2026-12-15",
+  "at": "2026-12-15T07:58:30.799Z",
+  "mode": "add",
+  "id": "el-nino-food-supply",
+  "name": "El Nio Food Supply",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: Wilted-crop isn't shown: the stem stands straight up with its leaf raised and healthy. Nothing droops, so the drought or crop-failure meaning is lost.; The ground is drawn as a closed rounded rectangle, so it reads as a planter, tray or box, not a field. The crack is a tiny squiggle inside the box and is too faint to say 'parched soil'.; The sun circle sits at the base of the stem and crowds it. At 20/24px the sun, rays and stem merge into one knot.; 16px outline: the sun rays are gone, t",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 2,
+   "solid": 2,
+   "consistency": 2,
+   "distinct": 3,
+   "verdict": "fail",
+   "reads_as": "A small sun beside an upright sprout in a planter box or tray. It reads as 'growing plant' or 'seedling in a pot', not as a wilted or failing crop.",
+   "problems": [
+    "Wilted-crop isn't shown: the stem stands straight up with its leaf raised and healthy. Nothing droops, so the drought or crop-failure meaning is lost.",
+    "The ground is drawn as a closed rounded rectangle, so it reads as a planter, tray or box, not a field. The crack is a tiny squiggle inside the box and is too faint to say 'parched soil'.",
+    "The sun circle sits at the base of the stem and crowds it. At 20/24px the sun, rays and stem merge into one knot.",
+    "16px outline: the sun rays are gone, the sun ring and leaf loop are tiny closed blobs, and the whole glyph uses only about 60% of the box.",
+    "The icon sits small in its frame at 16, 20 and 24px (roughly 10–12px of ink in a 16px box). It fills the frame only at 48px, so its footprint doesn't match its size neighbours or the rest of the set.",
+    "Solid 16px is a shapeless blob: the sun knockout is gone, the leaf fills in, and the crack knockout can't be read. The solid footprint is visibly smaller than the outline at 16px.",
+    "Solid 24/32: the sun and stem fuse into one dark mass with no gap between them, so the knockouts aren't clear.",
+    "The detail level changes between sizes: 16px drops the rays, while 32/48 add a long stem and a big leaf loop. It doesn't read as the same drawing at every size.",
+    "The near-siblings preview shows only this icon, so a distinctness check against the parent wasn't possible. The upright sprout-in-box metaphor is likely to collide with generic agriculture or growth icons."
+   ],
+   "fixes": [
+    "Draw a real wilted plant: a stem that curves over in a hook, with one or two leaves hanging down toward the ground. That droop is the key signal.",
+    "Replace the closed box with a single open ground line, or a shallow mound, across the full width. Put two or three clear crack zig-zags in it to show parched soil.",
+    "Move the sun to the top-right corner, well away from the plant. Make it a small disc with three or four short rays, with at least 1.5px clearance at 24px.",
+    "Scale the composition up so ink spans about 20 of 24 units in both directions. Redraw the 16 and 20 masters to fill the frame too (about 14 of 16), not shrink inside it.",
+    "At 16px, simplify: a drooping stem with one leaf, a ground line with one crack, and a sun disc with no rays or with two at most. Keep the counters open.",
+    "For solid: fill the leaf and sun disc, keep the stem as a stroke, and use a filled ground band with crack knockouts at least 1px wide. Check that the 16px solid matches the outline bounding box.",
+    "Check data/metaphors.json for an existing drought, sun or crop metaphor and reuse it so the icon matches its sibling agriculture/climate icons."
+   ]
+  },
+  "cost": 3.42
  }
 ]
