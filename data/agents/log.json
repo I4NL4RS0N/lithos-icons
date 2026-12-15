@@ -7727,5 +7727,44 @@
    ]
   },
   "cost": 1.93
+ },
+ {
+  "date": "2026-12-15",
+  "at": "2026-12-15T07:38:18.093Z",
+  "mode": "add",
+  "id": "copper-demand",
+  "name": "Copper Demand",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: Sits small in its box: the disc only fills the lower ~55–60% of the frame, and only the thin arrow reaches the top. In sheet-24 and sheet-16 it looks clearly lighter and smaller than its neighbours (climate-risk, cyber-and-outage-risk, data-centres).; The cable-reel picture fails. A front-on circle of concentric rings reads as a target, record or tape measure, not a spool of wire. There are no reel flanges, no drum and no wound turns.; The upward arrow is just a straight tail, so the draw",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 3,
+   "solid": 3,
+   "consistency": 2,
+   "distinct": 3,
+   "verdict": "fail",
+   "reads_as": "A target, vinyl record or tape measure with an upward arrow beside it. It does not read as a cable reel, and nothing in it says copper or commodity demand.",
+   "problems": [
+    "Sits small in its box: the disc only fills the lower ~55–60% of the frame, and only the thin arrow reaches the top. In sheet-24 and sheet-16 it looks clearly lighter and smaller than its neighbours (climate-risk, cyber-and-outage-risk, data-centres).",
+    "The cable-reel picture fails. A front-on circle of concentric rings reads as a target, record or tape measure, not a spool of wire. There are no reel flanges, no drum and no wound turns.",
+    "The upward arrow is just a straight tail, so the drawing reads as 'disc + growth arrow', a generic trend metaphor. The 'cable' coming off the reel is not legible as cable.",
+    "At 16px the outline has a tiny ring and dot packed into a small disc, so the centre is nearly clogged. The arrowhead at 16px is a speck.",
+    "Solid at 16 and 20px: the hub knockout shrinks to a pin-dot and the disc becomes a black blob. It reads as a ball or dot with a stick.",
+    "The 32px outline adds a third ring that 24 and 48 don't have. This is inconsistent detail across sizes and makes 32 busier than its neighbours.",
+    "Too close to climate-risk, which sits next to it in the set: a round object on the left with a vertical up-arrow on the right, same composition.",
+    "The near preview shows only this icon, with no parent or siblings, so distinctness against the parent could not be checked."
+   ],
+   "fixes": [
+    "Redraw the reel from the side or at three-quarter view: two tall flanges (rounded rectangles or ellipses) joined by a drum, with 2–3 horizontal wound-cable lines between them. That is the standard cable-spool silhouette and won't be mistaken for a target.",
+    "Scale the picture so it fills the frame like its neighbours: reel about 18–19px tall in the 24px master, using the full live area. Don't leave the top 40% empty apart from a thin arrow.",
+    "Let the cable come off the drum as a loose curve ending in a plug or bare-wire tip. If demand must show, use a small up-trend chevron on a corner badge rather than a long vertical arrow that repeats climate-risk.",
+    "At 16/20px drop the inner rings and hub dot. Keep flanges, drum and one cable tail, with open gaps of at least 1.5px.",
+    "Solid: fill the flanges and knock out the wound-cable lines (or the drum) so the knockouts stay at least 1.5px at 16px. Keep the footprint the same as the outline.",
+    "Keep ring and cable detail the same at 24/32/48 (no extra ring only at 32).",
+    "Re-render the near preview with the parent and siblings so distinctness can be judged."
+   ]
+  },
+  "cost": 1.42
  }
 ]
