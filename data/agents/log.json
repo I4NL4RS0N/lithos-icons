@@ -7657,5 +7657,41 @@
    ]
   },
   "cost": 1.5
+ },
+ {
+  "date": "2026-12-15",
+  "at": "2026-12-15T07:31:10.024Z",
+  "mode": "add",
+  "id": "credit-linked-notes",
+  "name": "Credit Linked Notes",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: 16px and 20px outline: the two links overlap inside a pill only about 4px tall. Their inner counters close up into an 'oo' / '∞' smudge, so the chain doesn't read at all.; The link is pushed so low that it sits on the note's bottom edge. With the cut-out gap, the note's bottom-right corner looks broken rather than deliberately overlapped.; The note is short (about 60–65% of the frame height) and the link pill hangs below it. The whole icon looks small and squat in its box next to neighbou",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 2,
+   "solid": 2,
+   "consistency": 3,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "At 32–48px outline: a banknote with a chain link over its lower-right corner, which is the intended picture. At 16–24px: a cassette tape, or a small box with a 'oo' blob. The solid reads as a robot or face (two dots and a central eye on a dark slab).",
+   "problems": [
+    "16px and 20px outline: the two links overlap inside a pill only about 4px tall. Their inner counters close up into an 'oo' / '∞' smudge, so the chain doesn't read at all.",
+    "The link is pushed so low that it sits on the note's bottom edge. With the cut-out gap, the note's bottom-right corner looks broken rather than deliberately overlapped.",
+    "The note is short (about 60–65% of the frame height) and the link pill hangs below it. The whole icon looks small and squat in its box next to neighbours like cyber-and-outage-risk, data-centres and us-dollar-strength, which fill the height better.",
+    "Solid: the filled note with a knocked-out centre disc and two side dots looks like a face or robot. The solid link is drawn as an outline pill on top of the filled note. At 16 and 20 the gap between the link and the note fills in, so the knockout disappears and the bottom becomes a dark blob.",
+    "Solid at 16px: the centre-disc and dot knockouts are 1px or less and fill in visually. The silhouette is uneven because the link sticks out past the note.",
+    "At small sizes the chained-bill metaphor fails, which leaves only a generic banknote with clutter. It doesn't separate well from us-dollar-strength, which also uses a banknote with a centre disc."
+   ],
+   "fixes": [
+    "Draw 16 and 20 separately with a simpler link. Use two clearly separated oval links that only just interlock, or a single bold link, each with a counter of at least 2px. Don't use two heavily overlapping ovals inside a pill.",
+    "Make the note taller (about 14–15 units of 24 at the master size). Put the link inside or across the lower-right corner of the frame so the combined shape fills the 24 box like its neighbours. Don't let it dangle below.",
+    "Drop the two side dots on the note at 16 and 20, and possibly at 24. Keep only the centre disc, or swap it for a single horizontal line, so the note stays open and the link has room.",
+    "Solid: fill the link as well, with knocked-out counters, and give it a clear 1.5–2px knockout gap from the filled note. At 16 and 20, drop the note's dots so the solid isn't read as a face.",
+    "Consider putting the link across the note's right edge, half on and half off, and leaving a clean gap in the note outline. That way the overlap reads as deliberate and the corner doesn't look broken.",
+    "Check the 16px render at 1:1 against data-centres and us-dollar-strength. The interior counters must stay open, and the overall bounding box should match theirs."
+   ]
+  },
+  "cost": 3.51
  }
 ]
