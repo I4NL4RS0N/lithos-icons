@@ -7476,5 +7476,40 @@
   "mapped": 2,
   "why": "Fitch 2.3.11 and 2.2.9 servicer titles borrow a parent's icon.",
   "cost": 1.43
+ },
+ {
+  "date": "2026-12-15",
+  "at": "2026-12-15T06:52:43.062Z",
+  "mode": "add",
+  "id": "small-business-loans",
+  "name": "Small Business Loans",
+  "kind": "industry",
+  "picture": "hanging-sign",
+  "result": "added",
+  "attempts": 1,
+  "scores": {
+   "recognisable": 4,
+   "small_sizes": 4,
+   "solid": 4,
+   "consistency": 4,
+   "distinct": 5,
+   "verdict": "pass",
+   "reads_as": "A shop sign hanging from a bracket on a post (a high-street small business). It reads as 'small business', not as 'loan'.",
+   "problems": [
+    "Nothing in the picture says loan or credit. It depends on the parent label to supply that. This is acceptable for an industry concept, but it limits the recognisable score to 4.",
+    "The post, crossbar and diagonal brace come close to a gallows outline. Only the two parallel hanger ropes and the wide sign panel keep it reading as a sign.",
+    "At 16px outline, the crossbar and the two short ropes form a cramped closed rectangle above the sign, and the corner brace is only a few pixels. It is still legible, but this is the weakest size.",
+    "At 16/20px the post ends almost level with the bottom of the sign, so the 'post' reading is weaker than at 32/48. At 48 the post runs well below the sign.",
+    "Detail inside the sign varies: two text-like bars at 24 and 48, one bar at 16/20/32. This is allowed per size, but it is slightly uneven across the ramp."
+   ],
+   "fixes": [
+    "Optional: at 16px, lengthen the post so it runs 1–2px below the sign, to keep the post-and-bracket reading.",
+    "Optional: make the sign panel slightly taller relative to the bracket at 16/20, so the rope gap reads as open space rather than a box.",
+    "Optional: keep a single bar inside the sign at every size for a steadier detail level."
+   ]
+  },
+  "mapped": 0,
+  "why": "Fitch 2.1.7 title borrowing the loans icon distinct SME consumer-credit segment.",
+  "cost": 0.5
  }
 ]

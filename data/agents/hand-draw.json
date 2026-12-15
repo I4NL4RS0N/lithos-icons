@@ -35,6 +35,10 @@
   "fails": 2,
   "last": "judge: The top-down plan is abstract. Without the centre line and circle it is just a rectangle inside four bars. At 16 and 20px the centre circle is gone, leaving a rectangle split by one line, so it looks like a battery, film frame or server rack.; At 16px the stands and the pitch outline sit abou"
  },
+ "public-power": {
+  "fails": 2,
+  "last": "judge: 16px and 20px: the bolt inside the house is only 2-3px tall and fills in to a smudge in outline. In solid, the bolt knockout nearly closes up.; 16px and 20px: the service-drop wire and the pole crossarm collapse into a small jagged hook at the top-left. The 'drop' part of the metaphor is lost"
+ },
  "supranationals": {
   "fails": 2,
   "last": "judge: Poles cross too high, just under the flags, so the flags crowd into the centre and nearly touch; the outline at 16/20px reads as scissors or tongs rather than two flags.; Flags are too small compared with the long thin poles, so the visual weight is much lower than the sovereigns globe and th"
@@ -46,5 +50,21 @@
  "prisons": {
   "fails": 2,
   "last": "judge: The full-width horizontal crossbar plus 3–4 vertical bars makes a grid of panes. That reads as an ordinary arched window or a birdcage, not as prison bars. The 'bars' read is what makes the metaphor work, and it gets lost.; 16px outline: a rounded arch, 3 inner bars and a crossbar packed into"
+ },
+ "savings-banks": {
+  "fails": 2,
+  "last": "judge: Outline: the egg is only an open arch whose sides end at the nest strokes, so it reads as a doorway or handle, not an egg. It has no closed oval shape.; The nest is three stacked curves with little hooked ends. At 16–24px they merge into a bowl or face-mask shape, and they don't read as woven"
+ },
+ "social-housing": {
+  "fails": 2,
+  "last": "judge: Outline has no party wall between the two units. The one continuous perimeter with a V roof valley reads as a single M-roofed building, or as the letter M. That is a letterform risk.; The two outline doors are cut into the bottom stroke and joined by a short bottom segment, so the lower half "
+ },
+ "school-districts": {
+  "fails": 2,
+  "last": "judge: The body is too short and stubby for a bus. The length-to-height ratio is about 1.6:1, and with the separate hood step and oversized wheels the 16, 20 and 24px versions look like a jeep or SUV, not a school bus.; The wheels are oversized and sink deep into the body. At 16 and 20px outline, th"
+ },
+ "tariffs-and-trade": {
+  "fails": 2,
+  "last": "judge: The container doesn't look like a container. It's a short, wide bar with 3–4 short vertical ticks, which looks like a ruler or a scale. It has no corrugated sides, no door seam and no corner posts.; The stamp is a small knob-handle block perched on top. With the bar under it, the whole thing "
  }
 }
