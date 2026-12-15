@@ -7766,5 +7766,42 @@
    ]
   },
   "cost": 1.42
+ },
+ {
+  "date": "2026-12-15",
+  "at": "2026-12-15T07:50:05.419Z",
+  "mode": "add",
+  "id": "ai-valuation-bubble",
+  "name": "AI Valuation Bubble",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The bubble is drawn as a whole, closed circle, and the three short lines at the top right look like fuse sparks. Together they read as a cartoon bomb, especially in the solid style. That signals danger or explosion, not a bubble bursting.; Nothing shows the pop happening: the outline has no break and there are no fragments or droplets. The 'popping' part of the brief is missing.; Solid: the filled black ball with spark lines is a classic bomb emoji shape. The sparkle and highlight knockou",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 3,
+   "solid": 3,
+   "consistency": 3,
+   "distinct": 3,
+   "verdict": "fail",
+   "reads_as": "A cartoon bomb with a lit fuse (round body plus spark lines at the top right), with a sparkle inside. It does not read as a bubble popping.",
+   "problems": [
+    "The bubble is drawn as a whole, closed circle, and the three short lines at the top right look like fuse sparks. Together they read as a cartoon bomb, especially in the solid style. That signals danger or explosion, not a bubble bursting.",
+    "Nothing shows the pop happening: the outline has no break and there are no fragments or droplets. The 'popping' part of the brief is missing.",
+    "Solid: the filled black ball with spark lines is a classic bomb emoji shape. The sparkle and highlight knockouts are tiny, so at 16 and 20px they fill in and leave a plain black ball.",
+    "At 16px the 4-point sparkle inside the outline circle crowds the highlight arc and the ring, and the three burst ticks blur into one clump.",
+    "Footprint: the circle takes up only about 70% of the box and sits low and to the left to leave room for the ticks. The shape looks smaller than full-frame neighbours like equity-volatility and prediction-markets at every size.",
+    "Too close to prediction-markets, which is also a circle with a curved highlight arc inside. In a list the two read as the same kind of orb.",
+    "The 4-point sparkle is the generic 'AI' sparkle mark used in many products, so it comes close to a borrowed UI motif. It also crowds a small icon."
+   ],
+   "fixes": [
+    "Draw the pop itself. Break the bubble outline into two or three arc pieces with clear gaps, plus 3–4 small fragments or droplets flying outward all around it. Don't put a cluster of lines at one corner, because that reads as a fuse.",
+    "Put the burst marks on two or more sides, or all around, and keep them as short dashes or dots, so the round body plus top-right lines no longer reads as a bomb.",
+    "Make the bubble fill the frame: centre it and let the arcs and fragments reach the 2px padding on all sides, so it matches its neighbours' footprint.",
+    "Drop the inner 4-point sparkle at 16 and 20px. If an AI cue is required, use a small chip or node motif from data/metaphors.json, or leave out the AI cue at small sizes. Don't use the generic sparkle.",
+    "Solid: keep the bubble mostly open, with a broken ring and only a light fill or a small highlight. A filled black disc reads as a bomb or a ball. If you do fill it, the breaks in the ring must cut clearly through the fill.",
+    "Remove the curved highlight arc, which also appears on prediction-markets, or move it so it stays clearly different from that orb."
+   ]
+  },
+  "cost": 1.32
  }
 ]
