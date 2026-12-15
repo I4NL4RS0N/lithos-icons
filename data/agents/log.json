@@ -7618,5 +7618,44 @@
    ]
   },
   "cost": 1.49
+ },
+ {
+  "date": "2026-12-15",
+  "at": "2026-12-15T07:19:48.035Z",
+  "mode": "add",
+  "id": "china-deflation",
+  "name": "China Deflation",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The lantern doesn't read as a lantern. The body is a narrow vertical oval with no clear top and bottom caps, no hanging cord or loop, and no tassel, so it looks like a cocoon, rugby ball or melon.; The solid version keeps only one central slit. It loses the rib pattern, the main thing that marks it as a lantern, and reads as a coffee bean or capsule.; The downtrend arrow is tiny: about a quarter of the frame, tucked in the bottom-right corner. At 16 and 20px it's a 2–3px tick and the zig-",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 2,
+   "solid": 2,
+   "consistency": 2,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "The outline reads as a cocoon, rugby ball or melon with a small squiggle next to it. The solid reads as a coffee bean or seed pod with a slot. Neither clearly reads as a Chinese lantern, and the small arrow reads as an afterthought, not a price fall.",
+   "problems": [
+    "The lantern doesn't read as a lantern. The body is a narrow vertical oval with no clear top and bottom caps, no hanging cord or loop, and no tassel, so it looks like a cocoon, rugby ball or melon.",
+    "The solid version keeps only one central slit. It loses the rib pattern, the main thing that marks it as a lantern, and reads as a coffee bean or capsule.",
+    "The downtrend arrow is tiny: about a quarter of the frame, tucked in the bottom-right corner. At 16 and 20px it's a 2–3px tick and the zig-zag is lost.",
+    "Frame fill is poor. At every size the lantern takes up only about the left 55% of the width and the top 85% of the height, leaving empty space top-right. Neighbours like climate-risk, central-bank-rate-pa and inflation fill the 24px box more evenly.",
+    "At 16px the outline ribs merge into the outer contour, so the lantern clogs into a lumpy blob with uneven stroke joins. At 20px the inner ribs nearly touch the outline.",
+    "At 16px the solid lantern shrinks to a small dark lozenge. Its footprint looks smaller than the outline's at the same size.",
+    "The arrow's stroke ends and arrowhead look lighter and fussier than the set's other trend arrows (inflation, us-dollar-strength, central-bank-rate-pa). The two parts look like separate icons pushed together, not one composed glyph.",
+    "I couldn't check against the parent and siblings: the near-preview image shows only this icon on its own, with no parent or siblings, so distinctness against the parent can't be confirmed from that file."
+   ],
+   "fixes": [
+    "Redraw the lantern as a wider, rounder body, close to circular or slightly wide (about 14×12 in the 24px grid). Give it clear flat caps top and bottom (horizontal bars wider than the neck) and a short hanging loop or cord at the top. A short tassel line at the bottom is optional at 32/48px.",
+    "Use two curved ribs at most at 24px, one at 20px and none at 16px (just the caps and body). Keep at least 2px of clear space between each rib and the outline.",
+    "In the solid version, knock out two curved ribs (or one at small sizes) at the full stroke width so the lantern still reads as ribbed. Check that the solid silhouette matches the outline footprint.",
+    "Make the downtrend arrow a strong modifier: a single clean zig-zag of 2 segments with a clear arrowhead, about 9–10px across at 24px. Overlap it with the lantern's lower-right edge with a 2px knockout gap, the way the badges are handled elsewhere in the set, so it doesn't float as a separate mark.",
+    "Rebalance the composition so the combined glyph fills the 24px live area (about 20×20). Shift the lantern up and left and let the arrow reach the bottom-right corner, with no large empty top-right region.",
+    "Hand-draw 16px separately: lantern caps plus the body outline with no ribs, and a 1-bend arrow with a 2px-wide head. Snap everything to the pixel grid and keep counters at least 2px.",
+    "Match the arrow's stroke weight, round caps and arrowhead geometry to the existing trend arrows (inflation, us-dollar-strength)."
+   ]
+  },
+  "cost": 1.5
  }
 ]
