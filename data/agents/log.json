@@ -7545,5 +7545,43 @@
    ]
   },
   "cost": 0.92
+ },
+ {
+  "date": "2026-12-15",
+  "at": "2026-12-15T07:04:50.936Z",
+  "mode": "add",
+  "id": "public-private-partnerships",
+  "name": "Public-Private Partnerships",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The icon is squashed into a thin horizontal band, about 30–45% of the frame height at every size. Next to the Construction crane, which fills the full height, it looks tiny.; The deck sits on top of the arch with vertical struts above it, so it reads as a table or bench, not an arch bridge. The arch is too shallow and sits under the deck instead of rising up to carry it.; 16px outline: just a flat bar and a thin curve, which reads as a stool. 16px solid: an unreadable blob with no knockou",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 2,
+   "solid": 2,
+   "consistency": 2,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "At 16/20 it looks like a low table, stool or bench. From 32 up it could pass as a bridge or a pier over water, but nothing in it says 'partnership'.",
+   "problems": [
+    "The icon is squashed into a thin horizontal band, about 30–45% of the frame height at every size. Next to the Construction crane, which fills the full height, it looks tiny.",
+    "The deck sits on top of the arch with vertical struts above it, so it reads as a table or bench, not an arch bridge. The arch is too shallow and sits under the deck instead of rising up to carry it.",
+    "16px outline: just a flat bar and a thin curve, which reads as a stool. 16px solid: an unreadable blob with no knockout.",
+    "The water squiggle at 24px merges into the arch base and clogs. At 20px and 16px it's dropped, so the sizes don't match in detail.",
+    "Solid 20/24: the knockouts between the struts are pinholes that fill in. The solid footprint isn't clearly the same as the outline.",
+    "At 48px the flat end caps on the deck and footings look heavier than the rest of the set.",
+    "Nothing points to public plus private. Even a good bridge only says 'infrastructure'."
+   ],
+   "fixes": [
+    "Redraw to use the whole 24px frame, roughly y=3 to 21. Draw a tall semicircular or segmental arch rising from two footings at the bottom corners, with a flat deck across the top that the arch meets or crosses. Put 2–3 vertical hangers or spandrel posts between the arch and the deck.",
+    "Make the bridge read clearly: deck at about y=8, arch springing from about y=20 at x=3 and x=21, and short road extensions or abutments past the arch ends.",
+    "Drop the water squiggle at every size, or use one straight ground or water line at the bottom, drawn the same way at every size.",
+    "16px: just the deck, the arch and one or two posts, on whole-pixel strokes with ≥2px gaps.",
+    "20px: deck, arch and two posts.",
+    "Solid: fill the arch as a solid shape, with the opening under the arch and the gaps between the posts as large clear knockouts at least 2px at 16/20. Keep the outer silhouette the same as the outline.",
+    "Optionally signal the partnership by making the two arch halves or abutments visibly different (for example one columned, one plain), but only if it stays clean at 16px. Check data/metaphors.json for an existing partnership/handshake motif first."
+   ]
+  },
+  "cost": 1.26
  }
 ]
