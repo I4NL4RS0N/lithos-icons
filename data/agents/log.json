@@ -7843,5 +7843,39 @@
    ]
   },
   "cost": 3.42
+ },
+ {
+  "date": "2026-12-17",
+  "at": "2026-12-17T16:00:20.631Z",
+  "mode": "add",
+  "id": "reverse-mortgages",
+  "name": "Reverse Mortgages",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: At 16px and 20px the U-turn arrow inside the house gets too small: the arrowhead runs into the right-hand stem, and the glyph reads as the letter 'U'. Icons in this set must not contain letters, and at these sizes it reads as one.; The footprint is narrow. The house is a tall pentagon only about two thirds of the frame wide, so at every size it sits smaller and lighter in its box than its siblings mortgage-servicers and rmbs and than most of the set. The outline at 16px looks visibly unde",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 3,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "A house with an up-arrow / U-turn arrow inside. At 32–48px it reads as 'house + U-turn'. At 16–24px the inner glyph turns into a letter 'U' with a tick inside a house, so it looks like text.",
+   "problems": [
+    "At 16px and 20px the U-turn arrow inside the house gets too small: the arrowhead runs into the right-hand stem, and the glyph reads as the letter 'U'. Icons in this set must not contain letters, and at these sizes it reads as one.",
+    "The footprint is narrow. The house is a tall pentagon only about two thirds of the frame wide, so at every size it sits smaller and lighter in its box than its siblings mortgage-servicers and rmbs and than most of the set. The outline at 16px looks visibly undersized.",
+    "Solid at 16px and 20px: the knockout U-turn is a tiny white squiggle with the arrowhead closed up, so the solid reads as a house silhouette with noise inside.",
+    "The inner arrow fills only part of the house interior, yet the gaps between the U and the walls are tight at small sizes. The balance is off.",
+    "The arrowhead points straight up, so 'reverse' comes across weakly. It reads as much like 'home value up' as like a reverse mortgage."
+   ],
+   "fixes": [
+    "Widen the house to use the full 24px frame width (about x=2–22), the same as rmbs and real-estate, and lower the roof pitch so the body is wider than it is tall.",
+    "Make the U-turn bigger and simpler: one wide U whose stems come close to the walls, with an open chevron head. Better still, let the arrow break out through a side wall or the roof line so it no longer looks like a letter in a box.",
+    "Draw 16px and 20px separately: reduce the U-turn to a single hook arrow (stem, curve, open chevron), keep at least 1.5px clear space between the arrow and the walls, and keep the arrowhead from touching any other stroke.",
+    "Make the 'reverse' read clearly: point the arrowhead down or back out of the house (money flowing to the owner) rather than straight up.",
+    "Solid: keep the knockout width at least 1.5px at 16 and 20, check that the arrowhead knockout stays open, and match the solid silhouette exactly to the widened outline footprint."
+   ]
+  },
+  "cost": 0.97
  }
 ]
