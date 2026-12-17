@@ -1,0 +1,18 @@
+{
+  "concept": "winter-energy-demand",
+  "query": "radiator",
+  "fetched": "2026-12-17T16:26:32.267Z",
+  "topTerms": [],
+  "sources": {
+    "nounProject": {
+      "error": "403 <!doctype html>\n<html lang=en>\n<title>403 Forbidden</title>\n<h1>Forbidden</h1>\n<p>Your key has been disabled. Please contact customer service if this is in error</p>\n"
+    },
+    "iconfinder": {
+      "skipped": "ICONFINDER_KEY not set"
+    }
+  },
+  "decision": {
+    "metaphor": null,
+    "rationale": null
+  }
+}

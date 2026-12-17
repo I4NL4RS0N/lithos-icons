@@ -673,6 +673,23 @@
     "since": "0.1.0"
   },
   {
+    "id": "winter-energy-demand",
+    "name": "Winter Energy Demand",
+    "kind": "theme",
+    "metaphor": "radiator",
+    "keywords": [
+      "cold winter",
+      "heating demand",
+      "coal supply",
+      "LNG demand",
+      "seasonal energy"
+    ],
+    "reduction": "Column heating radiator on two feet: one silhouette with a rounded cap on the top and bottom of every column, columns split by lines (outline) or slots (solid). 16 and 20: three columns. 24 and 32: four columns. 48: five columns.",
+    "status": "active",
+    "replacedBy": null,
+    "since": "0.1.0"
+  },
+  {
     "id": "rmbs",
     "name": "RMBS",
     "kind": "asset-class",

@@ -8061,5 +8061,40 @@
   "mapped": 0,
   "why": "Short interest and squeezes drive volatility and price discovery in stocks, and the FT is asking where shorts have gone.",
   "cost": 0.95
+ },
+ {
+  "date": "2026-12-17",
+  "at": "2026-12-17T16:30:32.380Z",
+  "mode": "add",
+  "id": "winter-energy-demand",
+  "name": "Winter Energy Demand",
+  "kind": "theme",
+  "picture": "radiator",
+  "moves": "Cold weather lifts coal, gas and power prices and energy-importer costs.",
+  "source": "https://www.bloomberg.com/news/newsletters/2026-12-17/china-s-cold-winter-tests-the-limits-of-global-coal-supplies",
+  "result": "added",
+  "attempts": 1,
+  "scores": {
+   "recognisable": 4,
+   "small_sizes": 4,
+   "solid": 4,
+   "consistency": 4,
+   "distinct": 4,
+   "verdict": "pass",
+   "reads_as": "A column heating radiator on short feet (a domestic heater). Nothing in it says 'winter', but the radiator is the intended picture, and heating demand follows from it.",
+   "problems": [
+    "The near preview (agent-winter-energy-demand-near.png) is the same image as the main preview. It doesn't show the parent or siblings, so I could only check distinctness against the full sheets. Nothing in the sheets is a near-duplicate: energy (barrel), utilities, gas-utilities and electric-utilities all look clearly different.",
+    "Solid at 16px: the knockouts between columns are only hairline slits. You can still read them, but they're close to the minimum. At this size the shape is close to looking like a plain rounded block with legs.",
+    "The icon is wider than it is tall, so it sits a little lower in the frame than square neighbours like rmbs and cmbs. It still fills the width at every size, so this is acceptable.",
+    "Nothing in the picture says 'winter' (no snowflake or cold cue). Users depend on context to link the radiator to seasonal demand. That's acceptable for a theme icon with this brief."
+   ],
+   "fixes": [
+    "Optional: at 16px solid, widen the knockout slots by about 0.25px, or drop to 2 columns, so the gaps stay open on low-DPI screens.",
+    "Optional: lengthen the feet by about 0.5px at 16 and 20 so the outline fills more of the frame vertically."
+   ]
+  },
+  "mapped": 0,
+  "why": "China's cold winter tests global coal supplies, and seasonal heating demand recurs every year to move energy prices.",
+  "cost": 0.35
  }
 ]
