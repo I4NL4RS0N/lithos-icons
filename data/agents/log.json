@@ -8024,5 +8024,42 @@
    ]
   },
   "cost": 3.45
+ },
+ {
+  "date": "2026-12-17",
+  "at": "2026-12-17T16:27:57.202Z",
+  "mode": "add",
+  "id": "short-selling",
+  "name": "Short Selling",
+  "kind": "theme",
+  "picture": "bear-head",
+  "moves": "Short positioning amplifies equity drawdowns and squeezes, affecting stock volatility and borrow costs.",
+  "source": "https://www.ft.com/content/5c786d9a-fc8a-4a87-a435-9c8f8878bf3f",
+  "result": "added",
+  "attempts": 1,
+  "scores": {
+   "recognisable": 4,
+   "small_sizes": 4,
+   "solid": 4,
+   "consistency": 4,
+   "distinct": 5,
+   "verdict": "pass",
+   "reads_as": "A bear's head seen from the front, with round ears, dot eyes and a muzzle. To a finance reader that means bearish, falling markets. It points to short selling but doesn't say it outright.",
+   "problems": [
+    "The picture says 'bear market / bearish' more than 'short selling' specifically. If a bear-market or bearish-sentiment concept is added later, the two will collide. Bear-head should be reserved for one of them in metaphors.json.",
+    "At 16px outline the muzzle oval is large compared with the face and sits close to the chin outline. It can read as a hamster or pig snout instead of a bear. It works, but only just.",
+    "At 16px solid the ears are tiny bumps fused to the head, and the eye knockouts are pin-sized. The silhouette carries it, but the eyes almost disappear.",
+    "There's a bit more detail than most neighbours: inner-ear arcs at 32/48 and notched cheek tufts at 24. It's still within range, but busier than flat set icons like the piggy bank and paw.",
+    "The near preview shows only this icon, with no parent or siblings, so the parent comparison was made from the full sheets instead."
+   ],
+   "fixes": [
+    "Optional at 16px: shrink the muzzle oval about 1px in width and move it up 0.5px to open the gap to the chin outline. This makes the snout look more like a bear's.",
+    "Optional at 16px solid: make the ears about 0.5px bigger so they stand clear of the head as round bumps.",
+    "Record in data/metaphors.json that bear-head is used for short-selling, so it isn't reused as-is for a future bearish or bear-market concept."
+   ]
+  },
+  "mapped": 0,
+  "why": "Short interest and squeezes drive volatility and price discovery in stocks, and the FT is asking where shorts have gone.",
+  "cost": 0.95
  }
 ]

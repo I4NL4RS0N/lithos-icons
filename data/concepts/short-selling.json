@@ -1,0 +1,17 @@
+{
+  "id": "short-selling",
+  "name": "Short Selling",
+  "kind": "theme",
+  "metaphor": "bear-head",
+  "keywords": [
+    "short sellers",
+    "short interest",
+    "short squeeze",
+    "bearish bets",
+    "borrow costs"
+  ],
+  "reduction": "Front-on bear head: wide round head, two small round ears, two eye dots and an oval snout that bulges below the chin, with a nose in it. 16 and 20: the nose is a short heavy dash and the snout is a little taller so it stays open. 24+: the nose is a rounded triangle. 32 and 48: inner-ear arcs added. Solid: filled head and ears with eye holes; the snout is knocked out leaving a one-stroke rim, and the nose is filled inside it.",
+  "status": "active",
+  "replacedBy": null,
+  "since": "0.1.0"
+}
