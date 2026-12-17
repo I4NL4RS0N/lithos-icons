@@ -8131,5 +8131,43 @@
    ]
   },
   "cost": 2.17
+ },
+ {
+  "date": "2026-12-17",
+  "at": "2026-12-17T16:34:18.395Z",
+  "mode": "add",
+  "id": "maritime-chokepoints",
+  "name": "Maritime Chokepoints",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The icon sits small in its frame at every size. At 16, 20 and 24px the drawing only covers about 60–65% of the box, while neighbours on sheet-24 (marine-loans, market-stabilisation, ports, prediction-markets) fill it edge to edge. It looks clearly undersized and low on the sheet.; A sea mine is a weak metaphor for 'chokepoint'. It suggests naval warfare or risk, not a narrow strait that constrains shipping. Without the label, a finance professional would not get to 'maritime chokepoints'.",
+  "scores": {
+   "reads_as": "At 32–48px, a spiked ball sitting in waves (a sea mine, or a virus/coronavirus particle). At 16–24px it reads as a small cog, a stopwatch or a germ. Nothing in it suggests a chokepoint, strait or narrow shipping lane.",
+   "recognisable": 2,
+   "small_sizes": 2,
+   "solid": 2,
+   "consistency": 2,
+   "distinct": 3,
+   "verdict": "fail",
+   "problems": [
+    "The icon sits small in its frame at every size. At 16, 20 and 24px the drawing only covers about 60–65% of the box, while neighbours on sheet-24 (marine-loans, market-stabilisation, ports, prediction-markets) fill it edge to edge. It looks clearly undersized and low on the sheet.",
+    "A sea mine is a weak metaphor for 'chokepoint'. It suggests naval warfare or risk, not a narrow strait that constrains shipping. Without the label, a finance professional would not get to 'maritime chokepoints'.",
+    "The spiked circle is a well-known virus/coronavirus shape, and at small sizes it also looks like a gear or stopwatch (the top horn reads as a stopwatch crown). It is easy to read as pandemic or health risk.",
+    "At 16px the outline clogs: the six horns are blobs only 1–2px apart, the wave inside the circle merges with the ring, and the horn caps look like noise.",
+    "Solid at 16 and 20px: the wave knockout is a thin sliver that almost disappears, so the shape becomes a dark spiky blob. The spikes also bleed into the body so the silhouette is unclear.",
+    "The solid looks visibly smaller and heavier than the outline at 16px, so the footprint doesn't hold steady.",
+    "The waves crossing outside the circle at 32–48px are a third detail on top of the ring and horns, which is busier than the set's level of detail.",
+    "The near preview shows only this icon, so I couldn't compare it with its parent and siblings. Nothing in the visible set duplicates it."
+   ],
+   "fixes": [
+    "Change the metaphor to something that shows a choke: two landmasses or coastline shapes squeezing a channel, with a ship or a single wave line passing through the gap (an hourglass-like strait seen from above). Check data/metaphors.json for an existing 'strait/narrowing' or 'bottleneck' metaphor first.",
+    "If you keep the sea-mine idea, make the body fill the frame. Use a circle of about 16–17px diameter on the 24 grid, so the full extent is about 20–22px including the horns and waterline, matching neighbours like market-stabilisation.",
+    "Use at most 4 horns (top, left, right, plus maybe one diagonal), drawn as short stubs with round caps and no separate cap blobs, so 16px stays open. For the 16px master, draw only 3 horns and spread them wider.",
+    "Drop the waves that run outside the circle. Use one waterline that cuts the lower third of the body, with at least 1.5px clearance from the ring at 16 and 20px.",
+    "Solid: knock out the waterline with a gap of at least 1.5px at 16 and 20px, or show the submerged half as a separate shape below a gap. Make sure the solid's outer silhouette matches the outline exactly.",
+    "Remove anything that resembles a stopwatch crown (the centred top horn with a cap bar) and anything that looks like a virus particle (evenly spaced capped spikes all the way round)."
+   ]
+  },
+  "cost": 2.11
  }
 ]
