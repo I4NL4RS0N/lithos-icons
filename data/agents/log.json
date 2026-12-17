@@ -7987,5 +7987,42 @@
    ]
   },
   "cost": 1.64
+ },
+ {
+  "date": "2026-12-17",
+  "at": "2026-12-17T16:26:31.748Z",
+  "mode": "add",
+  "id": "structured-investment-vehicles",
+  "name": "Structured Investment Vehicles",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The icon sits small in its frame at 16, 20 and 24px. The funnel and coin take up about half the width and less than half the height, while Marine Loans and ABS beside it fill the box. Only the 48px version fills the frame properly, so the sizes don't scale consistently.; At 16px and 20px the coin, the funnel rim and the spout run into one blob. The coin's ellipse, its thickness line and the funnel mouth meet at the same few pixels, and the spout is a tiny cramped stub.; The funnel rim has",
+  "scores": {
+   "reads_as": "At 32–48px: a coin dropping into a funnel above two flat bars, which roughly matches the intended coin-funnel-tranches idea. At 16–24px: a small cup or bowl shape (or a spinning top) on a stand. You can't tell there's a coin or a funnel.",
+   "recognisable": 2,
+   "small_sizes": 2,
+   "solid": 2,
+   "consistency": 2,
+   "distinct": 4,
+   "verdict": "fail",
+   "problems": [
+    "The icon sits small in its frame at 16, 20 and 24px. The funnel and coin take up about half the width and less than half the height, while Marine Loans and ABS beside it fill the box. Only the 48px version fills the frame properly, so the sizes don't scale consistently.",
+    "At 16px and 20px the coin, the funnel rim and the spout run into one blob. The coin's ellipse, its thickness line and the funnel mouth meet at the same few pixels, and the spout is a tiny cramped stub.",
+    "The funnel rim has small hooked or flared ends at the top corners. At small sizes they look like stray pixels or ears, not a rim.",
+    "Solid version: the coin isn't knocked out of the funnel clearly. At 16–24px the coin and funnel merge into one dark mass, leaving only a thin sliver of a gap. At 16px the solid shape looks like a mushroom or anvil.",
+    "The solid footprint doesn't match the outline. The solid funnel is wider and heavier at 16px, and the coin almost vanishes.",
+    "The tranches are just two flat lines, the same baseline motif the parent ABS uses. They don't say 'tranches' any more than ABS does, and the funnel-to-tranches link is weak because the spout barely touches the top bar.",
+    "The 48px coin is drawn as a tilted 3D ellipse with a thickness band. That is more detail and more perspective than the flat, front-on style used across the set (the boat and the ABS cards)."
+   ],
+   "fixes": [
+    "Redraw 16, 20 and 24px from the master so the artwork fills the live area like its neighbours: funnel mouth about 20px wide at 24px (about 14px at 16px), with the whole picture from coin top to bottom bar spanning about 20 of 24 px in height.",
+    "Flatten the coin to a front-facing circle, or a simple 2:1 ellipse with no thickness band at 16 and 20px. Put it clearly above the funnel mouth with at least 1px of clear space at 16px (1.5px at 24px), so coin and funnel never touch.",
+    "Drop the hooked rim ends. Use a plain straight funnel top with round caps, and make the funnel a clean V or trapezoid with a spout at least 2px wide and 2px tall at 16px.",
+    "Make the tranches readable as tranches: three stacked bars of decreasing width (or a stacked block split into three layers) directly under the spout, so the spout visibly feeds the top tranche. That also sets it apart from the parent ABS's two baseline lines.",
+    "Solid: fill the funnel, but cut a clear knockout gap of at least 1px at 16px (1.5px at 24px) between the filled coin and the filled funnel. Or draw the coin as a filled disc sitting fully above the funnel. Keep the solid outer silhouette the same as the outline's.",
+    "Check that 16px and 20px still read as 'coin into funnel' at actual size before resubmitting."
+   ]
+  },
+  "cost": 3.45
  }
 ]
