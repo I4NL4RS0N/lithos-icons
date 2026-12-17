@@ -8169,5 +8169,42 @@
    ]
   },
   "cost": 2.11
+ },
+ {
+  "date": "2026-12-17",
+  "at": "2026-12-17T16:41:26.380Z",
+  "mode": "add",
+  "id": "china-consumer-spending",
+  "name": "China Consumer Spending",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The bag is a plain rounded rectangle with a small handle loop. At every size it looks like a padlock, and it sits right next to sanctions-frozen-assets and safe-haven-gold, which both use padlocks. So the spending half of the picture reads as 'locked'.; The lantern at 16 and 20 outline is three tightly packed vertical ribs inside an oval. The ribs merge into a blob and the tassel turns into an 'x'-like mark. It's clogged.; The footprint is inconsistent across sizes. 16/20/24 sit noticeabl",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 2,
+   "solid": 2,
+   "consistency": 2,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "At 32–48 outline, a ribbed paper lantern with a small shopping bag/padlock-like shape at its lower right. At 16–24 it reads as a vague spool or barrel beside a padlock. The solid reads as a lidded jar or film reel with a lock. Nothing in it says \"consumer spending\" without the label.",
+   "problems": [
+    "The bag is a plain rounded rectangle with a small handle loop. At every size it looks like a padlock, and it sits right next to sanctions-frozen-assets and safe-haven-gold, which both use padlocks. So the spending half of the picture reads as 'locked'.",
+    "The lantern at 16 and 20 outline is three tightly packed vertical ribs inside an oval. The ribs merge into a blob and the tassel turns into an 'x'-like mark. It's clogged.",
+    "The footprint is inconsistent across sizes. 16/20/24 sit noticeably small and off-centre in the box (the lantern is narrow and the bag hangs off the lower right), while 48 nearly overflows. Each size has a very different visual mass compared with the 32/48 drawings.",
+    "The solid lantern loses the rib structure entirely. It becomes a dark slab with a thin inner rectangular knockout and caps, which reads as a jar, battery or film canister rather than a lantern. At 16 the knockout is barely visible.",
+    "The solid and outline footprints don't match. The solid lantern is boxier, with wide flat top and bottom bars that the outline lacks at small sizes.",
+    "In the outline, the lantern's flat top and bottom caps are heavy filled bars at 32/48. That doesn't match the live-stroke outline style of the rest of the set.",
+    "Overall the two-object composition is too small and fussy for 16px compared with neighbours like consumer-staples (basket) or retail (cart), which are single bold silhouettes."
+   ],
+   "fixes": [
+    "Make the bag unmistakably a shopping bag: a trapezoid body that widens at the bottom (or a tall rectangle with a clear fold) and two handle arcs. Reuse the bag/basket metaphor from data/metaphors.json if one exists, so it can't be confused with a padlock.",
+    "Make the lantern the dominant shape, filling about 18–20px of the 24 box. Use a wide round body with only two curved ribs (one each side of centre) at 16/20, plus a short top cap and a single short tassel line. Drop the tassel fork at 16.",
+    "Overlap the bag over the lantern's lower right with a 1–1.5px knockout gap, instead of leaving it as a small detached item. Centre the combined group optically so 16/20/24 fill the frame like the neighbouring icons.",
+    "Redraw each size from the 24 master with the same proportions so visual mass is consistent: scale up 16/20/24 and pull 48 back inside the safe area.",
+    "Solid: fill the lantern body and knock out the curved ribs as 1px+ curved gaps so it still reads as a lantern. Fill the bag and knock out its handle opening. Make the outer silhouette match the outline exactly.",
+    "Outline: draw the caps as live strokes with round caps/joins rather than filled bars, so it matches the set's weight."
+   ]
+  },
+  "cost": 1.34
  }
 ]
