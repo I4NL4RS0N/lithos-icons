@@ -8096,5 +8096,40 @@
   "mapped": 0,
   "why": "China's cold winter tests global coal supplies, and seasonal heating demand recurs every year to move energy prices.",
   "cost": 0.35
+ },
+ {
+  "date": "2026-12-17",
+  "at": "2026-12-17T16:31:16.537Z",
+  "mode": "add",
+  "id": "bank-capital-rules",
+  "name": "Bank Capital Rules",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: Near-duplicate of the existing 'banks' icon, which has the same pediment, the same three columns and a baseline. The only change is that the base plinth became a ruler. Side by side on sheet-24 (top-left vs. bottom-right), the two are hard to tell apart at a glance. It is also close to 'municipal-bonds' (civic building on a base).; The ruler, which carries the whole 'rules' idea, is too subtle. It is drawn as the bank's plinth with tiny tick marks, so it looks like a decorated base rather",
+  "scores": {
+   "reads_as": "A classical bank building (pediment roof, three columns) sitting on a ruler-like base. At 24px and larger the ruler can be made out; at 16–20px it reads as just \"bank\".",
+   "recognisable": 3,
+   "small_sizes": 3,
+   "solid": 3,
+   "consistency": 4,
+   "distinct": 2,
+   "verdict": "fail",
+   "problems": [
+    "Near-duplicate of the existing 'banks' icon, which has the same pediment, the same three columns and a baseline. The only change is that the base plinth became a ruler. Side by side on sheet-24 (top-left vs. bottom-right), the two are hard to tell apart at a glance. It is also close to 'municipal-bonds' (civic building on a base).",
+    "The ruler, which carries the whole 'rules' idea, is too subtle. It is drawn as the bank's plinth with tiny tick marks, so it looks like a decorated base rather than a measuring ruler. At 16px and 20px the ticks are only 1–2px nicks and disappear, leaving a plain bank.",
+    "Solid 16px: the columns drop from three to two blobs, the ticks become ragged notches along the bottom edge, and the shape becomes a dense dark lump. The bottom edge looks chewed rather than ruled. Knockouts are tiny and close to clogging.",
+    "Solid at 24/32/48: the columns are separate rounded knockout pills floating between the roof and the base, so it looks like a box with holes rather than columns. The ticks cut up into the base and make it look damaged.",
+    "The column count differs between sizes and styles (3 columns in outline, 2 in solid 16), so the sizes don't read as one family.",
+    "The 'near' preview (agent-bank-capital-rules-near.png) shows only this icon, not its parent and siblings, so I checked distinctness against the full sheets instead."
+   ],
+   "fixes": [
+    "Separate the ruler from the building so it reads as its own object. For example, draw a full-width horizontal ruler as a distinct rounded rectangle under a smaller bank, with a clear gap between them. Or set a smaller bank on top of a tilted or vertical ruler running along one side. Do not let the ruler replace the bank's plinth.",
+    "Make the ruler unmistakable: use 3–4 ticks only, alternating long and short, at least 2px apart at 24px. At 16px and 20px, draw 2–3 clear ticks rather than many tiny ones.",
+    "Simplify the bank to cut density: use a smaller pediment and 2 columns at every size (or 3 at every size), and keep the column count the same in outline and solid.",
+    "Solid: fill the ruler as a solid bar with ticks knocked out as clean notches from the top edge only. Draw columns as solid strokes, with the gaps between them knocked out, instead of pill holes in a filled block. Keep at least 1.5px knockouts at 16px.",
+    "Check distinctness against 'banks' and 'municipal-bonds' at 16px. Hide the label and ask whether someone could pick this one out. If not, make the ruler bigger and more prominent (for example, about 40% of the icon height)."
+   ]
+  },
+  "cost": 2.17
  }
 ]
