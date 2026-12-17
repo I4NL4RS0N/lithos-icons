@@ -7952,5 +7952,40 @@
    ]
   },
   "cost": 1.7
+ },
+ {
+  "date": "2026-12-17",
+  "at": "2026-12-17T16:17:35.826Z",
+  "mode": "add",
+  "id": "alternative-asset-managers",
+  "name": "Alternative Asset Managers",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The outline's inner line (from the muzzle, down the throat and onto the base) makes a clear numeral '2'. At 16, 20 and 24 the glyph reads as '2' over an underline instead of a horse head. That's effectively a character, which is grounds for failure.; 16px outline: the head, ear spike and '2' stroke merge into a small knot. The base shrinks to a single line, so the pedestal silhouette is lost and there's no recognisable knight profile.; 16px and 20px solid: the eye and mane knockouts are o",
+  "scores": {
+   "recognisable": 3,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 3,
+   "distinct": 5,
+   "verdict": "fail",
+   "reads_as": "At 32/48: a chess knight on a base. At 16/20 outline: the numeral \"2\" sitting on an underline, with a small spike on top. At 16 solid: a lumpy blob, maybe a pawn.",
+   "problems": [
+    "The outline's inner line (from the muzzle, down the throat and onto the base) makes a clear numeral '2'. At 16, 20 and 24 the glyph reads as '2' over an underline instead of a horse head. That's effectively a character, which is grounds for failure.",
+    "16px outline: the head, ear spike and '2' stroke merge into a small knot. The base shrinks to a single line, so the pedestal silhouette is lost and there's no recognisable knight profile.",
+    "16px and 20px solid: the eye and mane knockouts are only about 1px and fill in. The head becomes a featureless blob with a spike, and the muzzle/jaw notch that identifies a knight is barely there.",
+    "Footprint: at 16, 20 and 24 the knight is noticeably narrower and shorter than its parent asset-management pie in the near preview. The head uses only about 60–65% of the frame width, so it looks small next to its neighbours.",
+    "Outline and solid differ at small sizes. The outline base is a thin rule at 16 and 20, but the solid base is a thick bar, so the two styles don't share a silhouette.",
+    "Detail level is uneven across sizes. The 48 has an eye, mane line and two-tier base, while the 16 drops pieces in ways that change the shape instead of simplifying it."
+   ],
+   "fixes": [
+    "Remove the interior throat/neck stroke that makes the '2'. Define the knight by its outer silhouette only: ear, forehead, a clear muzzle that juts forward, a jaw notch under the muzzle, and a back of the neck curving down to the base. At most add an eye dot at 32 and 48.",
+    "Redraw 16 and 20 as a simplified silhouette. Use a bold forward-facing muzzle with a deep (2px or more) notch under the chin and one pointed ear, and leave out the eye and mane at 16. Keep the base as a short rounded bar of the same weight in both styles.",
+    "Enlarge the figure to fill the live area like its neighbours. At 24, aim for roughly 18–20px of height including the base and about 16–18px of width. Push the muzzle further left and the back of the neck further right so the head is wider.",
+    "Solid: use at most one knockout (the eye, at 24 and above) and make it at least 2px. At 16 and 20, rely only on the silhouette's muzzle and jaw notch. Check that the solid outer edge matches the outline's outer edge.",
+    "Make the base a two-tier pedestal (a short collar plus a wider foot) at 24 and above, so it reads as a chess piece and not an underline. At 16, keep at least a 2px-tall foot so the piece doesn't look like an underlined character."
+   ]
+  },
+  "cost": 1.64
  }
 ]
