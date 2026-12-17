@@ -7877,5 +7877,44 @@
    ]
   },
   "cost": 0.97
+ },
+ {
+  "date": "2026-12-17",
+  "at": "2026-12-17T16:03:33.970Z",
+  "mode": "add",
+  "id": "transportation-infrastructure",
+  "name": "Transportation Infrastructure",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: It reads as the letter 'M' at 16, 20 and 24. Two tall pointed towers with cables meeting in a V at the centre spell an M, which is close to breaking the no-letters rule.; Its footprint is much narrower and smaller than its neighbours at 16, 20 and 24. The truck, envelope and ship span about 20 of 24px wide, but this icon covers only about 12–14px of width, so it sits small in its box.; The towers are drawn as A-frames that meet in a peak (cables merging into the tower tip). That looks lik",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 2,
+   "solid": 2,
+   "consistency": 2,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "At 32/48 outline it reads as a suspension bridge. At 16–24 it reads as the letter 'M', a crown or a pair of tents, and the solid at small sizes looks like a dark 'M' blob or a pair of binoculars.",
+   "problems": [
+    "It reads as the letter 'M' at 16, 20 and 24. Two tall pointed towers with cables meeting in a V at the centre spell an M, which is close to breaking the no-letters rule.",
+    "Its footprint is much narrower and smaller than its neighbours at 16, 20 and 24. The truck, envelope and ship span about 20 of 24px wide, but this icon covers only about 12–14px of width, so it sits small in its box.",
+    "The towers are drawn as A-frames that meet in a peak (cables merging into the tower tip). That looks like tents or a crown, not vertical pylons with a sagging main cable.",
+    "The hangers at 24px and below crowd into a hatched mass between the towers. At 16 they merge into noise.",
+    "The deck extends only slightly past the towers, so there are no approach spans and no horizontal reading of a long bridge.",
+    "Solid: the tower caps become heavy square blocks and the legs below the deck become thick stubs. At 16–24 the whole shape clogs into a dark blob with tiny, unclear knockouts, and the knockouts are not readable at 16/20.",
+    "Solid footprint differs from outline: the square tower-cap blocks and stub legs don't match the thin pointed outline towers.",
+    "The legs below the deck at 32/48 outline are long and make the icon taller than wide, which adds to the M/crown look."
+   ],
+   "fixes": [
+    "Redraw the 24px master wide and low: the deck should run almost the full width (about x=2 to x=22) at y≈16, with the two towers set inward at about x=7 and x=17.",
+    "Make the towers straight vertical posts (single stroke, or narrow H-shapes at 32/48), not A-frames. Run them from about y=4 to y=20, ending just below the deck.",
+    "Draw one main cable as a smooth catenary that sags between the towers to near deck level at the centre and runs down from the tower tops to the deck ends on the outer sides. It must not form a V peak at the centre.",
+    "Keep only 2–3 hangers at 24px, 1–2 at 20px and none at 16px. Give the ones you keep a gap of at least 2px.",
+    "Drop or greatly shorten the legs below the deck. At most, add a short water line or pier stubs only at 32/48.",
+    "Solid: fill only the deck as a bar and the towers as solid posts, and keep the cable as a stroke. Don't add square cap blocks. Match the outline silhouette exactly.",
+    "Check the bounding box against the truck and envelope at each size: aim for about 20px width at 24 and a proportional width at 16/20."
+   ]
+  },
+  "cost": 1.19
  }
 ]
