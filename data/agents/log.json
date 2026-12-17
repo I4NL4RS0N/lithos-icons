@@ -7916,5 +7916,41 @@
    ]
   },
   "cost": 1.19
+ },
+ {
+  "date": "2026-12-17",
+  "at": "2026-12-17T16:07:07.832Z",
+  "mode": "add",
+  "id": "subprime-lending",
+  "name": "Subprime",
+  "result": "rejected",
+  "attempts": 2,
+  "reason": "judge: The coin doesn't read as a coin. The rim and the inner arc are both C/D-shaped strokes and there's no centre mark, so at 16–24px the two halves look like the letter-like forms '( D' or '(|)'. That comes close to the no-letters rule.; The halves are pushed apart, so the outer outline doesn't make a circle. The icon is wider than it is tall, especially at 16 and 20px.; It sits small in its box. At 16/20/24px the glyph is clearly shorter and lighter than its neighbours, for example mortgage-",
+  "scores": {
+   "recognisable": 2,
+   "small_sizes": 2,
+   "solid": 3,
+   "consistency": 2,
+   "distinct": 4,
+   "verdict": "fail",
+   "reads_as": "At 32–48px, a coin broken in two along a zigzag. At 16–24px it looks like a pair of brackets or the glyphs '(|D', and nothing about it says lending, credit quality or mortgages.",
+   "problems": [
+    "The coin doesn't read as a coin. The rim and the inner arc are both C/D-shaped strokes and there's no centre mark, so at 16–24px the two halves look like the letter-like forms '( D' or '(|)'. That comes close to the no-letters rule.",
+    "The halves are pushed apart, so the outer outline doesn't make a circle. The icon is wider than it is tall, especially at 16 and 20px.",
+    "It sits small in its box. At 16/20/24px the glyph is clearly shorter and lighter than its neighbours, for example mortgage-servicers and rmbs in the near view and small-business-loans and us-dollar-strength on sheet-16.",
+    "At 16px the rim, inner arc and zigzag gap are packed into about 10px. The gaps between rim and inner arc are close to closing, and the zigzag shrinks to a plain vertical slit.",
+    "In solid, the inner arcs are cut out as thin crescents. At 16 and 20px these knockouts fill in and the shape turns into two blobs with a pinhole each.",
+    "There's no link to the parent concept (rmbs, the house) or to credit risk. A split coin on its own could just as well mean 'broken bank', 'loss' or 'split payment', so the subprime meaning isn't there.",
+    "The zigzag break is much clearer at 48px than at 16px. The sizes don't keep a consistent silhouette."
+   ],
+   "fixes": [
+    "Draw the coin as one full circle that fills the frame like other circular icons such as equity-volatility or market-stabilisation, roughly r=9–10 on the 24 grid. Show the crack as a single jagged knockout line through the coin, and keep the two halves offset by no more than 1–1.5px so the circle still reads.",
+    "Drop the inner concentric arc, which is what makes the halves look like letters. If the coin needs an identifier, use a small centre dot or a rim notch, never a glyph.",
+    "Tie it to the parent and to credit risk. Two options: a small rmbs-style house roof sitting above or on the cracked coin, or the coin with a downward step or arrow, meaning a weak borrower. Check data/metaphors.json for an existing 'risk/crack' metaphor before adding a new one.",
+    "Redraw 16px and 20px by hand. Keep the crack to 2–3 segments of zigzag at most, keep at least 1.5px of clear space each side of it, and make the outer silhouette fill the same 14–15px height as its neighbours.",
+    "In solid, use a filled disc with the crack as the only knockout, plus a centre dot if needed. Make the knockout at least 1.5px wide at 16px so it stays open, and match the outline's footprint exactly."
+   ]
+  },
+  "cost": 1.7
  }
 ]
